@@ -688,7 +688,7 @@ def vetete_detail(url, show=False):
 
 # ---------------------------------------------------------------- assemblage
 # ---------------------------------------------------------------- Clubs de BMX (annuaire FFC)
-CLUBS_URL = "https://bastou12345.github.io/mtb-explorer-cartes/clubs/bmx-clubs.json"
+CLUBS_URL = "https://mtb-explorer.github.io/mtb-explorer-cartes/clubs/bmx-clubs.json"
 
 
 def load_clubs():
