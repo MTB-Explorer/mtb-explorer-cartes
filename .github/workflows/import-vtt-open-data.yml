@@ -2,9 +2,12 @@ name: Import VTT open data (staging)
 on:
   push:
     branches: [chatgpt/import-vtt-open-data]
+    paths:
+      - scripts/import_vtt_open_data.py
+      - .github/workflows/import-vtt-open-data.yml
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   import:
     runs-on: ubuntu-latest
@@ -15,6 +18,32 @@ jobs:
           python-version: '3.12'
       - run: python -m py_compile scripts/import_vtt_open_data.py
       - run: python scripts/import_vtt_open_data.py
+      - name: Build map-ready PACA layer
+        run: |
+          python - <<'PY'
+          import json, pathlib, xml.etree.ElementTree as ET
+          root=pathlib.Path('staging/vtt-open-data')
+          report=json.loads((root/'report.json').read_text())
+          features=[]
+          for route in report['paca']['routes']:
+              p=route['properties']
+              if str(p.get('practice','')).strip().casefold()!='vtt': continue
+              if str(p.get('published_fr',p.get('published',''))).lower() in ('false','0','non','no'): continue
+              tree=ET.parse(root/'paca'/route['file'])
+              segments=[[[float(pt.attrib['lon']),float(pt.attrib['lat'])] for pt in seg] for seg in tree.findall('.//{*}trkseg')]
+              if not segments or any(len(s)<2 for s in segments): continue
+              features.append({'type':'Feature','properties':{'id':str(p.get('id',route['file'])),'name':p.get('name_fr') or route['name'],'date_update':p.get('date_update'),'source':'Parcs naturels régionaux de PACA — Chemins des Parcs','license':'Licence Ouverte 2.0','url':p.get('url'),'access':p.get('access_fr')},'geometry':{'type':'MultiLineString','coordinates':segments}})
+          assert features, 'No publishable VTT features'
+          out=pathlib.Path('parcours-officiels'); out.mkdir(exist_ok=True)
+          (out/'paca.geojson').write_text(json.dumps({'type':'FeatureCollection','features':features},ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+          print('Map features:',len(features))
+          PY
+      - name: Save layer to test branch
+        run: |
+          git config user.name "MTBE data importer"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add parcours-officiels/paca.geojson
+          git diff --cached --quiet || (git commit -m "Generate official PACA VTT map layer" && git push)
       - uses: actions/upload-artifact@v4
         if: always()
         with:
