@@ -1,5 +1,6 @@
 """Import open VTT routes to a staging directory; never publish automatically."""
 import json, re, math, hashlib, unicodedata, urllib.request, pathlib, xml.etree.ElementTree as ET
+from collections import Counter
 OUT=pathlib.Path("staging/vtt-open-data")
 SOURCES={
 "paca":("https://www.data.gouv.fr/api/1/datasets/parcs-naturels-regionaux-itineraires-de-randonnees-a-pied-a-velo-a-vtt-et-a-cheval-publie-dans-chemins-des-parcs/","Parcs naturels régionaux de Provence-Alpes-Côte d'Azur"),
@@ -24,14 +25,16 @@ def main():
             resource=next(r for r in doc["resources"] if r["id"]=="65e9da4c-789f-4464-a0c0-3c66a1b0e8e0")
             url=resource["url"]; doc=get(url)
         assert doc["type"]=="FeatureCollection"
-        seen=set(); selected=[]; rejected=0
+        seen=set(); selected=[]; rejected=0; practices=Counter(); geom_types=Counter()
         folder=OUT/key; folder.mkdir(exist_ok=True)
         for f in doc["features"]:
             p=f.get("properties") or {}
             # Conservative: explicit activity field only, or named Morvan traversal.
-            activity=" ".join(norm(v) for k,v in p.items() if re.search(r"activ|prati|disciplin|sport|type|usage",norm(k)))
+            practices[str(p.get("practice"))]+=1
+            geom_types[str((f.get("geometry") or {}).get("type"))]+=1
+            activity=" ".join(norm(v) for k,v in p.items() if re.search(r"activ|prati|practice|disciplin|sport|type|usage",norm(k)))
             name=next((str(v) for k,v in p.items() if norm(k) in ("nom","name","titre","libelle") and v), "")
-            is_vtt=bool(re.search(r"\bvtt\b|\bvt tae\b|\b mountain bik",activity))
+            is_vtt=bool(re.search(r"\bvtt\b|\bvttae\b|\bvt tae\b|\bmountain bik",activity))
             if key=="morvan": is_vtt=bool(re.search(r"grande traversee du morvan|\bgtm\b",norm(name))) or is_vtt
             if not is_vtt: continue
             segs=parts(f.get("geometry") or {})
@@ -47,7 +50,7 @@ def main():
                 for pt in s: ET.SubElement(ts,"trkpt",lat=str(pt[1]),lon=str(pt[0]))
             filename=signature[:20]+".gpx"; ET.ElementTree(root).write(folder/filename,encoding="utf-8",xml_declaration=True)
             selected.append({"name":name,"file":filename,"source":url,"producer":producer,"license":"Etalab-2.0","status":"review_required","properties":p})
-        report[key]={"source":url,"total":len(doc["features"]),"selected":len(selected),"invalid":rejected,"routes":selected,"property_keys":sorted({k for f in doc["features"] for k in (f.get("properties") or {})})}
+        report[key]={"source":url,"total":len(doc["features"]),"selected":len(selected),"invalid":rejected,"practices":dict(practices),"geometry_types":dict(geom_types),"routes":selected,"property_keys":sorted({k for f in doc["features"] for k in (f.get("properties") or {})})}
     (OUT/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
     print(json.dumps({k:{x:y for x,y in v.items() if x!="routes"} for k,v in report.items()},ensure_ascii=False))
 if __name__=="__main__": main()
