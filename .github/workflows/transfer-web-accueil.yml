@@ -1,0 +1,45 @@
+name: Transfert du build web public accueil
+on:
+  push:
+    branches: [transfer/web-accueil-20261213]
+permissions:
+  contents: write
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Récupérer uniquement le build destiné au site public
+        env:
+          BUILD_URL: "https://sdmntprdenmarkeast.oaiusercontent.com/files/00000000-e088-8210-8d75-502e05cfbdf2/raw?se=2026-12-13T12%3A22%3A30Z&sp=r&sv=2026-06-06&sr=b&scid=3086bf74-ecd2-5534-8561-724c2d1af78e&skoid=c30e7ce7-1f51-4051-a377-288cdba21c02&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-13T12%3A03%3A37Z&ske=2026-12-14T12%3A03%3A37Z&sks=b&skv=2026-06-06&sig=wMlTSc4%2BuB1qMp2%2BprUuOrLdc1EbxVX97WRT7MHWCRs%3D"
+        run: |
+          echo "::add-mask::$BUILD_URL"
+          curl --fail --silent --show-error --location "$BUILD_URL" -o "$RUNNER_TEMP/web.zip"
+          echo "107e356e5950d909a5ec0236fb042ec6f7c22edcdc89320f782aac236a4a327c  $RUNNER_TEMP/web.zip" | sha256sum -c -
+          python3 - <<'PY'
+          import os, zipfile, pathlib, json, shutil
+          z = zipfile.ZipFile(os.path.join(os.environ['RUNNER_TEMP'], 'web.zip'))
+          names = z.namelist()
+          assert 'index.html' in names and 'version.json' in names
+          assert json.loads(z.read('version.json'))['commit'] == 'f137008f608be73ecda7e785af06a9532c9c67d5'
+          for item in z.infolist():
+              p = pathlib.PurePosixPath(item.filename)
+              assert not p.is_absolute() and '..' not in p.parts
+              assert p.parts[0] in ('_expo', 'assets', 'index.html', 'manifest.webmanifest', 'metadata.json', 'icone-180.png', 'icone-192.png', 'icone-512.png', 'veille.mp4', 'version.json')
+              assert not (item.external_attr >> 16 & 0o170000) == 0o120000
+              if not item.is_dir():
+                  target = pathlib.Path('app').joinpath(*p.parts)
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  with z.open(item) as src, open(target, 'wb') as dst:
+                      shutil.copyfileobj(src, dst)
+          PY
+          git switch -c release/site-accueil-20261213
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- app
+          git diff --cached --stat
+          git commit -m "Version web : accueil programmable et personnalisable"
+          git push origin HEAD:refs/heads/release/site-accueil-20261213
