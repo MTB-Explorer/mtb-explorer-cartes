@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11",
+ "maj": "2026-12-14",
  "note": "Compétitions officielles (FFC, UCI, UEC). Régional/France : calendrier FFC relu chaque lundi. Europe/monde : scripts/competitions/internationales.json (sourcé). Généré par scripts/competitions/build_competitions.py, ne pas modifier à la main.",
  "niveaux": [
   {
@@ -55,119 +55,27 @@
  ],
  "competitions": [
   {
-   "id": "ffc-C6397007036",
-   "nom": "3e manche de la Coupe de Martinique de VTT",
+   "id": "ffc-C6397038012",
+   "nom": "GRAND PRIX VCL 228",
    "niveau": "region",
-   "type": "coupe",
+   "type": "course",
    "disciplines": [
     "xc"
    ],
-   "debut": "2026-12-12",
-   "fin": "2026-12-12",
+   "debut": "2026-12-19",
+   "fin": "2026-12-19",
    "datesConfirmees": true,
    "lieu": "Martinique",
    "pays": "France",
    "region": "Outre-mer",
    "dep": "972",
-   "site": "https://competitions.ffc.fr/calendrier/competition/2026/C6397007036/3e-manche-de-la-coupe-de-martinique-de-vtt/",
-   "inscription": "https://competitions.ffc.fr/calendrier/competition/2026/C6397007036/3e-manche-de-la-coupe-de-martinique-de-vtt/",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2026/C6397038012/grand-prix-vcl-228/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2026/C6397038012/grand-prix-vcl-228/",
    "source": "FFC",
    "origine": "ffc",
-   "organisateur": "TEAM PEDALE PILOTINE MAXO LOCATIONS",
-   "lat": 14.50883,
-   "lon": -60.89785,
-   "mois": "2026-12"
-  },
-  {
-   "id": "ffc-C4437196062",
-   "nom": "SAINT AVERTIN - Course de Noël - 20P U7-U13",
-   "niveau": "region",
-   "type": "course",
-   "disciplines": [
-    "bmx"
-   ],
-   "debut": "2026-12-12",
-   "fin": "2026-12-12",
-   "datesConfirmees": true,
-   "lieu": "",
-   "pays": "France",
-   "region": "",
-   "dep": "",
-   "site": "https://competitions.ffc.fr/calendrier/competition/2026/C4437196062/saint-avertin-course-de-noel-20p-u7-u13/",
-   "inscription": "https://competitions.ffc.fr/calendrier/competition/2026/C4437196062/saint-avertin-course-de-noel-20p-u7-u13/",
-   "source": "FFC",
-   "origine": "ffc",
-   "organisateur": "ST AVERTIN SPORTS BMX",
-   "mois": "2026-12"
-  },
-  {
-   "id": "ffc-C4437196067",
-   "nom": "ST AVERTIN - course de Noël - 20P 24P U15-U17",
-   "niveau": "region",
-   "type": "course",
-   "disciplines": [
-    "bmx"
-   ],
-   "debut": "2026-12-12",
-   "fin": "2026-12-12",
-   "datesConfirmees": true,
-   "lieu": "",
-   "pays": "France",
-   "region": "",
-   "dep": "",
-   "site": "https://competitions.ffc.fr/calendrier/competition/2026/C4437196067/st-avertin-course-de-noel-20p-24p-u15-u17/",
-   "inscription": "https://competitions.ffc.fr/calendrier/competition/2026/C4437196067/st-avertin-course-de-noel-20p-24p-u15-u17/",
-   "source": "FFC",
-   "origine": "ffc",
-   "organisateur": "ST AVERTIN SPORTS BMX",
-   "mois": "2026-12"
-  },
-  {
-   "id": "ffc-C4759058062",
-   "nom": "DUNKERQUE - Open VTT des Dunes de Flandre",
-   "niveau": "region",
-   "type": "course",
-   "disciplines": [
-    "xc"
-   ],
-   "debut": "2026-12-13",
-   "fin": "2026-12-13",
-   "datesConfirmees": true,
-   "lieu": "Nord",
-   "pays": "France",
-   "region": "Hauts-de-France",
-   "dep": "59",
-   "site": "https://competitions.ffc.fr/calendrier/competition/2026/C4759058062/dunkerque-open-vtt-des-dunes-de-flandre/",
-   "inscription": "https://competitions.ffc.fr/calendrier/competition/2026/C4759058062/dunkerque-open-vtt-des-dunes-de-flandre/",
-   "source": "FFC",
-   "origine": "ffc",
-   "organisateur": "O GRANDE SYNTHE",
-   "lat": 51.03072,
-   "lon": 2.337524,
-   "mois": "2026-12"
-  },
-  {
-   "id": "ffc-C6297062002",
-   "nom": "Enduro Des Sommets",
-   "niveau": "region",
-   "type": "course",
-   "disciplines": [
-    "enduro"
-   ],
-   "debut": "2026-12-13",
-   "fin": "2026-12-13",
-   "datesConfirmees": true,
-   "lieu": "La Réunion",
-   "pays": "France",
-   "region": "Outre-mer",
-   "dep": "974",
-   "site": "https://competitions.ffc.fr/calendrier/competition/2026/C6297062002/enduro-des-sommets/",
-   "inscription": "https://competitions.ffc.fr/calendrier/competition/2026/C6297062002/enduro-des-sommets/",
-   "source": "FFC",
-   "origine": "ffc",
-   "organisateur": "ASSOCIATION RUN RIDERS ORGANISATION",
-   "lat": -21.30635,
-   "lon": 55.64207,
+   "organisateur": "VÉLO CLUB LUCEEN 228",
+   "lat": 14.48554,
+   "lon": -60.94512,
    "mois": "2026-12"
   },
   {
@@ -244,6 +152,78 @@
    "mois": "2027-01"
   },
   {
+   "id": "ffc-C4107005029",
+   "nom": "randonee du bas vivarais",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "enduro"
+   ],
+   "debut": "2027-01-31",
+   "fin": "2027-01-31",
+   "datesConfirmees": true,
+   "lieu": "Ardèche",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "07",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/randonee-du-bas-vivarais/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/randonee-du-bas-vivarais/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "U.C. ALBENASSIENNE",
+   "lat": 44.64267,
+   "lon": 4.388053,
+   "mois": "2027-01"
+  },
+  {
+   "id": "ffc-C4126305001",
+   "nom": "BMX MOURS ROMANS TROPHEE DE LA RAVIOLE BMX 20 et 24 Pouces",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-02-06",
+   "fin": "2027-02-06",
+   "datesConfirmees": true,
+   "lieu": "Drôme",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "26",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4126305001/bmx-mours-romans-trophee-de-la-raviole-bmx-20-et-24-pouces/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4126305001/bmx-mours-romans-trophee-de-la-raviole-bmx-20-et-24-pouces/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "BMX MOURS-ROMANS",
+   "lat": 45.07101,
+   "lon": 5.059239,
+   "mois": "2027-02"
+  },
+  {
+   "id": "ffc-C5383051004",
+   "nom": "GASSIN 83 ENDURO DES 3 CAPS - VTT ENDURO",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "enduro"
+   ],
+   "debut": "2027-02-14",
+   "fin": "2027-02-14",
+   "datesConfirmees": true,
+   "lieu": "Var",
+   "pays": "France",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "dep": "83",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C5383051004/gassin-83-enduro-des-3-caps-vtt-enduro/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C5383051004/gassin-83-enduro-des-3-caps-vtt-enduro/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "AC GASSINOIS",
+   "lat": 43.23921,
+   "lon": 6.586175,
+   "mois": "2027-02"
+  },
+  {
    "id": "ffc-4914300002",
    "nom": "INDOOR DE CAEN (NORM)",
    "niveau": "france",
@@ -266,7 +246,8 @@
    "organisateur": "CAEN BMX",
    "lat": 49.1848,
    "lon": -0.3698017,
-   "mois": "2027-02"
+   "mois": "2027-02",
+   "grandId": "caen-bmx-indoor-2027"
   },
   {
    "id": "ffc-5384236007",
@@ -318,6 +299,105 @@
    "mois": "2027-02"
   },
   {
+   "id": "ffc-C5023029116",
+   "nom": "GUERET - VTT CHABRIERES - TDJV (U7 à U15)",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-02-27",
+   "fin": "2027-02-27",
+   "datesConfirmees": true,
+   "lieu": "Creuse",
+   "pays": "France",
+   "region": "Nouvelle-Aquitaine",
+   "dep": "23",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C5023029116/gueret-vtt-chabrieres-tdjv-u7-a-u15/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C5023029116/gueret-vtt-chabrieres-tdjv-u7-a-u15/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "CREUSE OXYGENE",
+   "lat": 46.16321,
+   "lon": 1.870787,
+   "mois": "2027-02",
+   "grandId": "chabrieres-vtt-2027"
+  },
+  {
+   "id": "ffc-C5023029113",
+   "nom": "GUERET - VTT CHABRIERES - toutes disciplines - (el pro à u17)",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-02-27",
+   "fin": "2027-02-27",
+   "datesConfirmees": true,
+   "lieu": "Creuse",
+   "pays": "France",
+   "region": "Nouvelle-Aquitaine",
+   "dep": "23",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C5023029113/gueret-vtt-chabrieres-toutes-disciplines-el-pro-a-u17/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C5023029113/gueret-vtt-chabrieres-toutes-disciplines-el-pro-a-u17/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "CREUSE OXYGENE",
+   "lat": 46.16321,
+   "lon": 1.870787,
+   "mois": "2027-02",
+   "grandId": "chabrieres-vtt-2027"
+  },
+  {
+   "id": "ffc-C4169112006",
+   "nom": "DARDILLY CHAMPIONNAT AIN RHONE BMX 20 POUCES",
+   "niveau": "region",
+   "type": "championnat",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-03-06",
+   "fin": "2027-03-06",
+   "datesConfirmees": true,
+   "lieu": "Rhône",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "69",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4169112006/dardilly-championnat-ain-rhone-bmx-20-pouces/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4169112006/dardilly-championnat-ain-rhone-bmx-20-pouces/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "BMX VTT DARDILLY",
+   "lat": 45.812,
+   "lon": 4.74664,
+   "mois": "2027-03"
+  },
+  {
+   "id": "ffc-C5023029114",
+   "nom": "GUERET - RANDURO DES MONTS DE GUÉRET (RANDONNÉE Vtt Enduro)",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "enduro"
+   ],
+   "debut": "2027-03-06",
+   "fin": "2027-03-06",
+   "datesConfirmees": true,
+   "lieu": "Creuse",
+   "pays": "France",
+   "region": "Nouvelle-Aquitaine",
+   "dep": "23",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C5023029114/gueret-randuro-des-monts-de-gueret-randonnee-vtt-enduro/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C5023029114/gueret-randuro-des-monts-de-gueret-randonnee-vtt-enduro/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "CREUSE OXYGENE",
+   "lat": 46.16321,
+   "lon": 1.870787,
+   "mois": "2027-03",
+   "grandId": "randuro-des-monts-de-gueret-2027"
+  },
+  {
    "id": "ffc-C4163097016",
    "nom": "Coupe Auvergne Rhône Alpes BMX - COURNON",
    "niveau": "region",
@@ -366,6 +446,31 @@
    "mois": "2027-03"
   },
   {
+   "id": "ffc-C4126248014",
+   "nom": "Trophée Jeunes Vététistes de Die",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-03-14",
+   "fin": "2027-03-14",
+   "datesConfirmees": true,
+   "lieu": "Drôme",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "26",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4126248014/trophee-jeunes-vetetistes-de-die/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4126248014/trophee-jeunes-vetetistes-de-die/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "CLUB CYCLISTE DE DIE",
+   "lat": 44.74822,
+   "lon": 5.376408,
+   "mois": "2027-03",
+   "grandId": "rando-des-3-plateaux-2027"
+  },
+  {
    "id": "ffc-4976314001",
    "nom": "COUPE DE FRANCE BMX RACING #1 & #2 - Bolbec (NORM)",
    "niveau": "france",
@@ -411,6 +516,30 @@
    "organisateur": "MAD ET MOSELLE SINGLETRACK",
    "lat": 49.06538,
    "lon": 6.04478,
+   "mois": "2027-03"
+  },
+  {
+   "id": "ffc-C4142109002",
+   "nom": "ST PAUL EN JAREZ COUPE DEPARTEMENTALE BMX 20 POUCES",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-03-20",
+   "fin": "2027-03-20",
+   "datesConfirmees": true,
+   "lieu": "Loire",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "42",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4142109002/st-paul-en-jarez-coupe-departementale-bmx-20-pouces/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4142109002/st-paul-en-jarez-coupe-departementale-bmx-20-pouces/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "BMX ST PAUL VALLEE DU GIER",
+   "lat": 45.41828,
+   "lon": 4.589193,
    "mois": "2027-03"
   },
   {
@@ -606,6 +735,30 @@
    "mois": "2027-04"
   },
   {
+   "id": "ffc-C4142026017",
+   "nom": "UNION BMX DU ROANNAIS",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-04-04",
+   "fin": "2027-04-04",
+   "datesConfirmees": true,
+   "lieu": "Loire",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "42",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4142026017/union-bmx-du-roannais-/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4142026017/union-bmx-du-roannais-/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "UNION BMX DU ROANNAIS",
+   "lat": 46.04291,
+   "lon": 4.033756,
+   "mois": "2027-04"
+  },
+  {
    "id": "ffc-4891315001",
    "nom": "CHALLENGE FRANCE NORD-EST #1 - Montgeron (IDFR)",
    "niveau": "france",
@@ -702,6 +855,30 @@
    "mois": "2027-04"
   },
   {
+   "id": "ffc-C4126248015",
+   "nom": "Championnat Régional VTT XCO Die",
+   "niveau": "region",
+   "type": "championnat",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-04-11",
+   "fin": "2027-04-11",
+   "datesConfirmees": true,
+   "lieu": "Drôme",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "26",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4126248015/championnat-regional-vtt-xco-die/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4126248015/championnat-regional-vtt-xco-die/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "CLUB CYCLISTE DE DIE",
+   "lat": 44.74822,
+   "lon": 5.376408,
+   "mois": "2027-04"
+  },
+  {
    "id": "ffc-C4163027071",
    "nom": "TDJV JOB",
    "niveau": "region",
@@ -766,6 +943,30 @@
    "site": "https://www.uci.org/pressrelease/the-uci-unveils-the-calendars-for-the-2026-to-2028-editions-of-the-uci-world/2OgvKmKB5XbtoUcQgAH55b",
    "source": "https://www.uci.org/pressrelease/the-uci-unveils-the-calendars-for-the-2026-to-2028-editions-of-the-uci-world/2OgvKmKB5XbtoUcQgAH55b",
    "origine": "liste",
+   "mois": "2027-04"
+  },
+  {
+   "id": "ffc-C4143002002",
+   "nom": "SAINTE SIGOLENE - TROPHEE REGIONAL JEUNES VETETISTES #2",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-04-24",
+   "fin": "2027-04-25",
+   "datesConfirmees": true,
+   "lieu": "Haute-Loire",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "43",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4143002002/sainte-sigolene-trophee-regional-jeunes-vetetistes-2/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4143002002/sainte-sigolene-trophee-regional-jeunes-vetetistes-2/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "GOLENE EVASION.",
+   "lat": 45.24704,
+   "lon": 4.228516,
    "mois": "2027-04"
   },
   {
@@ -958,7 +1159,8 @@
    "organisateur": "LEMPDES BMX AUVERGNE",
    "lat": 45.77248,
    "lon": 3.192957,
-   "mois": "2027-05"
+   "mois": "2027-05",
+   "grandId": "la-tazenat-2027"
   },
   {
    "id": "ffc-5109326001",
@@ -1006,6 +1208,55 @@
    "organisateur": "AIN'PULSION COTIERE BMX",
    "lat": 45.81692,
    "lon": 5.01841,
+   "mois": "2027-05"
+  },
+  {
+   "id": "ffc-C4115060104",
+   "nom": "La Pastourelle",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-05-15",
+   "fin": "2027-05-15",
+   "datesConfirmees": true,
+   "lieu": "Cantal",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "15",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4115060104/la-pastourelle/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4115060104/la-pastourelle/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "A C V AURILLACOIS",
+   "lat": 45.14509,
+   "lon": 2.496227,
+   "mois": "2027-05"
+  },
+  {
+   "id": "ffc-C4115060105",
+   "nom": "La Pastourelle VTTAE",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc",
+    "vttae"
+   ],
+   "debut": "2027-05-16",
+   "fin": "2027-05-16",
+   "datesConfirmees": true,
+   "lieu": "Cantal",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "15",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4115060105/la-pastourelle-vttae/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4115060105/la-pastourelle-vttae/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "A C V AURILLACOIS",
+   "lat": 45.14509,
+   "lon": 2.496227,
    "mois": "2027-05"
   },
   {
@@ -1100,6 +1351,30 @@
    "mois": "2027-05"
   },
   {
+   "id": "ffc-C4169119005",
+   "nom": "NEUVILLE - COUPE AIN/RHONE METROPOLE DE LYON BMX 20 POUCES",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-05-22",
+   "fin": "2027-05-22",
+   "datesConfirmees": true,
+   "lieu": "Rhône",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "69",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4169119005/neuville-coupe-ainrhone-metropole-de-lyon-bmx-20-pouces/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4169119005/neuville-coupe-ainrhone-metropole-de-lyon-bmx-20-pouces/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "BMX NEUVILLE",
+   "lat": 45.88293,
+   "lon": 4.843736,
+   "mois": "2027-05"
+  },
+  {
    "id": "ffc-C4163116012",
    "nom": "SUPER BESSE - TROPHEE REGIONAL JEUNES VETETISTES",
    "niveau": "region",
@@ -1170,6 +1445,30 @@
    "mois": "2027-05"
   },
   {
+   "id": "ffc-C4143156008",
+   "nom": "TDJV BLANZAC - EC",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-05-29",
+   "fin": "2027-05-29",
+   "datesConfirmees": true,
+   "lieu": "Haute-Loire",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "43",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4143156008/tdjv-blanzac-ec/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4143156008/tdjv-blanzac-ec/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "UNION CYCLISTE LE PUY EN VELAY",
+   "lat": 45.11078,
+   "lon": 3.850371,
+   "mois": "2027-05"
+  },
+  {
    "id": "ffc-C4142043053",
    "nom": "TDJV SAVIGNEUX TRIAL ET XCE",
    "niveau": "region",
@@ -1191,6 +1490,30 @@
    "organisateur": "V.V. SAVIGNOLAIS",
    "lat": 45.62239,
    "lon": 4.100396,
+   "mois": "2027-05"
+  },
+  {
+   "id": "ffc-C4143156016",
+   "nom": "BLANZAC - COUPE AUVERGNE-RHONE-ALPES VTT XCO",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-05-30",
+   "fin": "2027-05-30",
+   "datesConfirmees": true,
+   "lieu": "Haute-Loire",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "43",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4143156016/blanzac-coupe-auvergne-rhone-alpes-vtt-xco-/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4143156016/blanzac-coupe-auvergne-rhone-alpes-vtt-xco-/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "UNION CYCLISTE LE PUY EN VELAY",
+   "lat": 45.11078,
+   "lon": 3.850371,
    "mois": "2027-05"
   },
   {
@@ -1542,6 +1865,30 @@
    "mois": "2027-06"
   },
   {
+   "id": "ffc-C4126303010",
+   "nom": "PORTES LES VALENCE - TROPHEE DES FAMILLES - 20 POUCES",
+   "niveau": "france",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-06-26",
+   "fin": "2027-06-26",
+   "datesConfirmees": true,
+   "lieu": "Drôme",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "26",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4126303010/portes-les-valence-trophee-des-familles-20-pouces/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4126303010/portes-les-valence-trophee-des-familles-20-pouces/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "B.C. PORTOIS",
+   "lat": 44.87578,
+   "lon": 4.884083,
+   "mois": "2027-06"
+  },
+  {
    "id": "ffc-C4142027003",
    "nom": "CHAMPIONNAT DE LA LOIRE VTT XCO",
    "niveau": "region",
@@ -1563,6 +1910,54 @@
    "organisateur": "UNITEAM CYCLING",
    "lat": 45.49033,
    "lon": 4.250265,
+   "mois": "2027-06"
+  },
+  {
+   "id": "ffc-C4115014058",
+   "nom": "Lioran DH CUP",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "descente"
+   ],
+   "debut": "2027-06-26",
+   "fin": "2027-06-27",
+   "datesConfirmees": true,
+   "lieu": "Cantal",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "15",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4115014058/lioran-dh-cup/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4115014058/lioran-dh-cup/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "V C PAYS DE SAINT-FLOUR",
+   "lat": 45.10352,
+   "lon": 2.78285,
+   "mois": "2027-06"
+  },
+  {
+   "id": "ffc-C4173048001",
+   "nom": "TDJV Saint François Longchamp",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-06-27",
+   "fin": "2027-06-27",
+   "datesConfirmees": true,
+   "lieu": "Savoie",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "73",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4173048001/tdjv-saint-francois-longchamp/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4173048001/tdjv-saint-francois-longchamp/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "ACADEMY WH",
+   "lat": 45.4121,
+   "lon": 6.373806,
    "mois": "2027-06"
   },
   {
@@ -2051,6 +2446,30 @@
    "mois": "2027-09"
   },
   {
+   "id": "ffc-C4163116016",
+   "nom": "BESSE - COUPE AUVERGNE-RHÔNE-ALPES ENDURO",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "enduro"
+   ],
+   "debut": "2027-09-04",
+   "fin": "2027-09-05",
+   "datesConfirmees": true,
+   "lieu": "Puy-de-Dôme",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "63",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4163116016/besse-coupe-auvergne-rhone-alpes-enduro/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4163116016/besse-coupe-auvergne-rhone-alpes-enduro/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "VELO CLUB DE BESSE",
+   "lat": 45.49678,
+   "lon": 2.907039,
+   "mois": "2027-09"
+  },
+  {
    "id": "ffc-C4163116019",
    "nom": "ENDURO KID SUPER BESSE",
    "niveau": "region",
@@ -2227,6 +2646,54 @@
    "mois": "2027-09"
   },
   {
+   "id": "ffc-C4169063001",
+   "nom": "AMPLEPUIS - COUPE AIN/RHONE METROPOLE DE LYON BMX 20 POUCES",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-09-25",
+   "fin": "2027-09-25",
+   "datesConfirmees": true,
+   "lieu": "Rhône",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "69",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4169063001/amplepuis-coupe-ainrhone-metropole-de-lyon-bmx-20-pouces/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4169063001/amplepuis-coupe-ainrhone-metropole-de-lyon-bmx-20-pouces/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "VAL DE REINS CYCLISTE",
+   "lat": 45.9652,
+   "lon": 4.326763,
+   "mois": "2027-09"
+  },
+  {
+   "id": "ffc-C4138072039",
+   "nom": "SEYSSINS - TDJV DE SEYSSINS EC",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-09-26",
+   "fin": "2027-09-26",
+   "datesConfirmees": true,
+   "lieu": "Isère",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "38",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4138072039/seyssins-tdjv-de-seyssins-ec/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4138072039/seyssins-tdjv-de-seyssins-ec/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "CYCL SEYSSINET SEYSSINS",
+   "lat": 45.15486,
+   "lon": 5.675454,
+   "mois": "2027-09"
+  },
+  {
    "id": "cdm-bmx-sarasota-2027",
    "nom": "Coupe du monde UCI BMX Racing · manches 7 et 8",
    "niveau": "monde",
@@ -2287,6 +2754,30 @@
    "mois": "2027-10"
   },
   {
+   "id": "ffc-C4142026018",
+   "nom": "UNION BMX DU ROANNAIS",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-10-10",
+   "fin": "2027-10-10",
+   "datesConfirmees": true,
+   "lieu": "Loire",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "42",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4142026018/union-bmx-du-roannais/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4142026018/union-bmx-du-roannais/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "UNION BMX DU ROANNAIS",
+   "lat": 46.09195,
+   "lon": 4.063321,
+   "mois": "2027-10"
+  },
+  {
    "id": "ffc-C4126320012",
    "nom": "Trophée Ellip 6",
    "niveau": "region",
@@ -2333,6 +2824,78 @@
    "lat": 45.74297,
    "lon": 3.186876,
    "mois": "2027-10"
+  },
+  {
+   "id": "ffc-C4107004009",
+   "nom": "TROPHEE DE LA CHATAIGNE 20 pouces LAVILLEDIEU",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-10-30",
+   "fin": "2027-10-30",
+   "datesConfirmees": true,
+   "lieu": "Ardèche",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "07",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4107004009/trophee-de-la-chataigne-20-pouces-lavilledieu/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4107004009/trophee-de-la-chataigne-20-pouces-lavilledieu/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "BMX RIDERS 07",
+   "lat": 44.65995,
+   "lon": 4.515928,
+   "mois": "2027-10"
+  },
+  {
+   "id": "ffc-C4107004010",
+   "nom": "TROPHEE DE LA CHATAIGNE 24 pouces - LAVILLEDIEU",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-11-01",
+   "fin": "2027-11-01",
+   "datesConfirmees": true,
+   "lieu": "Ardèche",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "07",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4107004010/trophee-de-la-chataigne-24-pouces-lavilledieu/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4107004010/trophee-de-la-chataigne-24-pouces-lavilledieu/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "BMX RIDERS 07",
+   "lat": 44.65995,
+   "lon": 4.515928,
+   "mois": "2027-11"
+  },
+  {
+   "id": "ffc-C4126305022",
+   "nom": "BMX MOURS ROMANS - TROPHEE RENE VICAT - 20 et 24 POUCES",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-11-27",
+   "fin": "2027-11-27",
+   "datesConfirmees": true,
+   "lieu": "Drôme",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "26",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4126305022/bmx-mours-romans-trophee-rene-vicat-20-et-24-pouces/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4126305022/bmx-mours-romans-trophee-rene-vicat-20-et-24-pouces/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "BMX MOURS-ROMANS",
+   "lat": 45.07101,
+   "lon": 5.059239,
+   "mois": "2027-11"
   }
  ]
 }
