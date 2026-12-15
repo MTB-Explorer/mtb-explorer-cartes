@@ -124,7 +124,10 @@ def merge_into(base, extra):
         for k in ('debut', 'fin', 'mois', 'edition'): base[k] = extra[k]
         base['source'] = extra['source']
     if extra.get('verifieLe') and (extra['verifieLe'] > (base.get('verifieLe') or '')): base['verifieLe'] = extra['verifieLe']
-    if extra.get('statut') in ('reporte', 'annule'): base['statut'] = extra['statut']
+    # report : toute source récente ; annulation : seulement avec une preuve officielle (page de l'organisateur/fédération)
+    if extra.get('statut') == 'reporte': base['statut'] = 'reporte'
+    elif extra.get('statut') == 'annule' and str(extra.get('preuve') or '').startswith('http'):
+        base['statut'] = 'annule'; base['preuve'] = extra['preuve']
     if not base.get('derniere') and extra.get('derniere') and not base.get('datesConfirmees'): base['derniere'] = extra['derniere']
     base['importance'] = max(base.get('importance') or 1, extra.get('importance') or 1)
     for k in ('accroche', 'accrocheEn', 'pays', 'dep'):
