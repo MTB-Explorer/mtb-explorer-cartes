@@ -7226,6 +7226,85 @@
    "organisateur": "Cyclo Club Mérindol",
    "federation": "FFVélo",
    "reserve": "Autorisation administrative en attente"
+  },
+  {
+   "id": "que-du-bonheur-saint-pons-la-calm-2027",
+   "nom": "Que du Bonheur",
+   "debut": "2027-01-17",
+   "lieu": "Saint-Pons-la-Calm",
+   "lat": 44.105,
+   "lon": 4.554,
+   "site": "https://www.asccbm-cyclo-bagnols-sur-ceze.com/",
+   "source": "https://veloenfrance.fr/randonnee/que-bonheur-labellisee-verte-tout-terrain-janvier-2027",
+   "aussi": [
+    "https://vetete.com/que-du-bonheur-18eme-edition-a-saint-pons-la-calm-le-dimanche-17-janvier-2027",
+    "https://www.vttrando.fr/evenement/que-du-bonheur-labellisee-verte-tout-terrain/"
+   ],
+   "organisateur": "ASBM-Cyclo",
+   "disciplines": [
+    "rando",
+    "vtt",
+    "vttae",
+    "gravel"
+   ],
+   "accroche": "Randonnée VTT de 18 à 50 km, gravel 80 km, départ salle des fêtes",
+   "accrocheEn": "18–50 km MTB ride and 80 km gravel ride",
+   "edition": 2027,
+   "fin": "2027-01-17",
+   "mois": "2027-01",
+   "datesConfirmees": true,
+   "dep": "30",
+   "region": "Occitanie",
+   "pays": "FR",
+   "cat": "rando",
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "importance": 1,
+   "origine": "veille-sorties-locales-2027-12-15-c",
+   "credit": "Visuel MTB Explorer · infos : veloenfrance.fr",
+   "verifieLe": "2026-12-15",
+   "precisionCoordonnees": "depart",
+   "sourceCoordonnees": "https://veloenfrance.fr/randonnee/que-bonheur-labellisee-verte-tout-terrain-janvier-2027",
+   "federation": "FFVélo"
+  },
+  {
+   "id": "rallye-vtt-des-capitelles-aramon-2027",
+   "nom": "Rallye VTT des Capitelles – souvenir Cyril",
+   "debut": "2027-04-11",
+   "lieu": "Aramon",
+   "lat": 43.896,
+   "lon": 4.68,
+   "site": "https://cycloaramon.blog4ever.com/",
+   "source": "https://veloenfrance.fr/randonnee/129191-randonnee-des-capitelles-souvenir-cyril",
+   "aussi": [
+    "https://vetete.com/la-29eme-randonnee-rallye-vtt-des-capitelles-a-aramon-le-dimanche-11-avril-2027"
+   ],
+   "organisateur": "ASS.SP.GAZELEC GARDOIS CYCLO ARAMON",
+   "disciplines": [
+    "rando",
+    "vtt"
+   ],
+   "accroche": "Randonnée VTT de 15 à 45 km, avenue de Saint-Martin",
+   "accrocheEn": "15–45 km MTB ride, Avenue de Saint-Martin",
+   "edition": 2027,
+   "fin": "2027-04-11",
+   "mois": "2027-04",
+   "datesConfirmees": true,
+   "dep": "30",
+   "region": "Occitanie",
+   "pays": "FR",
+   "cat": "rando",
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "importance": 1,
+   "origine": "veille-sorties-locales-2027-12-15-c",
+   "credit": "Visuel MTB Explorer · infos : veloenfrance.fr",
+   "verifieLe": "2026-12-15",
+   "precisionCoordonnees": "depart",
+   "sourceCoordonnees": "https://veloenfrance.fr/randonnee/129191-randonnee-des-capitelles-souvenir-cyril",
+   "federation": "FFVélo"
   }
  ]
 }
