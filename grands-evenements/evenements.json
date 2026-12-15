@@ -7185,6 +7185,47 @@
    "rayonKm": 30,
    "credit": "Visuel MTB Explorer · infos : sambonitaine.blog4ever.com",
    "origine": "randos-france"
+  },
+  {
+   "id": "merandolaise-2027",
+   "nom": "La méRANDOlaise",
+   "edition": 2027,
+   "debut": "2027-02-21",
+   "fin": "2027-02-21",
+   "mois": "2027-02",
+   "datesConfirmees": true,
+   "lieu": "Mérindol",
+   "dep": "84",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 43.755,
+   "lon": 5.202,
+   "cat": "rando",
+   "disciplines": [
+    "rando",
+    "vtt",
+    "vttae"
+   ],
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "site": "http://www.cycloclubmerindol.fr/",
+   "source": "https://veloenfrance.fr/randonnee/merandolaise-2027-fevrier-2027",
+   "aussi": [
+    "https://www.merindol.fr/fr/agenda/la-merandolaise-15eme-edition-1",
+    "https://vetete.com/la-16eme-randonnee-vtt-la-merandolaise-a-merindol-le-dimanche-21-fevrier-2027"
+   ],
+   "accroche": "Randonnée de 20 à 51 km, sous réserve d’autorisation administrative",
+   "accrocheEn": "20–51 km MTB ride, subject to administrative approval",
+   "credit": "Visuel MTB Explorer · infos : veloenfrance.fr",
+   "pays": "FR",
+   "importance": 1,
+   "origine": "veille-sorties-locales-2027-12-15-b",
+   "verifieLe": "2026-12-15",
+   "precisionCoordonnees": "depart",
+   "sourceCoordonnees": "https://veloenfrance.fr/randonnee/merandolaise-2027-fevrier-2027",
+   "organisateur": "Cyclo Club Mérindol",
+   "federation": "FFVélo",
+   "reserve": "Autorisation administrative en attente"
   }
  ]
 }
