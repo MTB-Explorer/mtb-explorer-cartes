@@ -16,7 +16,7 @@ def asset(p,t,mat="MAKESKIN"):
 cl=[("clothes/elvs_crude_t-shirt_male/elvs_crude_t-shirt_male.mhclo","Clothes"),("clothes/toigo_wool_pants/toigo_wool_pants.mhclo","Clothes"),("clothes/shoes06/shoes06.mhclo","Clothes")] if M else \
     [("clothes/joepal_crude_t-shirt_female/joepal_crude_t-shirt_female.mhclo","Clothes"),("clothes/toigo_wool_pants/toigo_wool_pants.mhclo","Clothes"),("clothes/shoes06/shoes06.mhclo","Clothes")]
 parts=[("hair/short02/short02.mhclo","Hair") if M else ("hair/ponytail01/ponytail01.mhclo","Hair"),
- ("eyebrows/eyebrow001/eyebrow001.mhclo","Eyebrows"),("eyelashes/eyelashes01/eyelashes01.mhclo","Eyelashes"),("eyes/high-poly/high-poly.mhclo","Eyes"),("teeth/teeth_base/teeth_base.mhclo","Teeth")]
+ ("eyelashes/eyelashes01/eyelashes01.mhclo","Eyelashes"),("eyes/high-poly/high-poly.mhclo","Eyes"),("teeth/teeth_base/teeth_base.mhclo","Teeth")]
 objs=[]
 for p,t in parts+cl:
     try: objs.append((p,asset(p,t,"PROCEDURAL_EYES" if t=="Eyes" else "MAKESKIN")))
@@ -98,15 +98,63 @@ for p,o in objs:
                         if l.to_node==n and l.to_socket.name=='Base Color': m.node_tree.links.remove(l)
                     n.inputs['Base Color'].default_value=c;n.inputs['Roughness'].default_value=0.92;n.inputs['Specular IOR Level'].default_value=0.15
 
+
+def photo_face():
+    import json,bmesh
+    info=json.load(open(f'/tmp/work/face_{who}.json'));W,H=info['W'],info['H'];E=info['E'];d=info['d'];Mp=info['M']
+    arm0=[o for o in bpy.data.objects if o.type=='ARMATURE'][0]
+    eL=arm0.matrix_world@arm0.data.bones['eye.L'].head_local;eR=arm0.matrix_world@arm0.data.bones['eye.R'].head_local
+    ex=(eL.x+eR.x)/2;ez=(eL.z+eR.z)/2;dw=abs(eL.x-eR.x)
+    # bouche : centre des polygones du matériau lèvres
+    mi=[i for i,sl in enumerate(h.material_slots) if sl.material and 'lips' in sl.material.name]
+    dg0=bpy.context.evaluated_depsgraph_get();ev=h.evaluated_get(dg0);mesh=h.data;pts=[]
+    mz=ez-0.062
+    print("LANDMARKS",ex,ez,dw,mz)
+    kx=dw/d;kz=(ez-mz)/(Mp[1]-E[1])
+    PV=[v.co.copy() for v in mesh.vertices]
+    sk=mesh.shape_keys
+    if sk:
+        basis=sk.reference_key
+        for kb in sk.key_blocks:
+            if kb==basis or kb.mute or abs(kb.value)<1e-6 or kb.relative_key!=basis: continue
+            for i in range(len(PV)): PV[i]+=(kb.data[i].co-basis.data[i].co)*kb.value
+    print("TOPZ",max(v.z for v in PV))
+    uv=mesh.uv_layers.new(name="face")
+    for poly in mesh.polygons:
+        for li in poly.loop_indices:
+            co=h.matrix_world@PV[mesh.loops[li].vertex_index]
+            px=E[0]+(co.x-ex)/kx;py=E[1]-(co.z-ez)/kz
+            uv.data[li].uv=(px/W,1-py/H)
+    img=bpy.data.images.load(f'/tmp/work/face_{who}.png');img.alpha_mode='STRAIGHT'
+    for nt,n in bsdf_nodes(h):
+        bc=n.inputs['Base Color'];src=[l for l in nt.links if l.to_socket==bc]
+        if not src: continue
+        um=nt.nodes.new('ShaderNodeUVMap');um.uv_map='face'
+        tx=nt.nodes.new('ShaderNodeTexImage');tx.image=img;tx.extension='CLIP';nt.links.new(um.outputs[0],tx.inputs[0])
+        geo=nt.nodes.new('ShaderNodeNewGeometry');sp=nt.nodes.new('ShaderNodeSeparateXYZ');nt.links.new(geo.outputs['Normal'],sp.inputs[0])
+        fr=nt.nodes.new('ShaderNodeMath');fr.operation='MULTIPLY';fr.use_clamp=True;fr.inputs[1].default_value=-2.5;nt.links.new(sp.outputs[1],fr.inputs[0])
+        fa=nt.nodes.new('ShaderNodeMath');fa.operation='MULTIPLY';nt.links.new(tx.outputs[1],fa.inputs[0]);nt.links.new(fr.outputs[0],fa.inputs[1])
+        mix=nt.nodes.new('ShaderNodeMix');mix.data_type='RGBA'
+        nt.links.new(fa.outputs[0],mix.inputs[0]);nt.links.new(src[0].from_socket,mix.inputs[6]);nt.links.new(tx.outputs[0],mix.inputs[7]);nt.links.remove(src[0]);nt.links.new(mix.outputs[2],bc)
+
+# yeux marron (iris)
+for p,o in objs:
+    if p.startswith("eyes"):
+        for sl in o.material_slots:
+            for n in sl.material.node_tree.nodes:
+                if n.type=='GROUP':
+                    for k,v in (('IrisMajorColor',(0.10,0.045,0.015,1)),('IrisMinorColor',(0.20,0.10,0.04,1)),('IrisSection4Color',(0.05,0.025,0.01,1))):
+                        if k in n.inputs: n.inputs[k].default_value=v
 # teint, cheveux
 for p,o in objs:
-    if p.startswith("hair"): tint(o,(0.20,0.11,0.06,1) if M else (0.38,0.24,0.12,1),1.0)
+    if p.startswith("hair"): tint(o,(0.20,0.11,0.06,1) if M else (0.50,0.40,0.28,1),1.0)
     if p.startswith("eyebrows"): tint(o,(0.25,0.15,0.08,1),1.0)
 tint(h,(1.0,0.86,0.76,1),1.0)
-if M: stubble(h)
+
 # sourire
+photo_face()
 try:
-    FaceService.set_expression(h,{"mouthSmileLeft":0.75,"mouthSmileRight":0.75,"cheekSquintLeft":0.4,"cheekSquintRight":0.4,"eyeSquintLeft":0.2,"eyeSquintRight":0.2,"browInnerUp":0.1})
+    pass #FaceService.set_expression(h,{"mouthSmileLeft":0.75,"mouthSmileRight":0.75,"cheekSquintLeft":0.4,"cheekSquintRight":0.4,"eyeSquintLeft":0.2,"eyeSquintRight":0.2,"browInnerUp":0.1})
 except Exception as e: print("EXPRFAIL",e)
 arm=[o for o in bpy.data.objects if o.type=='ARMATURE'][0]
 print("BONES",[b.name for b in arm.data.bones if any(k in b.name for k in('wrist','spine','lowerarm'))])
