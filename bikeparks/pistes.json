@@ -1,0 +1,5255 @@
+{
+ "version": 1,
+ "maj": "2026-12-15",
+ "regle": "Relevé d'après les plans officiels ; champ null = non lisible/non publié, jamais estimé ; couleur et difficulté = telles que publiées par le parc.",
+ "parcs": {
+  "bp-alpe-d-huez-bike-park": {
+   "id": "bp-alpe-d-huez-bike-park",
+   "nom": "Alpe d'Huez Bike Park",
+   "source": {
+    "url_plan": "https://www.alpedhuez.com/wp-content/uploads/2021/12/ALPE-DHUEZ-PLAN-VTT-2025-1.pdf",
+    "url_page": "https://www.alpedhuez.com/en/selections-apidae/ete_vtt-40191-selections-apidae/bike-park-alpe-dhuez-2/",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "2025"
+   },
+   "statut": "partiel",
+   "attendues": 25,
+   "pistes": [
+    {
+     "nom": "Marmotland",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "3 km, -250 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Easy Rider",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "2,5 km, -250 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Central Park",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,5 km, -150 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Dual Rookie",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,5 km, -80 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Va Rouler l'Agneau",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "2,5 km, -250 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Chuck N'Aurisk (Auris-en-Oisans)",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,6 km, -265 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Run DMC",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "2,4 km, -250 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Les Mélèzes",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,8 km, -330 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Hot Road",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "3 km, -250 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Jacques C'Lère",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,8 km, -250 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Factauris (Auris-en-Oisans)",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,6 km, -265 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Huez Coast",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "3,8 km, -300 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Rock & Wood",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,8 km, -250 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "La Redos (Auris-en-Oisans)",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,3 km, -265 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Poutran",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "3,2 km, -530 m; 'POUTRAN fermée, cause rénovation' (accès depuis L3); couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "Flow Trail du Rif Nel",
+     "couleur": "violette",
+     "difficulte_officielle": null,
+     "type": "flow",
+     "note": "2 km, -50 m; bandeau violet, couleur hors échelle verte/bleue/rouge/noire; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN15 L'Endupâtre",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "5 km, -535 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN14 La Marcel",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "2,2 km, -300 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN13 Villard Côte Ouest",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "6 km, -535 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN8 Chemin du Lac du Verney",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "8 km, -530 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN3 La Forêt de Sardonne",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "9 km, -610 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN2 Chemin des Combes",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "8 km, -70 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN4 Le Boulangeard",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "4,5 km, -630 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN5 La Brayette Express",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "10 km, -1380 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN12 Les Crêtes de Villard",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "7 km, -535 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN7 Crazy Mustang",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "10 km, -800 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN11 La Mad'Oz",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "4,5 km, -746 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN1 La Mégavalanche",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "20 km, -2610 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN6 La Forêt de l'Ours",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "8 km, -780 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN9 Les Balcons",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "3,5 km, -700 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    },
+    {
+     "nom": "EN10 La K'lif",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "6,7 km, -700 m; couleur du bandeau de ligne du tableau officiel (pas de difficulté écrite)"
+    }
+   ],
+   "remarques": "Plan 2025 (11/06/2025) car le plan 2026 n'a pas pu être téléchargé (lien de la page vide; URL 2026 trouvée par recherche = 404). Presse 2026: 25 pistes de descente, 8 enduro (non vérifié sur plan). Le plan 2025 listait 15 DH + Flow Trail Rif Nel (certaines remontées fermées pour rénovation en 2025, d'où moins de pistes) et 15 enduro (EN1-EN15). La Giraudienne (nouvelle verte 2026) absente. Itinéraires rando/découverte/liaison non comptés. Aucune difficulté écrite: couleur = bandeau de ligne du tableau (légende enduro: Très facile=vert, Facile=bleu, Difficile=rouge, Très difficile=noir)."
+  },
+  "bp-belleville-bike-park": {
+   "id": "bp-belleville-bike-park",
+   "nom": "Belleville Bike Park",
+   "source": {
+    "url_plan": "https://static.lesmenuires.com/files/enduro-mountain-bike-map-vallee-belleville-fr-en.pdf",
+    "url_page": "https://lesmenuires.com/en/bike-park",
+    "type": "pdf",
+    "millesime": "plan sans millésime visible (page 2026)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": null,
+   "pistes": [
+    {
+     "nom": "DH4 Gyrophare",
+     "couleur": "verte (vert clair)",
+     "difficulte_officielle": null,
+     "type": "descente (DH)",
+     "note": "6 km -485 m"
+    },
+    {
+     "nom": "DH1 Easy Rider",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "7,3 km -602 m"
+    },
+    {
+     "nom": "DH2 Blue Lagoon (haut)",
+     "couleur": "bleue (bleu clair)",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "2,4 km -309 m"
+    },
+    {
+     "nom": "DH9 La Transhumance",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "3,1 km -223 m"
+    },
+    {
+     "nom": "DH3 La Bombée",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "3,4 km -401 m"
+    },
+    {
+     "nom": "DH2 Blue Lagoon (bas)",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "1,2 km -119 m"
+    },
+    {
+     "nom": "DH6 Speedy",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "1,6 km -234 m"
+    },
+    {
+     "nom": "DH11 Blue Moon",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "2,1 km -224 m"
+    },
+    {
+     "nom": "DH5 Kiss Cool",
+     "couleur": "bleue (bleu foncé)",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "3,5 km -485 m"
+    },
+    {
+     "nom": "DH13 Jumpy",
+     "couleur": "bleue (bleu foncé)",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "1,6 km -198 m"
+    },
+    {
+     "nom": "DH8 High Line (bas)",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "1,6 km -110 m"
+    },
+    {
+     "nom": "DH14 B'Hell'Ville Line",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "1 km -159 m"
+    },
+    {
+     "nom": "DH15 Devil Shark",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "1,7 km -256 m"
+    },
+    {
+     "nom": "DH7 Bloody Mary",
+     "couleur": "rouge (rouge foncé)",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "3,9 km -485 m"
+    },
+    {
+     "nom": "DH12 La Coriace",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "1,6 km -354 m"
+    },
+    {
+     "nom": "E7 Combe de Thorens",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "6,8 km -423 m; 100% piste 4x4"
+    },
+    {
+     "nom": "E3 Le Doron",
+     "couleur": "bleue (bleu clair)",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "7,2 km -427 m; 100% piste 4x4"
+    },
+    {
+     "nom": "E5 Balcon du Lou",
+     "couleur": "rouge (rose/rouge clair)",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "7,9 km -609 m; 50% piste 4x4"
+    },
+    {
+     "nom": "E1 Pas de Cherferie",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "8,3 km -973 m"
+    },
+    {
+     "nom": "E9 Single des Bétachos",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "2,8 km -519 m"
+    },
+    {
+     "nom": "E4 La Masse",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "4,7 km -552 m"
+    },
+    {
+     "nom": "E6 Geffriand",
+     "couleur": "noire (gris foncé)",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "11,9 km -945 m"
+    },
+    {
+     "nom": "E8 La Loyale",
+     "couleur": "noire (gris foncé)",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "12,2 km -1141 m"
+    },
+    {
+     "nom": "E2 La «Dégage-à-Moûtiers!»",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "18,7 km -2071 m"
+    }
+   ],
+   "remarques": "Site annonce 'une vingtaine de pistes'; plan: 15 DH + 9 enduro. Couleurs lues sur les tableaux 'Progression' du plan. Légende: vert=Très facile, bleu=Facile, rouge=Difficile, noir=Très difficile; les nuances intermédiaires (vert clair, bleu clair/foncé, rouge foncé, gris foncé) sont des nuances de dégradé, pas de catégorie distincte. DH: listées 'de la plus facile (verte) à la plus difficile (noire)'. DH10 et DH3bis absents du tableau. Pistes enduro partagées avec piétons; E7/E3 100% piste 4x4, E5 50% piste 4x4."
+  },
+  "bp-bike-arc-trail-center": {
+   "id": "bp-bike-arc-trail-center",
+   "nom": "Bike'Arc Trail Center",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.les7laux.com/ete/la-station/vtt-randonnees/vtt/les-pistes-vtt/le-bikepark-center-du-pre-de-larc/",
+    "type": "aucun",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Page 7 Laux décrit un 'Bike'Arc Trail Center' (site de Prapoutel/Beldina) sans liste de tracés ni couleurs; domaine fermé (hors saison). Plan non trouvé. Aucune piste relevée."
+  },
+  "bp-bike-park-auron": {
+   "id": "bp-bike-park-auron",
+   "nom": "Bike Park Auron",
+   "source": {
+    "url_plan": "https://ete.auron.com/wp-content/uploads/2023/06/AURON-ETE-2023-V8_compressed-1_web.png",
+    "url_page": "https://ete.auron.com/bike-park-vtt-2/",
+    "type": "image",
+    "millesime": "plan 'AURON ETE 2023 V8' (le site propose aussi un plan 2022, lien cassé); pas de plan plus récent trouvé",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "partiel",
+   "attendues": 13,
+   "pistes": [
+    {
+     "nom": "1 Belvédère des Chamois",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "5,8 km, 468 m D-"
+    },
+    {
+     "nom": "2 Blainon",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "3,5 km, 410 m"
+    },
+    {
+     "nom": "3 Mouton",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "800 m, 140 m"
+    },
+    {
+     "nom": "4 Colombier",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "3,5 km, 500 m"
+    },
+    {
+     "nom": "5 Le Mur",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,4 km, 250 m"
+    },
+    {
+     "nom": "6 Le Puy (facile)",
+     "couleur": "jaune",
+     "difficulte_officielle": "facile (dans le nom)",
+     "type": "enduro? (incertain)",
+     "note": "700 m, 150 m"
+    },
+    {
+     "nom": "8 Mouton Express",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,8 km, 230 m"
+    },
+    {
+     "nom": "9 Ubac",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "3,5 km, 950 m (lecture incertaine)"
+    },
+    {
+     "nom": "10 Ubac Express",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,8 km, 250 m"
+    },
+    {
+     "nom": "11 Olympique",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,6 km, 310 m"
+    },
+    {
+     "nom": "12 Colombier Express",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,6 km, 310 m"
+    },
+    {
+     "nom": "13 Apiller (difficile)",
+     "couleur": "jaune",
+     "difficulte_officielle": "difficile (dans le nom)",
+     "type": "enduro? (incertain)",
+     "note": "1,5 km, 300 m; lecture incertaine"
+    },
+    {
+     "nom": "14 Piechart (difficile)",
+     "couleur": "jaune",
+     "difficulte_officielle": "difficile (dans le nom)",
+     "type": "enduro? (incertain)",
+     "note": "2,5 km, 600 m"
+    }
+   ],
+   "remarques": "Site officiel annonce 13 pistes de descente (1 verte, 5 bleues, 5 rouges, 2 noires) + 4 VTTAE (1 verte, 2 bleues, 1 rouge). Plan 2023 basse résolution (1024 px): tableau lu avec incertitude sur certains noms/chiffres. Sur le plan, pastilles: vert (1), bleu (2-5), jaune (6, 13, 14; légende jaune 'Enduro' probable, à confirmer), rouge (8-12); n°7 absent. La répartition du plan ne correspond pas aux comptes du site (aucune noire identifiée). Circuits VTTAE (40 Col du Blainon 11 km, 41 Cime du Chavalet 22 km, 42 Tour du Puy 12 km, 43 Vacheries de Demandols 20 km) non détaillés; couleurs VAE: 40 bleu, 41 rouge, autres illisibles."
+  },
+  "bp-bike-park-avoriaz": {
+   "id": "bp-bike-park-avoriaz",
+   "nom": "Bike Park Avoriaz",
+   "source": {
+    "url_plan": "https://backoffice.avoriaz.com/wp-content/uploads/2025/04/PLAN-BIKE-PARK_PORTES-DU-SOLEIL.pdf",
+    "url_page": "https://www.avoriaz.com/en/discover/discover/mountain-bike-area-and-maps/",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "2025 (PDS)"
+   },
+   "statut": "illisible",
+   "attendues": 19,
+   "pistes": [],
+   "remarques": "Page: 19 pistes DH (10 flow / 9 tech), 2 boucles enduro/e-bike, 1 zone freestyle, 4 secteurs; carte interactive (non accessible ici). Le seul PDF téléchargeable est la carte globale Portes du Soleil 2025 (80 pistes, légende verte/bleue/rouge/noire) dont le texte ne contient pas les noms de pistes d'Avoriaz et dont les tracés ne sont pas exploitables sans lecture détaillée; aucun nom/couleur relevé. Le plan 'Avoriaz bike park' propre fait >200 Mo (non téléchargé). À refaire via la carte interactive."
+  },
+  "bp-bike-park-ax-3-domaines": {
+   "id": "bp-bike-park-ax-3-domaines",
+   "nom": "Bike Park Ax 3 Domaines",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.ariegepyrenees.com/loisir-sportif/bike-park-vtt-et-vttae-a-ax-3-domaines/",
+    "type": "aucun",
+    "millesime": null,
+    "date_releve": "2026-12-15"
+   },
+   "statut": "introuvable",
+   "attendues": 6,
+   "pistes": [],
+   "remarques": "Fiche office de tourisme: '6 pistes' (1400 m D-) du Saquet à Ax-les-Thermes (version EN: 5 runs), ouverture été 2026 6/07-31/08 + 5-8/09. Aucun plan ni liste de pistes avec couleurs trouvé; site ax3domaines.com inaccessible via le proxy. Fiche ariegepyrenees.com (liste bike parks): Ax 3 Domaines = 1 verte, 1 bleue, 2 rouges, 2 noires (6). Aucun nom de piste."
+  },
+  "bp-bike-park-cauterets": {
+   "id": "bp-bike-park-cauterets",
+   "nom": "Bike Park Cauterets",
+   "source": {
+    "url_plan": "https://storage.googleapis.com/npy-website-media-prod/Bike-park-Cauterets-plan-2026.pdf",
+    "url_page": "https://www.n-py.com/fr/cauterets/bike-park",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "2026"
+   },
+   "statut": "partiel",
+   "attendues": null,
+   "pistes": [
+    {
+     "nom": null,
+     "couleur": "bleue",
+     "difficulte_officielle": "Piste VTT facile (pistes bleues pour les novices)",
+     "type": null,
+     "note": "ligne bleue sur le plan (légende 'Piste VTT facile'), non nommée, nombre de tracés non distinguable"
+    },
+    {
+     "nom": null,
+     "couleur": "rouge",
+     "difficulte_officielle": "Piste VTT difficile (pistes rouges pour intermédiaires et expérimentés)",
+     "type": null,
+     "note": "ligne rouge sur le plan (légende 'Piste VTT difficile'), non nommée"
+    }
+   ],
+   "remarques": "Plan 3D 2026 (1 page) ne nomme aucune piste: seulement 2 niveaux (facile/bleu, difficile/rouge). Page: 'domaine scindé en 2 niveaux'. Noms et nombre exact de pistes inconnus (null). Parcours FFC 3 et 108V = rando, ignorés."
+  },
+  "bp-bike-park-chamrousse": {
+   "id": "bp-bike-park-chamrousse",
+   "nom": "Bike Park Chamrousse",
+   "source": {
+    "url_plan": "https://www.chamrousse.com/medias/images/info_menu/multitailles/800x600_plan-vtt-ete-chamrousse-5622.jpg",
+    "url_page": "https://www.chamrousse.com/piste-vtt.html",
+    "type": "texte",
+    "millesime": "saison été 2026 (4/07 au 30/08/2026)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 6,
+   "pistes": [
+    {
+     "nom": "Tétras",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "Chamrousse 1650 Recoin"
+    },
+    {
+     "nom": "Rhodos",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "Chamrousse 1750 Roche Béranger"
+    },
+    {
+     "nom": "Panoramique",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "1750 Roche Béranger"
+    },
+    {
+     "nom": "Transhumance",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "1650 Recoin / 1750"
+    },
+    {
+     "nom": "Blanchon",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "1650 Recoin / 1750"
+    },
+    {
+     "nom": "la Chamroussienne",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": null
+    }
+   ],
+   "remarques": "Couleurs lues dans les pictogrammes de difficulté (classe CSS DIFFICULTE-xxx) des 6 fiches officielles 'Pistes VTT de descente'; difficulté en texte non affichée; type d'itinéraire vide sur les fiches. Plan image non consulté."
+  },
+  "bp-bike-park-chatel": {
+   "id": "bp-bike-park-chatel",
+   "nom": "Bike Park Châtel",
+   "source": {
+    "url_plan": "https://www.chatel.com/en/hiking-mountainbiking/mountainbiking/chatel-bike-park/",
+    "url_page": "https://www.chatel.com/en/hiking-mountainbiking/mountainbiking/chatel-bike-park/",
+    "type": "texte",
+    "date_releve": "2026-12-15",
+    "millesime": "2026"
+   },
+   "statut": "partiel",
+   "attendues": null,
+   "pistes": [
+    {
+     "nom": "Air Voltage",
+     "couleur": null,
+     "difficulte_officielle": "Very difficult",
+     "type": "Challenging",
+     "note": null
+    },
+    {
+     "nom": "Bike Patrol",
+     "couleur": null,
+     "difficulte_officielle": "Very difficult",
+     "type": "Technical",
+     "note": null
+    },
+    {
+     "nom": "Black shore",
+     "couleur": null,
+     "difficulte_officielle": "Very difficult",
+     "type": "Challenging",
+     "note": null
+    },
+    {
+     "nom": "Chanada",
+     "couleur": null,
+     "difficulte_officielle": "Very difficult",
+     "type": "Technical",
+     "note": null
+    },
+    {
+     "nom": "Coup d’fouet",
+     "couleur": null,
+     "difficulte_officielle": "Very difficult",
+     "type": "Technical",
+     "note": null
+    },
+    {
+     "nom": "Dré dans l’pentu",
+     "couleur": null,
+     "difficulte_officielle": "Very difficult",
+     "type": "Technical",
+     "note": null
+    },
+    {
+     "nom": "Eterlou",
+     "couleur": null,
+     "difficulte_officielle": "Difficult",
+     "type": "Flowy",
+     "note": null
+    },
+    {
+     "nom": "Flash",
+     "couleur": null,
+     "difficulte_officielle": "Difficult",
+     "type": "Technical",
+     "note": null
+    },
+    {
+     "nom": "Fluid",
+     "couleur": null,
+     "difficulte_officielle": "Moderately easy",
+     "type": "Flowy",
+     "note": null
+    },
+    {
+     "nom": "Gueps",
+     "couleur": null,
+     "difficulte_officielle": "Very difficult",
+     "type": "Technical",
+     "note": null
+    },
+    {
+     "nom": "Haute tension",
+     "couleur": null,
+     "difficulte_officielle": "Difficult",
+     "type": "Technical",
+     "note": null
+    },
+    {
+     "nom": "Komatrautrail",
+     "couleur": null,
+     "difficulte_officielle": "Very difficult",
+     "type": "Technical",
+     "note": null
+    },
+    {
+     "nom": "Panoramic",
+     "couleur": null,
+     "difficulte_officielle": "Moderately easy",
+     "type": "Flowy",
+     "note": null
+    },
+    {
+     "nom": "People",
+     "couleur": null,
+     "difficulte_officielle": "Moderately easy",
+     "type": "Airy",
+     "note": null
+    },
+    {
+     "nom": "Ric &amp; Rac",
+     "couleur": null,
+     "difficulte_officielle": "Difficult",
+     "type": "Airy",
+     "note": null
+    },
+    {
+     "nom": "Serpentine",
+     "couleur": null,
+     "difficulte_officielle": "Moderately easy",
+     "type": "Airy",
+     "note": null
+    },
+    {
+     "nom": "Vink Haut",
+     "couleur": null,
+     "difficulte_officielle": "Difficult",
+     "type": "Airy",
+     "note": null
+    },
+    {
+     "nom": "Vink Inter",
+     "couleur": null,
+     "difficulte_officielle": "Moderately easy",
+     "type": "Flowy",
+     "note": null
+    },
+    {
+     "nom": "Vink Bas",
+     "couleur": null,
+     "difficulte_officielle": "Easy",
+     "type": "Flowy",
+     "note": null
+    },
+    {
+     "nom": "Vorachatak",
+     "couleur": null,
+     "difficulte_officielle": "Difficult",
+     "type": "Airy",
+     "note": null
+    },
+    {
+     "nom": "Zougouloukata",
+     "couleur": null,
+     "difficulte_officielle": "Very difficult",
+     "type": "Challenging",
+     "note": null
+    },
+    {
+     "nom": "Vinny Line",
+     "couleur": null,
+     "difficulte_officielle": "Very difficult",
+     "type": "Airy",
+     "note": null
+    }
+   ],
+   "remarques": "Liste officielle des pistes (texte de la page, saison été 2026) avec difficulté en 4 niveaux (Easy / Moderately easy / Difficult / Very difficult) et style (Challenging/Technical/Flowy/Airy). Aucune couleur officielle affichée dans le texte: couleur laissée null (pas déduite). 'type' = style indiqué. Plan non téléchargé (carte interactive); nombre annoncé non trouvé; statut partiel faute de couleurs. Zones annexes: Drop Zone, Slopestyle, Dirt Park (3 lignes), non comptées."
+  },
+  "bp-bike-park-colmiane": {
+   "id": "bp-bike-park-colmiane",
+   "nom": "Bike Park Colmiane",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.explorenicecotedazur.com/en/info/bike-park-colmiane-en",
+    "type": "aucun",
+    "millesime": null,
+    "date_releve": "2026-12-15"
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Fiche office de tourisme Nice Côte d'Azur sans liste de pistes ni plan (sources divergentes sur le nombre de pistes: 2 à 7). colmiane.com renvoie une page vide via le proxy. Aucune couleur officielle relevée."
+  },
+  "bp-bike-park-courchevel": {
+   "id": "bp-bike-park-courchevel",
+   "nom": "Bike Park Courchevel",
+   "source": {
+    "url_plan": "https://www.les3vallees.com/media/download/plan-vtt-ete-courchevel.pdf",
+    "url_page": "https://courchevel.com/fr/a/bike-park-courchevel-6747224/",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "été 2026"
+   },
+   "statut": "complet",
+   "attendues": 12,
+   "pistes": [
+    {
+     "nom": "Piou-Piou",
+     "couleur": "verte",
+     "difficulte_officielle": "Très facile (bandeau vert)",
+     "type": "descente",
+     "note": "DH.1, 3 km -300 m; couleur du bandeau de ligne; légende 'niveaux de difficulté': très facile=vert, facile=bleu, difficile=rouge, très difficile=noir"
+    },
+    {
+     "nom": "La Godille",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile (bandeau bleu)",
+     "type": "descente",
+     "note": "DH.2, 3 km -300 m; couleur du bandeau de ligne; légende 'niveaux de difficulté': très facile=vert, facile=bleu, difficile=rouge, très difficile=noir"
+    },
+    {
+     "nom": "Tout-Schuss",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile (bandeau bleu)",
+     "type": "descente",
+     "note": "DH.3, 3 km -300 m; couleur du bandeau de ligne; légende 'niveaux de difficulté': très facile=vert, facile=bleu, difficile=rouge, très difficile=noir"
+    },
+    {
+     "nom": "La Louza",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile (bandeau rouge)",
+     "type": "descente",
+     "note": "DH.4, 3 km -930 m; couleur du bandeau de ligne; légende 'niveaux de difficulté': très facile=vert, facile=bleu, difficile=rouge, très difficile=noir"
+    },
+    {
+     "nom": "Modzon",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile (bandeau rouge)",
+     "type": "descente",
+     "note": "DH.5, 4,5 km -600 m; couleur du bandeau de ligne; légende 'niveaux de difficulté': très facile=vert, facile=bleu, difficile=rouge, très difficile=noir"
+    },
+    {
+     "nom": "Le Bondge",
+     "couleur": "verte",
+     "difficulte_officielle": "Très facile",
+     "type": "enduro",
+     "note": "E.1, 3,7 km -230/+90 m; couleur du bandeau de ligne; légende 'niveaux de difficulté': très facile=vert, facile=bleu, difficile=rouge, très difficile=noir"
+    },
+    {
+     "nom": "Lou Virolets",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile",
+     "type": "enduro",
+     "note": "E.2, 6,6 km -515 m; couleur du bandeau de ligne; légende 'niveaux de difficulté': très facile=vert, facile=bleu, difficile=rouge, très difficile=noir"
+    },
+    {
+     "nom": "La Croé",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile",
+     "type": "enduro",
+     "note": "E.3, 2,1 km; couleur du bandeau de ligne; légende 'niveaux de difficulté': très facile=vert, facile=bleu, difficile=rouge, très difficile=noir"
+    },
+    {
+     "nom": "La Dérotchu",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile",
+     "type": "enduro",
+     "note": "E.4, 4,1 km; couleur du bandeau de ligne; légende 'niveaux de difficulté': très facile=vert, facile=bleu, difficile=rouge, très difficile=noir"
+    },
+    {
+     "nom": "Pradam",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile",
+     "type": "enduro",
+     "note": "E.5, 2,8 km; couleur du bandeau de ligne; légende 'niveaux de difficulté': très facile=vert, facile=bleu, difficile=rouge, très difficile=noir"
+    },
+    {
+     "nom": "La Foré",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile",
+     "type": "enduro",
+     "note": "E.6, 3 km; couleur du bandeau de ligne; légende 'niveaux de difficulté': très facile=vert, facile=bleu, difficile=rouge, très difficile=noir"
+    },
+    {
+     "nom": "Intégral",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile",
+     "type": "enduro",
+     "note": "E.7, 16 km -1905 m; couleur du bandeau de ligne; légende 'niveaux de difficulté': très facile=vert, facile=bleu, difficile=rouge, très difficile=noir"
+    }
+   ],
+   "remarques": "Plan 'Été 2026 - Vallée de Courchevel, Parcours VTT & Bike Park' (daté 06/05/2026). 5 pistes de descente DH.1-DH.5 + 7 parcours enduro E.1-E.7, couleurs lues sur les bandeaux de ligne; légende: très facile=vert, facile=bleu, difficile=rouge, très difficile=noir. Une pastille '10' accompagne le titre 'Pistes de descente' (signification non confirmée). Itinéraires VAE/cross-country non comptés. attendues = nombre de lignes du plan."
+  },
+  "bp-bike-park-de-bavella": {
+   "id": "bp-bike-park-de-bavella",
+   "nom": "Bike Park de Bavella",
+   "source": {
+    "url_plan": "https://bikepark-bavella.com/wp-content/uploads/2020/07/Plan-1270-x-830-1270x830.jpg",
+    "url_page": "https://bikepark-bavella.com/le-plan-des-pistes/",
+    "type": "image",
+    "millesime": "plan 2020 (upload 2020/07); le plan papier est remis à l'accueil",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "partiel",
+   "attendues": 28,
+   "pistes": [],
+   "remarques": "Aucune piste nominative relevée: le plan en ligne (1270 px) ne montre que des pastilles numérotées (1 à 33) sans noms. Site officiel: 28 pistes Enduro-DH = 2 vertes, 3 vertes/bleues, 11 bleues, 3 bleues/rouges, 7 rouges, 1 rouge/noire, 1 noire, + 1 zone de sauts. Noms et couleurs individuelles à obtenir via le plan papier d'accueil."
+  },
+  "bp-bike-park-de-bernex": {
+   "id": "bp-bike-park-de-bernex",
+   "nom": "Bike Park de Bernex",
+   "source": {
+    "url_plan": "https://www.leman-mountains-explore.com/en/experiences/bike-mountain-bike/mountain-bike/want-to-ride-at-the-bernex-bike-park/",
+    "url_page": "https://www.leman-mountains-explore.com/en/experiences/bike-mountain-bike/mountain-bike/want-to-ride-at-the-bernex-bike-park/",
+    "type": "texte",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "complet",
+   "attendues": 5,
+   "pistes": [
+    {
+     "nom": "The Green",
+     "couleur": "verte",
+     "difficulte_officielle": "THE GREEN: 'very easy route for beginners'",
+     "type": "descente",
+     "note": "la plus longue piste du bikepark"
+    },
+    {
+     "nom": "Bern'Land",
+     "couleur": "bleue",
+     "difficulte_officielle": "BERN'LAND - BLUE",
+     "type": "jump line",
+     "note": "niveau d'accès bleu, redessinée en jump line"
+    },
+    {
+     "nom": "Back Country",
+     "couleur": "rouge (≈)",
+     "difficulte_officielle": "BACK COUNTRY - OFF PISTE (≈ RED)",
+     "type": "freeride",
+     "note": "écrit '≈ red'; terrain naturel non travaillé"
+    },
+    {
+     "nom": "River Creek",
+     "couleur": "noire",
+     "difficulte_officielle": "RIVER CREEK & WOOD ROOTS - BLACK",
+     "type": "descente",
+     "note": "très difficile, niveau expert"
+    },
+    {
+     "nom": "Wood Roots",
+     "couleur": "noire",
+     "difficulte_officielle": "RIVER CREEK & WOOD ROOTS - BLACK",
+     "type": "freestyle/jumps",
+     "note": "très difficile, niveau expert"
+    }
+   ],
+   "remarques": "Pas de plan téléchargeable (plan à l'office de tourisme de Bernex); relevé d'après la page officielle (offre 'Le Bikepark has 5 tracks and a drop zone'). Ouverture 01/07 au 03/09 (année de la page non précisée, probablement 2026). Drop Zone (zone freestyle tous niveaux) non comptée comme piste. Millésime de la page non vérifié."
+  },
+  "bp-bike-park-de-chabanon": {
+   "id": "bp-bike-park-de-chabanon",
+   "nom": "Bike Park de Chabanon",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.tourism-alps-provence.com/domaine-skiable/apidae-bike-park-de-chabanon-selonnet-915458",
+    "type": "aucun",
+    "millesime": null,
+    "date_releve": "2026-12-15"
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Page office de tourisme inaccessible via le proxy (000). Aucune source officielle de liste de pistes/plan trouvée. Une fiche tierce (guide-tourisme-france.com, non officielle) mentionne une piste rouge 'Enduro Chevreuik' 5,2 km -500 m: non retenue comme relevé officiel."
+  },
+  "bp-bike-park-de-cormaranche": {
+   "id": "bp-bike-park-de-cormaranche",
+   "nom": "Bike Park de Cormaranche",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.ain-tourisme.com/en/getting-busy-in-the-ain/mtb-gravel/areas-routes-bikeparks/bike-parks/",
+    "type": "texte",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "partiel",
+   "attendues": 13,
+   "pistes": [
+    {
+     "nom": "Bugey Libre",
+     "couleur": "rouge",
+     "difficulte_officielle": "rouge, moyen",
+     "type": "descente",
+     "note": "~1,8 km; fiche Cirkwi Haut-Bugey (office de tourisme), pas un plan"
+    },
+    {
+     "nom": "Junior",
+     "couleur": "bleue",
+     "difficulte_officielle": "bleu, facile",
+     "type": "descente",
+     "note": "~1,9 km; fiche Cirkwi Haut-Bugey (office de tourisme), pas un plan"
+    },
+    {
+     "nom": "Chicken Lane",
+     "couleur": "rouge",
+     "difficulte_officielle": "rouge, moyen",
+     "type": "descente",
+     "note": "~1,7 km; fiche Cirkwi Haut-Bugey (office de tourisme), pas un plan"
+    },
+    {
+     "nom": "Enduro 1 Le Réservoir",
+     "couleur": "verte",
+     "difficulte_officielle": "verte, très facile",
+     "type": "enduro",
+     "note": "~3,8 km; fiche Cirkwi Haut-Bugey (office de tourisme), pas un plan"
+    },
+    {
+     "nom": "Enduro 2 Golet Marmier",
+     "couleur": "bleue",
+     "difficulte_officielle": "bleu, facile",
+     "type": "enduro",
+     "note": "~3,6 km; fiche Cirkwi Haut-Bugey (office de tourisme), pas un plan"
+    },
+    {
+     "nom": "Enduro 4 Mazières",
+     "couleur": "noire",
+     "difficulte_officielle": "noire, très difficile",
+     "type": "enduro",
+     "note": "fiche Cirkwi"
+    },
+    {
+     "nom": "Enduro 5 La Pierre à l'Ours",
+     "couleur": "bleue",
+     "difficulte_officielle": "bleu",
+     "type": "enduro",
+     "note": "fiche Cirkwi"
+    }
+   ],
+   "remarques": "Page Ain Tourisme: '13 trails, including 7 downhill, 5 enduro and a ludipark'. Aucun plan officiel en ligne (plan disponible à l'office de tourisme). Relevé partiel d'après fiches Cirkwi de l'office (via recherche web, non ouvertes directement): 3 DH sur 7 et 4 enduro sur 5 (enduro 3 manquant); 4 DH restants non trouvés; ludipark non relevé. À compléter."
+  },
+  "bp-bike-park-de-guzet": {
+   "id": "bp-bike-park-de-guzet",
+   "nom": "Bike Park de Guzet",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.tourisme-couserans-pyrenees.com/en/passion-outdoor/le-velo-et-vtt/le-vtt/vtt-descente-guzet-mountain-bike-park/",
+    "type": "aucun",
+    "millesime": null,
+    "date_releve": "2026-12-15"
+   },
+   "statut": "introuvable",
+   "attendues": 6,
+   "pistes": [],
+   "remarques": "Office de tourisme: '6 pistes de descente du vert au double noir' + zone Northshore. Aucune liste nominative ni plan trouvé; guzet.com inaccessible via le proxy. Fiche ariegepyrenees.com (liste bike parks): Guzet = 2 vertes, 1 bleue, 1 rouge, 2 noires (6)."
+  },
+  "bp-bike-park-de-l-alpe-du-grand-serre": {
+   "id": "bp-bike-park-de-l-alpe-du-grand-serre",
+   "nom": "Bike Park de l'Alpe du Grand Serre",
+   "source": {
+    "url_plan": "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/251/163/42050555/plan_des_pistes_ete_2026_.pdf",
+    "url_page": "https://www.alpes-isere.com/?p=154116",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "été 2026"
+   },
+   "statut": "complet",
+   "attendues": 8,
+   "pistes": [
+    {
+     "nom": "RoolMaPool",
+     "couleur": "verte",
+     "difficulte_officielle": "verte (pastille verte)",
+     "type": null,
+     "note": "2.9 km"
+    },
+    {
+     "nom": "Rolande",
+     "couleur": "bleue",
+     "difficulte_officielle": "bleue",
+     "type": null,
+     "note": "2 km"
+    },
+    {
+     "nom": "Gaz",
+     "couleur": "bleue",
+     "difficulte_officielle": "bleue",
+     "type": null,
+     "note": "2 km"
+    },
+    {
+     "nom": "Patatrack",
+     "couleur": "bleue",
+     "difficulte_officielle": "bleue",
+     "type": null,
+     "note": "1.3 km"
+    },
+    {
+     "nom": "Marvel",
+     "couleur": "rouge",
+     "difficulte_officielle": "rouge",
+     "type": null,
+     "note": "1.4 km; reconnaissance obligatoire"
+    },
+    {
+     "nom": "La Mortillonne",
+     "couleur": "noire",
+     "difficulte_officielle": "noire",
+     "type": null,
+     "note": "2.9 km; reconnaissance obligatoire"
+    },
+    {
+     "nom": "Bois Faudant",
+     "couleur": "noire",
+     "difficulte_officielle": "noire",
+     "type": null,
+     "note": "1.5 km; reconnaissance obligatoire"
+    },
+    {
+     "nom": "DH de La Morte",
+     "couleur": "noire",
+     "difficulte_officielle": "noire",
+     "type": "descente",
+     "note": "11 km, D-1200 m, direction St Barthélémy de Séchilienne, pas de retour en télésiège; reconnaissance obligatoire"
+    }
+   ],
+   "remarques": "Couleur lue sur pastilles de la légende 'Balisage des itinéraires' du plan été 2026. 'attendues' = nombre de pistes numérotées du plan (8), pas annoncé en texte. Type non indiqué sauf DH."
+  },
+  "bp-bike-park-de-la-mouliere": {
+   "id": "bp-bike-park-de-la-mouliere",
+   "nom": "Bike Park de La Moulière",
+   "source": {
+    "url_plan": "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/145/110/31813265/Audibergue_planEte_2025+HD_page-0001+1.jpg",
+    "url_page": "https://www.paysdegrassetourisme.fr/en/bike-park-de-la-mouliere-5904579/",
+    "type": "image",
+    "millesime": "plan été 2025 (dernier trouvé)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 8,
+   "pistes": [
+    {
+     "nom": "La Charbonnière",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "La Bleue",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "La Blonde",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "La Bac à Sable",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "La Grosse Tête",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "La Dolly",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "Easy Road",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "VTT touring (probable)",
+     "note": null
+    },
+    {
+     "nom": "La Far Away",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "VTT touring (probable)",
+     "note": null
+    }
+   ],
+   "remarques": "Fiche officielle: 6 pistes DH (1 verte, 1 bleue, 3 rouges, 1 noire) + 2 parcours VTT touring = 8. Les 6 DH du plan 2025 correspondent. Easy Road et La Far Away (bleus) rattachés aux 2 parcours touring par lecture, à confirmer. Les Pitchouns (vert) et Les Avens (rouge) figurent aussi sur le plan (légende VTT/downcountry), non listés. Pas de difficulté en texte."
+  },
+  "bp-bike-park-des-carroz": {
+   "id": "bp-bike-park-des-carroz",
+   "nom": "Bike Park des Carroz",
+   "source": {
+    "url_plan": "https://www.grand-massif.com/content/uploads/2026/06/GMD_PlanVTT_26_WEB.pdf",
+    "url_page": "https://www.grand-massif.com/en/your-stay/summer-activities/mountain-bike",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "2026"
+   },
+   "statut": "complet",
+   "attendues": 12,
+   "pistes": [
+    {
+     "nom": "Woodbiker",
+     "couleur": "bleue",
+     "difficulte_officielle": "PISTE BLEUE",
+     "type": "descente",
+     "note": "libellé écrit dans la légende du plan ('PISTE BLEUE - ...')"
+    },
+    {
+     "nom": "Blue Bump",
+     "couleur": "bleue",
+     "difficulte_officielle": "PISTE BLEUE",
+     "type": "descente",
+     "note": "libellé écrit dans la légende du plan ('PISTE BLEUE - ...')"
+    },
+    {
+     "nom": "Blue Berries",
+     "couleur": "bleue",
+     "difficulte_officielle": "PISTE BLEUE",
+     "type": "descente",
+     "note": "libellé écrit dans la légende du plan ('PISTE BLEUE - ...')"
+    },
+    {
+     "nom": "Toboggan",
+     "couleur": "rouge",
+     "difficulte_officielle": "PISTE ROUGE",
+     "type": "descente",
+     "note": "libellé écrit dans la légende du plan ('PISTE BLEUE - ...')"
+    },
+    {
+     "nom": "Red Red Line",
+     "couleur": "rouge",
+     "difficulte_officielle": "PISTE ROUGE",
+     "type": "descente",
+     "note": "libellé écrit dans la légende du plan ('PISTE BLEUE - ...')"
+    },
+    {
+     "nom": "Black K'",
+     "couleur": "noire",
+     "difficulte_officielle": "PISTE NOIRE",
+     "type": "descente",
+     "note": "libellé écrit dans la légende du plan ('PISTE BLEUE - ...')"
+    },
+    {
+     "nom": "Les Carroz Airlines",
+     "couleur": "double noire",
+     "difficulte_officielle": "PISTE DOUBLE NOIRE",
+     "type": "descente",
+     "note": "libellé écrit dans la légende du plan ('PISTE BLEUE - ...')"
+    },
+    {
+     "nom": "Marveline",
+     "couleur": "verte",
+     "difficulte_officielle": "PISTE VERTE",
+     "type": "enduro (Morillon)",
+     "note": "libellé écrit dans la légende du plan ('PISTE BLEUE - ...')"
+    },
+    {
+     "nom": "Marvel",
+     "couleur": "bleue",
+     "difficulte_officielle": "PISTE BLEUE",
+     "type": "enduro (Morillon)",
+     "note": "libellé écrit dans la légende du plan ('PISTE BLEUE - ...')"
+    },
+    {
+     "nom": "Stevan",
+     "couleur": "rouge",
+     "difficulte_officielle": "PISTE ROUGE",
+     "type": "enduro (Morillon)",
+     "note": "libellé écrit dans la légende du plan ('PISTE BLEUE - ...')"
+    },
+    {
+     "nom": "Dré dans l'pentu",
+     "couleur": "noire",
+     "difficulte_officielle": "PISTE NOIRE",
+     "type": "enduro (Morillon)",
+     "note": "libellé écrit dans la légende du plan ('PISTE BLEUE - ...')"
+    },
+    {
+     "nom": "L'Arrête",
+     "couleur": "noire",
+     "difficulte_officielle": "PISTE NOIRE",
+     "type": "enduro (Morillon)",
+     "note": "libellé écrit dans la légende du plan ('PISTE BLEUE - ...')"
+    }
+   ],
+   "remarques": "Plan VTT Grand Massif 2026 (encarts 'Bike Park Les Carroz' = 7 pistes DH; 'Enduro Bike Park Morillon' = 5 pistes, secteur Morillon séparé du bike park des Carroz mais relevé en 'enduro (Morillon)'). Recherche web: bike park des Carroz = 7 pistes DH. attendues=7 (DH Carroz). Itinéraires de liaison et autres secteurs (Flaine, Samoëns) non comptés. (attendues mis à 12 = total relevé annoncé par le plan/la page)."
+  },
+  "bp-bike-park-des-monts-d-olmes": {
+   "id": "bp-bike-park-des-monts-d-olmes",
+   "nom": "Bike Park des Monts d'Olmes",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.montsdolmes.ski/fr/vtt",
+    "type": "aucun",
+    "millesime": null,
+    "date_releve": "2026-12-15"
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Site station: 'pistes adaptées à tous les niveaux, de la piste verte aux tracés les plus engagés', sans liste ni plan. Fiche ariegepyrenees.com (liste bike parks): '1 bleue, 1 rouge + 4 variantes, 1 noire' (comptes seulement). Aucun nom de piste ni plan trouvé."
+  },
+  "bp-bike-park-des-monts-jura": {
+   "id": "bp-bike-park-des-monts-jura",
+   "nom": "Bike Park des Monts Jura",
+   "source": {
+    "url_plan": "https://skipass.paysdegex-montsjura.com/media/v/49b7777ff3/download/montsjurab2c/cms/media/MontJura_%C3%A9t%C3%A9_2024_BAT%20OK.pdf",
+    "url_page": "https://skipass.paysdegex-montsjura.com/en/bike-park",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "été 2024"
+   },
+   "statut": "partiel",
+   "attendues": 13,
+   "pistes": [
+    {
+     "nom": "La Dardagny",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "n°1 secteur Faucille; couleur non déterminée"
+    },
+    {
+     "nom": "La Degringolée",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "n°2 Faucille"
+    },
+    {
+     "nom": "A dom",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "n°3 Faucille"
+    },
+    {
+     "nom": "La Beugnée",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "n°4 Faucille"
+    },
+    {
+     "nom": "Vino Rosso",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile (trait bleu)",
+     "type": null,
+     "note": "n°5 Crozet; couleur lue sur le tracé du plan (légende de lignes, pas de couleur écrite par piste)"
+    },
+    {
+     "nom": "Fierney Ski Club",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "n°6 Crozet; couleur non déterminée"
+    },
+    {
+     "nom": "La Sensible",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile (trait rouge)",
+     "type": null,
+     "note": "n°7; couleur lue sur le tracé du plan (légende de lignes, pas de couleur écrite par piste)"
+    },
+    {
+     "nom": "Paco",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile (trait rouge)",
+     "type": null,
+     "note": "n°8; couleur lue sur le tracé du plan (légende de lignes, pas de couleur écrite par piste)"
+    },
+    {
+     "nom": "La Boutique",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile (trait rouge)",
+     "type": null,
+     "note": "n°9; couleur lue sur le tracé du plan (légende de lignes, pas de couleur écrite par piste)"
+    },
+    {
+     "nom": "Pole",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "n°10; couleur non déterminée"
+    },
+    {
+     "nom": "Tralala",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "n°11; couleur non déterminée"
+    },
+    {
+     "nom": "DH du Ghetto",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile (trait noir)",
+     "type": "descente",
+     "note": "n°12; couleur lue sur le tracé du plan (légende de lignes, pas de couleur écrite par piste)"
+    },
+    {
+     "nom": "Jointure",
+     "couleur": null,
+     "difficulte_officielle": "pointillé noir/blanc = 'Très très difficile' d'après la légende (association non certaine)",
+     "type": null,
+     "note": "n°13; association tracé/légende incertaine"
+    }
+   ],
+   "remarques": "Plan ÉTÉ 2024 (page 1 secteur La Faucille/Mijoux/Lélex, page 2 secteur Crozet/Fierney); plan 2025/2026 non trouvé sur la page. Légende lignes: très très difficile=pointillé, très difficile=noir, difficile=rouge, facile=bleu, liaison=violet. Les noms (13 parcours VTT numérotés) sont lisibles, mais la couleur par piste n'est pas écrite et ne peut être lue de façon sûre sur la plupart; laissée null. Les chemins de randonnée GR/PR (n°1-10 rando) ignorés."
+  },
+  "bp-bike-park-du-col-de-rousset": {
+   "id": "bp-bike-park-du-col-de-rousset",
+   "nom": "Bike Park du Col de Rousset",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.vercors-drome.com/en/do/cycling/bike-park/",
+    "type": "aucun",
+    "millesime": null,
+    "date_releve": "2026-12-15"
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Office de tourisme Vercors Drôme: pas de liste de pistes ni plan (une source parle de 5 pistes de descente, une autre de 8 pistes après rénovation 2025-2026: non vérifié). Sites de la station inaccessibles via le proxy. Aucune couleur relevée."
+  },
+  "bp-bike-park-du-devoluy": {
+   "id": "bp-bike-park-du-devoluy",
+   "nom": "Bike Park du Dévoluy",
+   "source": {
+    "url_plan": "https://www.ledevoluy.com/app/uploads/ledevoluy-tourisme/2026/07/Devoluy-ete-2026-L.pdf",
+    "url_page": "https://www.ledevoluy.com/summer/i-am-on-site/move/by-bike/the-bike-park/",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "été 2026"
+   },
+   "statut": "partiel",
+   "attendues": null,
+   "pistes": [
+    {
+     "nom": "Le Tât",
+     "couleur": "verte",
+     "difficulte_officielle": "Facile",
+     "type": "descente",
+     "note": "n°1, 10,2 km; couleur d'après pastille/trait verts de la carte"
+    },
+    {
+     "nom": "Les Chaumattes",
+     "couleur": "verte",
+     "difficulte_officielle": "Facile",
+     "type": "descente",
+     "note": "n°2, 12,5 km"
+    },
+    {
+     "nom": "NorthShore",
+     "couleur": "bleue",
+     "difficulte_officielle": "Moyenne",
+     "type": "descente",
+     "note": "n°3"
+    },
+    {
+     "nom": "Les Meules",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile (pointillé rouge, 'Parcours VTT montagne')",
+     "type": "parcours VTT montagne",
+     "note": "n°5, 2,4 km"
+    },
+    {
+     "nom": "Les Roches",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile (pointillé noir, 'Parcours VTT montagne')",
+     "type": "parcours VTT montagne",
+     "note": "n°7, 3,4 km"
+    }
+   ],
+   "remarques": "Plan été 2026 (Dévoluy). Légende: Pistes VTT descente Facile=vert, Moyenne=bleu, Difficile=rouge, Très difficile=noir. Un tracé bleu numéroté '4' figure sur la carte sans entrée dans la légende (nom inconnu, non relevé); n°6 absent. Nombre attendu non annoncé (null). Couleur des 'Parcours VTT montagne' lue sur le pointillé et la pastille."
+  },
+  "bp-bike-park-du-fort-des-rousses": {
+   "id": "bp-bike-park-du-fort-des-rousses",
+   "nom": "Bike Park du Fort des Rousses",
+   "source": {
+    "url_plan": "https://decibelles-data.media.tourinsoft.eu/upload/PlanBikeParkRousse-3juin25.jpg",
+    "url_page": "https://www.lesrousses.com/fiche/bike-park-du-fort-des-rousses/",
+    "type": "image",
+    "millesime": "plan du 3 juin 2025 (dernier trouvé)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 4,
+   "pistes": [
+    {
+     "nom": "Fox Rider",
+     "couleur": "verte",
+     "difficulte_officielle": "Niveau facile",
+     "type": "cross-country (parcours ludique)",
+     "note": "3,4 km, 40 m D+"
+    },
+    {
+     "nom": "Lynx",
+     "couleur": "bleue",
+     "difficulte_officielle": "Niveau moyen",
+     "type": "cross-country",
+     "note": "5,8 km, 90 m D+"
+    },
+    {
+     "nom": "Via Duc",
+     "couleur": "rouge",
+     "difficulte_officielle": "Niveau difficile",
+     "type": "cross-country",
+     "note": "6,1 km (plan) / 6,3 km (fiche), 150 m D+"
+    },
+    {
+     "nom": "XC O-Jura",
+     "couleur": "noire",
+     "difficulte_officielle": "Niveau expert",
+     "type": "cross-country",
+     "note": "7,4 km, 180 m D+; comporte des sauts"
+    }
+   ],
+   "remarques": "Site de VTT cross-country (circuits ludiques autour du fort), pas de descente à remontées. 4 parcours de difficulté croissante. Distances: plan Via Duc 6,1 km / 150 m D+-, fiche web 6,3 km."
+  },
+  "bp-bike-park-du-grand-puy": {
+   "id": "bp-bike-park-du-grand-puy",
+   "nom": "Bike Park du Grand Puy",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.tourism-alps-provence.com/domaine-skiable/apidae-grand-puy-bike-park-915463/",
+    "type": "aucun",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Page du fichier inaccessible (échec de connexion) et plan non cherché plus loin faute de temps. Aucune piste relevée."
+  },
+  "bp-bike-park-du-lac-blanc": {
+   "id": "bp-bike-park-du-lac-blanc",
+   "nom": "Bike Park du Lac Blanc",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.lac-blanc.com/ete/velo-vtt-vosges/bike-park-dh-descente/",
+    "type": "texte",
+    "millesime": "page saison 2026 (plan PDF téléchargeable non consulté)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 8,
+   "pistes": [
+    {
+     "nom": "Cool",
+     "couleur": "bleue",
+     "difficulte_officielle": "bleue (option rouge possible)",
+     "type": "descente",
+     "note": "idéale pour s'initier; deux options bleue ou rouge"
+    },
+    {
+     "nom": "Smooth",
+     "couleur": "verte",
+     "difficulte_officielle": "verte",
+     "type": "descente",
+     "note": "2,7 km; accessible débutants et PMR (fauteuil tout terrain)"
+    },
+    {
+     "nom": "Easy",
+     "couleur": "verte",
+     "difficulte_officielle": "verte",
+     "type": "freeride",
+     "note": "petits modules bois"
+    },
+    {
+     "nom": "Flow",
+     "couleur": "rouge",
+     "difficulte_officielle": "rouge",
+     "type": "descente",
+     "note": "tracé fluide"
+    },
+    {
+     "nom": "Nuts",
+     "couleur": "noire",
+     "difficulte_officielle": "noire",
+     "type": "descente",
+     "note": "rapide technique, experts, Coupes de France"
+    },
+    {
+     "nom": "Roots",
+     "couleur": "rouge",
+     "difficulte_officielle": "rouge (variantes bleue ou rouge)",
+     "type": "descente",
+     "note": "passerelles bois"
+    },
+    {
+     "nom": "Fat",
+     "couleur": "rouge/noire",
+     "difficulte_officielle": "rouge/noire",
+     "type": "slopestyle",
+     "note": "1,5 km"
+    },
+    {
+     "nom": "4X",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "4X",
+     "note": "piste de 4X, couleur non indiquée"
+    }
+   ],
+   "remarques": "Liste officielle de la page: '8 pistes de VTT de descente'. Plan téléchargeable non récupéré (lien non résolu), couleurs lues dans le texte de la page. Pas de plan visuel vérifié."
+  },
+  "bp-bike-park-du-seignus": {
+   "id": "bp-bike-park-du-seignus",
+   "nom": "Bike Park du Seignus (Val d'Allos)",
+   "source": {
+    "url_plan": "https://www.valdallos.com/medias/images/prestataires/150876-bike_park_2026_valdallos.png",
+    "url_page": "https://www.valdallos.com/bike-park-le-seignus.html",
+    "type": "image",
+    "date_releve": "2026-12-15",
+    "millesime": "2026"
+   },
+   "statut": "complet",
+   "attendues": 8,
+   "pistes": [
+    {
+     "nom": "Pif & Paf",
+     "couleur": "verte",
+     "difficulte_officielle": "facile",
+     "type": "flow trail",
+     "note": "piste verte stabilisée (texte page); couleur de l'étiquette sur le plan (légende: facile=vert, moyen=bleu, difficile=rouge, très difficile=noir)"
+    },
+    {
+     "nom": "Green Spirit",
+     "couleur": "verte",
+     "difficulte_officielle": "facile",
+     "type": "enduro (texte page)",
+     "note": "couleur de l'étiquette sur le plan (légende: facile=vert, moyen=bleu, difficile=rouge, très difficile=noir)"
+    },
+    {
+     "nom": "Blue Brothers",
+     "couleur": "bleue",
+     "difficulte_officielle": "moyen",
+     "type": null,
+     "note": "page: 'Blue brother, piste déclassée en bleue'; couleur de l'étiquette sur le plan (légende: facile=vert, moyen=bleu, difficile=rouge, très difficile=noir)"
+    },
+    {
+     "nom": "Nine T",
+     "couleur": "rouge",
+     "difficulte_officielle": "difficile",
+     "type": null,
+     "note": "couleur de l'étiquette sur le plan (légende: facile=vert, moyen=bleu, difficile=rouge, très difficile=noir)"
+    },
+    {
+     "nom": "Toboggan",
+     "couleur": "rouge",
+     "difficulte_officielle": "difficile",
+     "type": null,
+     "note": "couleur de l'étiquette sur le plan (légende: facile=vert, moyen=bleu, difficile=rouge, très difficile=noir)"
+    },
+    {
+     "nom": "Red Line",
+     "couleur": "rouge",
+     "difficulte_officielle": "difficile",
+     "type": "enduro (haut de Red Lines, texte page)",
+     "note": "couleur de l'étiquette sur le plan (légende: facile=vert, moyen=bleu, difficile=rouge, très difficile=noir)"
+    },
+    {
+     "nom": "Rock Line",
+     "couleur": "noire",
+     "difficulte_officielle": "très difficile",
+     "type": "DH (texte page)",
+     "note": "couleur de l'étiquette sur le plan (légende: facile=vert, moyen=bleu, difficile=rouge, très difficile=noir)"
+    },
+    {
+     "nom": "Wood Run",
+     "couleur": "noire",
+     "difficulte_officielle": "très difficile",
+     "type": "enduro (texte page)",
+     "note": "couleur de l'étiquette sur le plan (légende: facile=vert, moyen=bleu, difficile=rouge, très difficile=noir)"
+    }
+   ],
+   "remarques": "Plan 'bike_park_2026_valdallos'. Page: '8 pistes - 15 km: 2 vertes, 1 bleue, 3 rouges, 2 noires' = 8 pistes nommées sur le plan, cohérent. Circuits VTT de randonnée hors plan ignorés."
+  },
+  "bp-bike-park-du-semnoz": {
+   "id": "bp-bike-park-du-semnoz",
+   "nom": "Bike Park du Semnoz",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.facebook.com/lesemnoz",
+    "type": "aucun",
+    "millesime": null,
+    "date_releve": "2026-12-15"
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "L'URL fournie est une page Facebook (non exploitable). Recherches: aucun plan officiel ni liste de pistes de bike park au Semnoz trouvés (seulement traces GPS non officielles et pistes de ski). Aucune couleur relevée."
+  },
+  "bp-bike-park-font-romeu": {
+   "id": "bp-bike-park-font-romeu",
+   "nom": "Bike Park Font-Romeu",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://font-romeu-pyrenees-2000.altiservice.com/en/activities/mountain-bike/",
+    "type": "texte",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Page officielle: pass VTT 20 EUR/jour, ouvert 4 juil.-30 août 2026, 4 remontées; brochure 'summer brochure' non téléchargée/non trouvée; opérateur évoque 'singletracks ludiques, descentes panoramiques, XC' sans liste. Aucune piste relevée."
+  },
+  "bp-bike-park-gourette": {
+   "id": "bp-bike-park-gourette",
+   "nom": "Bike Park Gourette",
+   "source": {
+    "url_plan": "https://storage.googleapis.com/npy-website-media-prod/Gourette-Bikepark-plan-pistes-vtt-gourette-ete-2026.pdf",
+    "url_page": "https://www.n-py.com/fr/gourette/bike-park",
+    "type": "pdf",
+    "millesime": "plan été 2026",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "partiel",
+   "attendues": 9,
+   "pistes": [
+    {
+     "nom": "1 La Balade",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "2 Grand Tétras",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "3 Serpentine",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "4 Le Mur Bleu",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "5 La Jean Pierre",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "6 Rock'n Roller",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "7 Dali Dalle",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "8 Le Bois Noir",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    }
+   ],
+   "remarques": "Page: '9 pistes + 1 kids park' / '9 itinéraires aménagés'; le plan 2026 n'en numérote que 8 (9e = kids park/zone enfants probable, non nommée au plan). Couleur = couleur du nom dans la liste du plan; niveaux décrits par la page (bleues initiés, rouges confirmés, noires experts). Trottinettes autorisées seulement sur pistes vertes et bleues. L'URL du fichier source (gourette.com) ne contenait pas de plan."
+  },
+  "bp-bike-park-isola-2000": {
+   "id": "bp-bike-park-isola-2000",
+   "nom": "Bike Park Isola 2000",
+   "source": {
+    "url_plan": "https://isola2000.com/wp-content/uploads/2025/07/isola-2000-vtt2025-v10-bat1.pdf",
+    "url_page": "https://isola2000.com/bike-park/",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "2025"
+   },
+   "statut": "complet",
+   "attendues": 12,
+   "pistes": [
+    {
+     "nom": "Grenn Snake",
+     "couleur": "verte",
+     "difficulte_officielle": "Facile",
+     "type": null,
+     "note": "n°1, 1 km, -100 m"
+    },
+    {
+     "nom": "Rising Sun",
+     "couleur": "verte",
+     "difficulte_officielle": "Facile",
+     "type": null,
+     "note": "n°2, 2,8 km, -370 m"
+    },
+    {
+     "nom": "Crazy frog",
+     "couleur": "bleue",
+     "difficulte_officielle": "Moyen",
+     "type": null,
+     "note": "n°3, 1,7 km, -186 m"
+    },
+    {
+     "nom": "Big Loop",
+     "couleur": "bleue",
+     "difficulte_officielle": "Moyen",
+     "type": null,
+     "note": "n°4, 5 km, -350 m"
+    },
+    {
+     "nom": "Roubines Wood",
+     "couleur": "bleue",
+     "difficulte_officielle": "Moyen",
+     "type": null,
+     "note": "n°5, 1,5 km, -100 m"
+    },
+    {
+     "nom": "North Shore",
+     "couleur": "bleue",
+     "difficulte_officielle": "Moyen",
+     "type": null,
+     "note": "n°6, 1 km, -100 m"
+    },
+    {
+     "nom": "Red rock",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile",
+     "type": null,
+     "note": "n°7, 1,2 km, -370 m"
+    },
+    {
+     "nom": "Jungle Speed",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile",
+     "type": null,
+     "note": "n°8, 2,5 km, -250 m"
+    },
+    {
+     "nom": "Red Rivers",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile",
+     "type": null,
+     "note": "n°9, 1,3 km, -225 m"
+    },
+    {
+     "nom": "Mercantour Express",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile",
+     "type": null,
+     "note": "n°10, 0,8 km, -330 m"
+    },
+    {
+     "nom": "Black Line",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile",
+     "type": null,
+     "note": "n°11, 1 km, -100 m"
+    },
+    {
+     "nom": "Suprême DH",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile",
+     "type": null,
+     "note": "n°12, 1,7 km, 329 m (dénivelé tel qu'écrit)"
+    }
+   ],
+   "remarques": "Plan 2025 (dernier plan trouvé sur la page; saison 2026 non vérifiée comme publiée, le fichier est daté 2025/07). Légende Facile=vert, Moyen=bleu, Difficile=rouge, Très difficile=noir. Le tableau du plan liste 12 pistes. Liaison station/village 15,5 km (itinéraire VTT familial) non comptée comme piste."
+  },
+  "bp-bike-park-la-bresse": {
+   "id": "bp-bike-park-la-bresse",
+   "nom": "Bike Park La Bresse",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://booking.labresse.net/bikepark-la-bresse-hohneck-labellemontagne.html",
+    "type": "aucun",
+    "millesime": "saison 2026 (ouverture 1er mai 2026)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "introuvable",
+   "attendues": 18,
+   "pistes": [],
+   "remarques": "Fiche officielle (office de tourisme): 4 pistes freeride (2 rouges, 2 noires) + 8 pistes techniques (2 vertes, 2 bleues, 2 rouges, 2 noires) + 6 parcours enduro/rando VTT (2 verts, 3 bleus, 1 rouge, enduro uniquement) + 1 pumptrack. Aucun nom de piste ni plan trouvé (plan non accessible); sites exploitants non obtenus. 'attendues' = 4+8+6."
+  },
+  "bp-bike-park-la-clusaz": {
+   "id": "bp-bike-park-la-clusaz",
+   "nom": "Bike Park La Clusaz",
+   "source": {
+    "url_plan": "https://www.laclusaz.com/app/uploads/2026/07/BIKE-PARK_PlanVTT2026-2048x1448.jpg",
+    "url_page": "https://www.laclusaz.com/vtt/bikepark/",
+    "type": "image",
+    "date_releve": "2026-12-15",
+    "millesime": "2026"
+   },
+   "statut": "complet",
+   "attendues": 12,
+   "pistes": [
+    {
+     "nom": "DH de la Motte",
+     "couleur": "verte",
+     "difficulte_officielle": "Vert",
+     "type": "DH",
+     "note": "n°12; 2.3 km, -178 m"
+    },
+    {
+     "nom": "DH du Loup",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "DH",
+     "note": "n°9; 2.15 km, -254 m"
+    },
+    {
+     "nom": "DH du Loup variante",
+     "couleur": "noire",
+     "difficulte_officielle": "Noir",
+     "type": "DH",
+     "note": "n°9; 1.2 km, -319 m"
+    },
+    {
+     "nom": "DH la Grenêche",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "DH",
+     "note": "n°10; 2.2 km, -325 m"
+    },
+    {
+     "nom": "DH de la Ferriaz",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "DH",
+     "note": "n°24; 3.75 km, -534 m"
+    },
+    {
+     "nom": "DH Family run",
+     "couleur": "verte",
+     "difficulte_officielle": "Vert",
+     "type": "DH",
+     "note": "n°23; 0.83 km, -94 m"
+    },
+    {
+     "nom": "Enduro du Bois du Plan",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "enduro",
+     "note": "n°11; 1.6 km, +5 m/-378 m"
+    },
+    {
+     "nom": "Enduro des Encarnes",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "enduro",
+     "note": "n°15; 2.2 km, +10 m/-407 m"
+    },
+    {
+     "nom": "Enduro des Encarnes",
+     "couleur": "noire",
+     "difficulte_officielle": "Noir",
+     "type": "enduro",
+     "note": "n°15b; 0.8 km, -223 m (variante 15b)"
+    },
+    {
+     "nom": "Enduro des Juments",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "enduro",
+     "note": "n°36; 1.4 km, +30 m/-254 m"
+    },
+    {
+     "nom": "Enduro de la Trace",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "enduro",
+     "note": "n°37; 1.4 km, -363 m"
+    },
+    {
+     "nom": "Enduro des Tétras",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "enduro",
+     "note": "n°47; 1.5 km, +5 m/-232 m"
+    }
+   ],
+   "remarques": "Plan VTT 2026, tableau DH (6) + Enduro (6 lignes dont variante 15b) avec colonne 'Difficulté' écrite. Nombre attendu non annoncé: attendues = lignes du tableau. Une North Shore figure dans la légende (module près du lac, sur DH Ferriaz)."
+  },
+  "bp-bike-park-la-pierre-saint-martin": {
+   "id": "bp-bike-park-la-pierre-saint-martin",
+   "nom": "Bike Park La Pierre Saint-Martin",
+   "source": {
+    "url_plan": "https://storage.googleapis.com/npy-website-media-prod/lpsm-plan-pistes-bikepark-2026-v2_compressed.pdf",
+    "url_page": "https://www.n-py.com/fr/pierre-saint-martin/bike-park",
+    "type": "pdf",
+    "millesime": "plan été 2026 (© 06/2026)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 7,
+   "pistes": [
+    {
+     "nom": "1 Débutant",
+     "couleur": "verte",
+     "difficulte_officielle": "très facile (légende verte)",
+     "type": "enduro",
+     "note": null
+    },
+    {
+     "nom": "2 Wasabi",
+     "couleur": "bleue",
+     "difficulte_officielle": "facile (légende bleue)",
+     "type": "enduro",
+     "note": null
+    },
+    {
+     "nom": "3 Réglisse",
+     "couleur": "bleue",
+     "difficulte_officielle": "facile",
+     "type": "enduro",
+     "note": null
+    },
+    {
+     "nom": "4 L'Arlas",
+     "couleur": "bleue",
+     "difficulte_officielle": "facile",
+     "type": "enduro",
+     "note": null
+    },
+    {
+     "nom": "5 Gypaète",
+     "couleur": "rouge",
+     "difficulte_officielle": "difficile (légende rouge)",
+     "type": "enduro",
+     "note": null
+    },
+    {
+     "nom": "6 Los Contrabandistas",
+     "couleur": "rouge",
+     "difficulte_officielle": "difficile",
+     "type": "enduro",
+     "note": null
+    },
+    {
+     "nom": "7 The North Face",
+     "couleur": "noire",
+     "difficulte_officielle": "très difficile (légende noire)",
+     "type": "enduro",
+     "note": null
+    }
+   ],
+   "remarques": "Légende du plan 'Niveaux de pistes': très facile (vert), facile (bleu), difficile (rouge), très difficile (noir); libellés textuels lus au plan, couleurs des tracés. Site: 7 tracés enduro (1 verte, 3 bleues, 2 rouges, 1 noire), espace initiation au tapis des Oursons."
+  },
+  "bp-bike-park-la-plagne": {
+   "id": "bp-bike-park-la-plagne",
+   "nom": "Bike Park La Plagne",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://en.la-plagne.com/explore-the-multitude-of-activities-on-offer/dive-into-the-heart-of-summer/biking/bike-park",
+    "type": "texte",
+    "date_releve": "2026-12-15",
+    "millesime": "2026"
+   },
+   "statut": "partiel",
+   "attendues": 12,
+   "pistes": [
+    {
+     "nom": "Redskins",
+     "couleur": "rouge",
+     "difficulte_officielle": "red / difficult level",
+     "type": "descente",
+     "note": "1,4 km"
+    },
+    {
+     "nom": "Thunderbolt",
+     "couleur": "rouge",
+     "difficulte_officielle": "red / difficult level",
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "X'trem Canyon",
+     "couleur": "noire",
+     "difficulte_officielle": "black run / very difficult level",
+     "type": "descente",
+     "note": "la plus difficile du bike park"
+    }
+   ],
+   "remarques": "Page officielle: 12 pistes DH (4 faciles/vertes, 5 intermédiaires/bleues, 2 difficiles/rouges, 1 très difficile/noire), ouvert 4 juil.-29 août 2026. Seules 3 pistes nommées dans le texte de la page; plan (carte interactive) non accessible. Les 9 autres pistes (4 vertes, 5 bleues) non nommées ici. Une fiche annexe parle de 11 pistes (incohérence signalée par recherche web). Enduro (10 dont 8 rouges, Dré'Val, Praizes) non détaillé."
+  },
+  "bp-bike-park-la-rosiere": {
+   "id": "bp-bike-park-la-rosiere",
+   "nom": "Bike Park La Rosière",
+   "source": {
+    "url_plan": "https://www.larosiere.net/wp-content/uploads/2026/06/WEB_PLAN_ETE_2026-DSR.pdf",
+    "url_page": "https://www.larosiere.net/bike-park/",
+    "type": "pdf",
+    "millesime": "plan été 2026 (27 juin - 4 sept 2026)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 10,
+   "pistes": [
+    {
+     "nom": "Blue Rocks",
+     "couleur": "bleue",
+     "difficulte_officielle": "facile (légende bleue)",
+     "type": "DH",
+     "note": "5,5 km, -490 m"
+    },
+    {
+     "nom": "Rolling Pass",
+     "couleur": "bleue",
+     "difficulte_officielle": "facile",
+     "type": "DH",
+     "note": "1 km, -110 m"
+    },
+    {
+     "nom": "Red Hot",
+     "couleur": "rouge",
+     "difficulte_officielle": "difficile (légende rouge)",
+     "type": "DH",
+     "note": "1,5 km, -180 m"
+    },
+    {
+     "nom": "Zittieux",
+     "couleur": "rouge",
+     "difficulte_officielle": "difficile",
+     "type": "DH",
+     "note": "4 km, +500 m (tel qu'imprimé)"
+    },
+    {
+     "nom": "Teppe des Abeilles",
+     "couleur": "verte",
+     "difficulte_officielle": "très facile (légende verte)",
+     "type": "E-bike & enduro",
+     "note": "5,5 km, +180 m"
+    },
+    {
+     "nom": "Blue Velvet",
+     "couleur": "bleue",
+     "difficulte_officielle": "facile",
+     "type": "E-bike & enduro",
+     "note": "13,5 km, +550 m"
+    },
+    {
+     "nom": "Blueberry",
+     "couleur": "bleue",
+     "difficulte_officielle": "facile",
+     "type": "E-bike & enduro",
+     "note": "10 km, +350 m"
+    },
+    {
+     "nom": "San Bernardo",
+     "couleur": "rouge",
+     "difficulte_officielle": "difficile",
+     "type": "E-bike & enduro",
+     "note": "12 km, +200 m"
+    },
+    {
+     "nom": "Hannibal",
+     "couleur": "noire",
+     "difficulte_officielle": "très difficile (légende noire)",
+     "type": "E-bike & enduro",
+     "note": "23 km, +1150 m"
+    },
+    {
+     "nom": "Dream Forest",
+     "couleur": "noire",
+     "difficulte_officielle": "très difficile",
+     "type": "E-bike & enduro",
+     "note": "8,5 km, +110 m"
+    }
+   ],
+   "remarques": "Page: 4 pistes DH + 6 circuits Enduro & e-bike. Légende du plan: très facile (vert), facile (bleu), difficile (rouge), très difficile (noir); libellés lus d'après la couleur de la pastille. Le plan indique aussi 2 liaisons 'Connect' vertes (Liaison Club Med 0,5 km, Liaison Eucherts 1,5 km), 2 engins (Gravity Kart, e-Trott), non comptées. Le dénivelé de Zittieux est imprimé '+ 500 m' (tel quel). Le plan (DH) dit Blue Rocks/Rolling Pass 'Facile'."
+  },
+  "bp-bike-park-le-lioran": {
+   "id": "bp-bike-park-le-lioran",
+   "nom": "Bike Park Le Lioran",
+   "source": {
+    "url_plan": "https://www.lelioran.com/wp-content/uploads/2025/05/Bike-Park-du-Lioran-2025-Copie.png",
+    "url_page": "https://www.lelioran.com/ete/bikepark/",
+    "type": "image",
+    "date_releve": "2026-12-15",
+    "millesime": "2025"
+   },
+   "statut": "complet",
+   "attendues": 11,
+   "pistes": [
+    {
+     "nom": "Les Louveteaux",
+     "couleur": "verte",
+     "difficulte_officielle": "verte (trait vert)",
+     "type": "DH",
+     "note": "couleur d'après légende du plan; n°1"
+    },
+    {
+     "nom": "La Moufly",
+     "couleur": "verte",
+     "difficulte_officielle": "verte",
+     "type": "DH",
+     "note": "n°2"
+    },
+    {
+     "nom": "Les Marmottes",
+     "couleur": "bleue",
+     "difficulte_officielle": "bleue",
+     "type": "DH",
+     "note": "n°3"
+    },
+    {
+     "nom": "La Saute Mouton",
+     "couleur": "rouge",
+     "difficulte_officielle": "rouge",
+     "type": "DH",
+     "note": "n°4"
+    },
+    {
+     "nom": "La Louve",
+     "couleur": "rouge",
+     "difficulte_officielle": "rouge",
+     "type": "DH",
+     "note": "n°5"
+    },
+    {
+     "nom": "La Race Track",
+     "couleur": "noire",
+     "difficulte_officielle": "noire",
+     "type": "DH",
+     "note": "n°6"
+    },
+    {
+     "nom": "La 1998",
+     "couleur": "noire",
+     "difficulte_officielle": "noire",
+     "type": "DH",
+     "note": "n°7"
+    },
+    {
+     "nom": "La Bike Patrol",
+     "couleur": "double noire",
+     "difficulte_officielle": "double noire (pointillé noir/blanc; page: '1 piste double noire')",
+     "type": "DH",
+     "note": "n°8"
+    },
+    {
+     "nom": "La Noflowtrail",
+     "couleur": "rouge",
+     "difficulte_officielle": "rouge (texte page)",
+     "type": "single track",
+     "note": "n°9 secteur Rombière"
+    },
+    {
+     "nom": "La Sapinette",
+     "couleur": "noire",
+     "difficulte_officielle": "noire (texte page)",
+     "type": "single track",
+     "note": "n°10 secteur Rombière"
+    },
+    {
+     "nom": "La Vulpin",
+     "couleur": "rouge",
+     "difficulte_officielle": "rouge (texte page)",
+     "type": "single track",
+     "note": "n°11 secteur Rombière"
+    }
+   ],
+   "remarques": "Plan en ligne daté 2025 (nom de fichier 2025; la page affiche les horaires 2026 mais pas de plan 2026 trouvé). Page: '8 tracés DH: 2 vertes, 1 bleue, 2 rouges, 2 noires, 1 double noire' + '3 tracés single tracks sur le secteur de Rombière: Sapinette (noire), Noflowtrail (rouge), Vulpin (rouge)'. Total 11 = 8 + 3; coloris cohérent avec le texte. Couleurs DH lues sur la légende (résolution basse)."
+  },
+  "bp-bike-park-le-sauze": {
+   "id": "bp-bike-park-le-sauze",
+   "nom": "Bike Park Le Sauze",
+   "source": {
+    "url_plan": "https://www.sauze.com/app/uploads/2026/07/plant-bike-sauze-2026.webp",
+    "url_page": "https://www.sauze.com/activites/activites-ete/vtt/bike-park/",
+    "type": "texte",
+    "millesime": "saison 2026 (page indique réouverture été 2027)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 9,
+   "pistes": [
+    {
+     "nom": "Petit Bouquetin",
+     "couleur": "Vert",
+     "difficulte_officielle": "Vert",
+     "type": "descente",
+     "note": "2 km, 400 m D-"
+    },
+    {
+     "nom": "Pitchoun",
+     "couleur": "Vert",
+     "difficulte_officielle": "Vert",
+     "type": "descente",
+     "note": "1 km, 250 m"
+    },
+    {
+     "nom": "La Minot",
+     "couleur": "Vert",
+     "difficulte_officielle": "Vert",
+     "type": "descente",
+     "note": "2,6 km, 340 m"
+    },
+    {
+     "nom": "Blue Brec",
+     "couleur": "Bleu",
+     "difficulte_officielle": "Bleu",
+     "type": "descente",
+     "note": "4 km, 500 m"
+    },
+    {
+     "nom": "L'Aspic",
+     "couleur": "Bleu",
+     "difficulte_officielle": "Bleu",
+     "type": "descente",
+     "note": "900 m, 170 m"
+    },
+    {
+     "nom": "Crazy Blocks",
+     "couleur": "Rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "descente",
+     "note": "1 km, 200 m"
+    },
+    {
+     "nom": "La Canyon",
+     "couleur": "Rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "descente",
+     "note": "250 m, 60 m"
+    },
+    {
+     "nom": "La Red Hot",
+     "couleur": "Rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "descente",
+     "note": "1 km, 300 m"
+    },
+    {
+     "nom": "Black Out",
+     "couleur": "Noir",
+     "difficulte_officielle": "Noir",
+     "type": "descente",
+     "note": "1 km, 200 m"
+    }
+   ],
+   "remarques": "Tableau officiel 'Profils détaillés des pistes' (colonne Difficulté = couleur). 9 pistes, 4 niveaux. Plan image 2026 non consulté. Le site annonce rendez-vous à l'été 2027 (hors saison)."
+  },
+  "bp-bike-park-les-angles": {
+   "id": "bp-bike-park-les-angles",
+   "nom": "Bike Park Les Angles",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://lesangles.com/offre/bike-park/",
+    "type": "aucun",
+    "date_releve": "2026-12-15",
+    "millesime": "2019 (presse)"
+   },
+   "statut": "partiel",
+   "attendues": 9,
+   "pistes": [
+    {
+     "nom": "DeepBlue",
+     "couleur": "bleue",
+     "difficulte_officielle": "bleue très facile (selon article presse)",
+     "type": null,
+     "note": "source: sportmag.fr été 2019 (non officielle, via recherche web, non ouverte)"
+    },
+    {
+     "nom": "RedLine",
+     "couleur": "rouge",
+     "difficulte_officielle": "rouge facile, aérienne (presse 2019)",
+     "type": null,
+     "note": "idem"
+    },
+    {
+     "nom": "Black Swan",
+     "couleur": "double noire",
+     "difficulte_officielle": "double noire (presse 2019)",
+     "type": null,
+     "note": "idem"
+    }
+   ],
+   "remarques": "Site lesangles.com inaccessible (403 anti-bot). Office de tourisme 66: 9 pistes de descente sur 5 niveaux (non vérifié). Les 3 pistes ci-dessus viennent d'un article de presse 2019, pas du plan officiel: à vérifier/compléter."
+  },
+  "bp-bike-park-les-arcs": {
+   "id": "bp-bike-park-les-arcs",
+   "nom": "Bike Park Les Arcs",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.lesarcs.com/en/bike-park-routes",
+    "type": "texte",
+    "millesime": "saison 2026",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "partiel",
+   "attendues": 24,
+   "pistes": [
+    {
+     "nom": "La Berge",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "VTTAE / cross-country",
+     "note": "Arc 1800"
+    },
+    {
+     "nom": "Connection Arc 1800 to 1600",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "liaison",
+     "note": "Arc 1800"
+    },
+    {
+     "nom": "The \"8\"",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "Arc 1600"
+    },
+    {
+     "nom": "Lake District",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "E-bike / cross-country",
+     "note": "Arc 1800"
+    },
+    {
+     "nom": "Dré dans l'pentu",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "Arc 1800"
+    },
+    {
+     "nom": "Yellow Stone",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "downhill",
+     "note": "Arc 2000"
+    },
+    {
+     "nom": "Kids Rock",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "Arc 1800"
+    },
+    {
+     "nom": "Rock N'Arolles",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "downhill",
+     "note": "Arc 1800"
+    },
+    {
+     "nom": "Legend",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "downhill",
+     "note": "Arc 1800"
+    },
+    {
+     "nom": "Connection La Cachette - Rock N'Arolles",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "liaison",
+     "note": "Arc 1600"
+    },
+    {
+     "nom": "Liaison Woodstock to Vallandry",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "liaison",
+     "note": "Arc 1800"
+    },
+    {
+     "nom": "Cachette",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "downhill",
+     "note": "Arc 1600"
+    }
+   ],
+   "remarques": "Site officiel: 7 DH + 8 enduro + 8 VTTAE/XC + 1 pumptrack. Page des itinéraires (partielle, 1re page seulement lue) donne noms et type mais aucune couleur; plan 'Download map' non récupéré; pages détail en.lesarcs.com inaccessibles via proxy. Couleurs non relevées (une source tierce Cirkwi non officielle non utilisée). Liste ci-dessous incomplète (12 itinéraires de la page 1; page 2 non lue)."
+  },
+  "bp-bike-park-les-contamines": {
+   "id": "bp-bike-park-les-contamines",
+   "nom": "Bike Park Les Contamines",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.haute-savoie-tourisme.org/7364540-bike-park",
+    "type": "aucun",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Fiche Haute-Savoie Tourisme générique, sans liste de pistes; recherche web sans plan ni noms de pistes du bike park. Aucune piste relevée."
+  },
+  "bp-bike-park-les-gets": {
+   "id": "bp-bike-park-les-gets",
+   "nom": "Bike Park Les Gets",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.lesgets.com/bike/bikepark-les-gets/",
+    "type": "texte",
+    "millesime": "saison 2026",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 17,
+   "pistes": [
+    {
+     "nom": "Les Ecureuils",
+     "couleur": "verte",
+     "difficulte_officielle": "Pistes vertes",
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "Les Gets Village (Liaison)",
+     "couleur": "bleue",
+     "difficulte_officielle": "Pistes bleues",
+     "type": "liaison",
+     "note": null
+    },
+    {
+     "nom": "Coaching Track",
+     "couleur": "bleue",
+     "difficulte_officielle": "Pistes bleues",
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "Tomawak",
+     "couleur": "bleue",
+     "difficulte_officielle": "Pistes bleues",
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "L'Arpette",
+     "couleur": "bleue",
+     "difficulte_officielle": "Pistes bleues",
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "La Roue Libre",
+     "couleur": "bleue",
+     "difficulte_officielle": "Pistes bleues",
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "Triple 8",
+     "couleur": "bleue",
+     "difficulte_officielle": "Pistes bleues",
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "The Shore",
+     "couleur": "bleue",
+     "difficulte_officielle": "Pistes bleues",
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "Les Gets-Morzine (La Grande Liaison)",
+     "couleur": "bleue",
+     "difficulte_officielle": "Pistes bleues",
+     "type": "liaison",
+     "note": null
+    },
+    {
+     "nom": "Le Vion-Net",
+     "couleur": "rouge",
+     "difficulte_officielle": "Pistes rouges",
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "La Déjantée",
+     "couleur": "rouge",
+     "difficulte_officielle": "Pistes rouges",
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "L'Encape",
+     "couleur": "rouge",
+     "difficulte_officielle": "Pistes rouges",
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "Four Cross (4x)",
+     "couleur": "rouge",
+     "difficulte_officielle": "Pistes rouges",
+     "type": "4X",
+     "note": null
+    },
+    {
+     "nom": "Freeride du Canyon",
+     "couleur": "noire",
+     "difficulte_officielle": "Pistes noires",
+     "type": "freeride",
+     "note": null
+    },
+    {
+     "nom": "Dans l'Gaz",
+     "couleur": "noire",
+     "difficulte_officielle": "Pistes noires",
+     "type": "DH",
+     "note": null
+    },
+    {
+     "nom": "Ellipse Line",
+     "couleur": "Élite",
+     "difficulte_officielle": "Pistes Élites",
+     "type": null,
+     "note": null
+    },
+    {
+     "nom": "Airlines",
+     "couleur": "Élite",
+     "difficulte_officielle": "Pistes Élites",
+     "type": null,
+     "note": null
+    }
+   ],
+   "remarques": "Page officielle: '17 pistes de DH', filtrées par catégories 'Pistes vertes / bleues / rouges / noires / Élites'. Couleurs lues dans ces filtres du site (pas de plan image consulté; plan interactif 'Plan du Bikepark' non lu). Deux versants: Mont Chéry et Les Chavannes (15 pistes selon texte du secteur Chavannes). Pas de difficulté en texte autre que la catégorie."
+  },
+  "bp-bike-park-les-orres": {
+   "id": "bp-bike-park-les-orres",
+   "nom": "Bike Park Les Orres",
+   "source": {
+    "url_plan": "https://www.lesorres.com/sites/default/files/documents/plan-ete-2026bike-park-bd.pdf",
+    "url_page": "https://www.lesorres.com/en/activities-and-entertainment/les-orres-bike-park-downhill-mountain-biking",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "été 2026"
+   },
+   "statut": "complet",
+   "attendues": 15,
+   "pistes": [
+    {
+     "nom": "Pti'Rider",
+     "couleur": "verte",
+     "difficulte_officielle": "Très facile",
+     "type": "descente",
+     "note": "réf. 1; 2,9 km, 250 m"
+    },
+    {
+     "nom": "Suuuper Green",
+     "couleur": "verte",
+     "difficulte_officielle": "Très facile",
+     "type": "descente",
+     "note": "réf. 2; 0,4 km, 50 m"
+    },
+    {
+     "nom": "Ludix",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile",
+     "type": "descente",
+     "note": "réf. 3; 1,5 km, 250 m"
+    },
+    {
+     "nom": "Tu crois que je peux",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile",
+     "type": "descente",
+     "note": "réf. 4; 1,1 km, 200 m"
+    },
+    {
+     "nom": "La Jethro",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile",
+     "type": "descente",
+     "note": "réf. 5; 1,6 km, 150 m"
+    },
+    {
+     "nom": "Follow Me",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile",
+     "type": "descente",
+     "note": "réf. 6; 3,6 km, 400 m"
+    },
+    {
+     "nom": "Gawaline",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile",
+     "type": "descente",
+     "note": "réf. 7; 1 km, 155 m"
+    },
+    {
+     "nom": "Rocket",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile",
+     "type": "descente",
+     "note": "réf. 8; 0,9 km, 230 m"
+    },
+    {
+     "nom": "Cool Rider",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile",
+     "type": "descente",
+     "note": "réf. 9; 0,8 km, 230 m"
+    },
+    {
+     "nom": "Root's 66",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile",
+     "type": "descente",
+     "note": "réf. 10; 1,3 km, 220 m"
+    },
+    {
+     "nom": "North Shore",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile",
+     "type": "descente",
+     "note": "réf. 11; 'Piste noire avec module en bois - Black run, extremely difficult'"
+    },
+    {
+     "nom": "Black Patrol",
+     "couleur": "noire",
+     "difficulte_officielle": "Élite",
+     "type": "descente",
+     "note": "réf. 12; 2,6 km, 565 m"
+    },
+    {
+     "nom": "Le Vallon",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile",
+     "type": "enduro",
+     "note": "réf. 13; 2,9 km, 830 m"
+    },
+    {
+     "nom": "La Teigneuse",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile",
+     "type": "enduro",
+     "note": "réf. 14; 1,8 km, 303 m"
+    },
+    {
+     "nom": "Magic Woods",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile",
+     "type": "enduro",
+     "note": "réf. 15; 3,3 km, 780 m"
+    }
+   ],
+   "remarques": "Plan été 2026, tableau 'Légende des pistes DH & Enduro' (12 descente + 3 enduro). Couleur déduite de la couleur du texte du tableau/pastilles du niveau officiel. Un pictogramme 'Travaux' figure sur la carte vers 1900 m (piste concernée non précisée). Pumptrack et zone Easy Riders non comptés."
+  },
+  "bp-bike-park-les-saisies": {
+   "id": "bp-bike-park-les-saisies",
+   "nom": "Bike Park Les Saisies",
+   "source": {
+    "url_plan": "https://www.lessaisies.com/app/uploads/les-saisies/2025/08/Carto_DH_NEW_24.07.pdf",
+    "url_page": "https://www.lessaisies.com/la-montagne-accessible-en-ete/le-vtt-pour-tous/bike-park/",
+    "type": "pdf",
+    "millesime": "plan bike park 'Carto DH' mis en ligne 2025/08 (dernier trouvé; plan 2024 aussi consulté)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "partiel",
+   "attendues": 17,
+   "pistes": [
+    {
+     "nom": "1 Pikachu",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Chard du Beurre; 2,4 km -198 m"
+    },
+    {
+     "nom": "2 Shrek",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Chard du Beurre; 1,9 km -130 m"
+    },
+    {
+     "nom": "3 Coyote",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Légette; 0,9 km -100 m"
+    },
+    {
+     "nom": "4 Droit dans lo Boets",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Légette; 2,2 km -155 m"
+    },
+    {
+     "nom": "5 Monchu",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Légette; 0,8 km -112 m"
+    },
+    {
+     "nom": "6 Cornifle",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Légette; 0,7 km -86 m"
+    },
+    {
+     "nom": "7 Lovely Woods",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Chard du Beurre; 2,2 km -204 m"
+    },
+    {
+     "nom": "8 Fends la Bise !",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Bisanne; 4,3 km -311 m"
+    },
+    {
+     "nom": "9 Dré dans l'pentu",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Légette; 0,8 km -125 m"
+    },
+    {
+     "nom": "10 Saisissante",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Légette; 1,5 km -217 m"
+    },
+    {
+     "nom": "11 Bougnette",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Légette; 0,6 km -120 m"
+    },
+    {
+     "nom": "12 Tabasco",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Chard du Beurre; 0,6 km -80 m"
+    },
+    {
+     "nom": "13 Cubérote",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Légette; 1,3 km -248 m"
+    },
+    {
+     "nom": "14 Borat",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Légette; 0,9 km -255 m"
+    },
+    {
+     "nom": "15 Natur'Hell",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Légette; 0,9 km -148 m"
+    },
+    {
+     "nom": "16 Tsapa Secrèta",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "Chard du Beurre; 0,7 km -50 m"
+    },
+    {
+     "nom": "Croës",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "3,7 km -301 m (Bisanne)"
+    },
+    {
+     "nom": "Charette",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "3,7 km +58/-269 m (Chard du Beurre); couleur non confirmée"
+    },
+    {
+     "nom": "Palette",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "7,7 km -439 m (liaison Crest-Voland)"
+    },
+    {
+     "nom": "Myrtille",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "4,2 km -411 m"
+    },
+    {
+     "nom": "Adret'naline",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "10,4 km -1220 m"
+    },
+    {
+     "nom": "Bikette",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "7,2 km -1250 m"
+    },
+    {
+     "nom": "UTB",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "9,7 km -1350 m"
+    },
+    {
+     "nom": "Dev'Albertville",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "18,3 km -1760 m"
+    }
+   ],
+   "remarques": "Site: '17 pistes de descente'; le plan 2025 en liste 16 numérotées (1 à 16: 3 vertes, 6 bleues, 4 rouges, 3 noires) d'où statut partiel (écart de 1, non expliqué). Couleurs lues sur la couleur des numéros/noms dans les encadrés de secteurs (pas de légende de niveau textuelle). Enduro: Croës, Charette, Palette, Myrtille, Adret'naline, Bikette, UTB, Dev'Albertville listés; couleur enduro lue sur le plan 2024 (Croës/Palette/Myrtille bleu; Adret'naline/Bikette/UTB rouge; Dév'Albertville noir), Charette non confirmée."
+  },
+  "bp-bike-park-meribel": {
+   "id": "bp-bike-park-meribel",
+   "nom": "Bike Park Méribel",
+   "source": {
+    "url_plan": "https://www.meribel.net/en/resort/cyling-experience/",
+    "url_page": "https://www.meribel.net/en/resort/cyling-experience/",
+    "type": "texte",
+    "date_releve": "2026-12-15",
+    "millesime": "2026"
+   },
+   "statut": "partiel",
+   "attendues": null,
+   "pistes": [
+    {
+     "nom": "DH1 Bike Slope",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "DH2 Bellevue",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "DH3 Blue Line",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "DH9 Woodstock",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "DH4 Tougnète Rocket",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "DH5 Forest Jump",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "DH6 Motta Red",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "DH11 Red-Line",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "DH7 The 7",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "DH10 G Force",
+     "couleur": "double noire",
+     "difficulte_officielle": null,
+     "type": "DH",
+     "note": "piste de la Coupe du monde 2017; couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "E2 Les Villages",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "E3 Les Combes",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "E4 Top Down",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "E7 Les Crêtes",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "E9 Le Creux de la Stetta",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "E5 Brides-les-Bains",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "E6 Mergollaz",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "E8 Villarlurin",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    },
+    {
+     "nom": "E10 La Corbassière",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "couleur donnée par l'emoji de la page officielle (aucune difficulté écrite)"
+    }
+   ],
+   "remarques": "Page officielle (version EN) listant DH1-DH11 et E2-E10 avec pastille/emoji de couleur; plan non téléchargé (carte 'MTB map' non ouverte). Note de la page: tempête Caetano de nov. 2025, certains tracés exceptionnellement fermés en été 2026 (les pistes fermées ne sont pas identifiées dans le texte lu; DH8 et E1 absents de la liste). Nombre annoncé non trouvé. Itinéraires VAE/XC non comptés."
+  },
+  "bp-bike-park-metabief": {
+   "id": "bp-bike-park-metabief",
+   "nom": "Bike Park Métabief",
+   "source": {
+    "url_plan": "https://www.destination-haut-doubs.com/medias/images/prestataires/plan-des-pistes-de-vtt-de-metabief-62141.pdf",
+    "url_page": "https://en.montagnes-du-jura.fr/sit/bike-park-de-metabief-vtt-de-descente",
+    "type": "texte",
+    "millesime": "fiche office de tourisme (année non précisée; mentionne Chill Trail ouvert en juillet 2024)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 15,
+   "pistes": [
+    {
+     "nom": "Bike All'",
+     "couleur": "verte",
+     "difficulte_officielle": "green trail",
+     "type": "descente",
+     "note": "5 km, -420 m"
+    },
+    {
+     "nom": "Atlas",
+     "couleur": "bleue",
+     "difficulte_officielle": "blue trail",
+     "type": "descente",
+     "note": "2,2 km, -200 m"
+    },
+    {
+     "nom": "Dolomite",
+     "couleur": "rouge",
+     "difficulte_officielle": "red trail",
+     "type": "descente",
+     "note": "3 km, -420 m"
+    },
+    {
+     "nom": "Himalayas",
+     "couleur": "noire",
+     "difficulte_officielle": "black trail",
+     "type": "descente",
+     "note": "1,2 km, -300 m"
+    },
+    {
+     "nom": "Rocky Mountains",
+     "couleur": "noire",
+     "difficulte_officielle": "black run",
+     "type": "descente",
+     "note": "3 km, -420 m"
+    },
+    {
+     "nom": "Elbrus",
+     "couleur": "noire",
+     "difficulte_officielle": "black run",
+     "type": "descente",
+     "note": "500 m, -100 m"
+    },
+    {
+     "nom": "Cordillera",
+     "couleur": "bleue",
+     "difficulte_officielle": "blue trail",
+     "type": "enduro",
+     "note": "2,7 km, -200 m"
+    },
+    {
+     "nom": "Caucasus",
+     "couleur": "rouge",
+     "difficulte_officielle": "red trail",
+     "type": "enduro",
+     "note": "3,5 km, -420 m"
+    },
+    {
+     "nom": "Dahu",
+     "couleur": "bleue",
+     "difficulte_officielle": "blue",
+     "type": "initiation (Mythical Enduro Trails)",
+     "note": "270 m"
+    },
+    {
+     "nom": "Troll",
+     "couleur": "bleue",
+     "difficulte_officielle": "blue",
+     "type": "initiation",
+     "note": "700 m"
+    },
+    {
+     "nom": "Amarok",
+     "couleur": "bleue",
+     "difficulte_officielle": "blue",
+     "type": "initiation",
+     "note": "800 m"
+    },
+    {
+     "nom": "Pegasus",
+     "couleur": "verte",
+     "difficulte_officielle": "green",
+     "type": "initiation",
+     "note": "310 m"
+    },
+    {
+     "nom": "Phoenix",
+     "couleur": "verte",
+     "difficulte_officielle": "green",
+     "type": "initiation",
+     "note": "230 m"
+    },
+    {
+     "nom": "Leprechaun",
+     "couleur": "verte",
+     "difficulte_officielle": "green",
+     "type": "initiation",
+     "note": "220 m"
+    },
+    {
+     "nom": "Chill Trail",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "ouverte juillet 2024; couleur non précisée"
+    }
+   ],
+   "remarques": "Liste lue sur la fiche officielle de l'office de tourisme (6 DH + 2 enduro + 6 mini-pistes d'initiation 'Mythical Enduro Trails' en accès libre + Chill Trail). Plan PDF non consulté. Un site tiers annonce 9 pistes DH pour 2026: non vérifié. Chill Trail: niveau/couleur non précisés ('pour les riders les plus expérimentés'). 'attendues' = 6+2+6+1 compté d'après la fiche, non annoncé tel quel."
+  },
+  "bp-bike-park-montclar": {
+   "id": "bp-bike-park-montclar",
+   "nom": "Bike Park Montclar",
+   "source": {
+    "url_plan": "https://www.montclar.com/wp-content/uploads/2025/07/montclar-vtt-bike-park-v4-2023-bat3.jpg",
+    "url_page": "https://www.montclar.com/vtt/bike-park/",
+    "type": "image",
+    "date_releve": "2026-12-15",
+    "millesime": "2023-2025"
+   },
+   "statut": "complet",
+   "attendues": 7,
+   "pistes": [
+    {
+     "nom": "Holidays",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "n°1; 4,6 km D-630 m; couleur du pictogramme numéroté du plan (pas de difficulté écrite par piste)"
+    },
+    {
+     "nom": "Chau Devant",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "n°2; 3,9 km D-630 m; couleur du pictogramme numéroté du plan (pas de difficulté écrite par piste)"
+    },
+    {
+     "nom": "Sentinelle",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "n°3; 4,1 km D-630 m; couleur du pictogramme numéroté du plan (pas de difficulté écrite par piste)"
+    },
+    {
+     "nom": "A fond la souche",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "n°4; 1 km D-250 m; couleur du pictogramme numéroté du plan (pas de difficulté écrite par piste)"
+    },
+    {
+     "nom": "Molotof",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "n°5; 2,3 km D-500 m; couleur du pictogramme numéroté du plan (pas de difficulté écrite par piste)"
+    },
+    {
+     "nom": "Barjo",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "n°6; 2,8 km D-630 m; itinéraire single technique; couleur du pictogramme numéroté du plan (pas de difficulté écrite par piste)"
+    },
+    {
+     "nom": "Merci qui ?",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "enduro (profil enduro, texte plan)",
+     "note": "n°7; 1,1 km D-235 m; couleur du pictogramme numéroté du plan (pas de difficulté écrite par piste)"
+    }
+   ],
+   "remarques": "Plan 'montclar-vtt-bike-park-v4-2023' (fichier mis en ligne 2025/07; millésime exact non imprimé). 7 pistes numérotées avec texte descriptif. Couleurs lues sur les pastilles (bleu 1-2, rouge 3-4, noir 5-7); la légende n'écrit pas la correspondance couleur/niveau. Itinéraires VTT Dormillouse et Fontbelle non comptés."
+  },
+  "bp-bike-park-montgenevre": {
+   "id": "bp-bike-park-montgenevre",
+   "nom": "Bike Park Montgenèvre",
+   "source": {
+    "url_plan": "https://skipass.montgenevre.com/media/download/montgenevreb2c/cms/media/refont-2022/pdf/plan-vtt-2023-WEB_compressed.pdf",
+    "url_page": "https://montgenevre.com/ete/bike-park/bike-park-de-montgenevre",
+    "type": "pdf",
+    "millesime": "plan VTT 2023 (dernier plan trouvé; page 2026 sans plan téléchargeable)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 8,
+   "pistes": [
+    {
+     "nom": "Verte des Forts",
+     "couleur": "verte",
+     "difficulte_officielle": "VERTE",
+     "type": "descente",
+     "note": "4800 m, 357 m D-"
+    },
+    {
+     "nom": "Bleue Les Gondrans",
+     "couleur": "bleue",
+     "difficulte_officielle": "BLEUE",
+     "type": "descente",
+     "note": "481 m (lecture chiffre à confirmer), 49,9 m"
+    },
+    {
+     "nom": "Rouge des Prés",
+     "couleur": "rouge",
+     "difficulte_officielle": "ROUGE",
+     "type": "descente",
+     "note": "1500 m, 214 m"
+    },
+    {
+     "nom": "Verte La Durance",
+     "couleur": "verte",
+     "difficulte_officielle": "VERTE",
+     "type": "descente",
+     "note": "3700 m, 366 m"
+    },
+    {
+     "nom": "Bleue du Chenaillet",
+     "couleur": "bleue",
+     "difficulte_officielle": "BLEUE",
+     "type": "descente",
+     "note": "3581 m, 366 m"
+    },
+    {
+     "nom": "Rouge Chalmettes",
+     "couleur": "rouge",
+     "difficulte_officielle": "ROUGE",
+     "type": "descente",
+     "note": "2850 m, 366 m"
+    },
+    {
+     "nom": "Noire Les Rhodos",
+     "couleur": "noire",
+     "difficulte_officielle": "NOIRE",
+     "type": "descente",
+     "note": "2569 m, 366 m"
+    },
+    {
+     "nom": "North Shore",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "north shore",
+     "note": "647 m, 77,66 m"
+    }
+   ],
+   "remarques": "Page 2026: '8 pistes balisées (verte, bleue, rouge, noire)', mais noms de la liste web 2026 (DH Les Gondrans, Les Forts (verte), Piste de Coupe de France, La Durance (verte), North Shore 1 et 2, Les Près (rouge), Retour Station) diffèrent partiellement du plan 2023 (noms/ordre; Chenaillet, Chalmettes, Rhodos absents de la liste web). Le plan 2023 est l'unique source avec couleurs complètes; à reconfirmer pour 2026. Couleurs lues dans les intitulés du plan (VERTE/BLEUE/ROUGE/NOIRE); North Shore sans couleur."
+  },
+  "bp-bike-park-orcieres": {
+   "id": "bp-bike-park-orcieres",
+   "nom": "Bike Park Orcières",
+   "source": {
+    "url_plan": "https://www.orcieres.com/app/uploads/orcieres/2026/06/Plan_des_pistes_VTT_Orcieres_2026-web.pdf",
+    "url_page": "https://www.orcieres.com/en/activities/summer/mtb/bike-park/",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "été 2026"
+   },
+   "statut": "complet",
+   "attendues": 13,
+   "pistes": [
+    {
+     "nom": "Jujal",
+     "couleur": "verte",
+     "difficulte_officielle": "Vert : très facile",
+     "type": "descente",
+     "note": "4,5 km -420 m"
+    },
+    {
+     "nom": "Edelweiss",
+     "couleur": "verte",
+     "difficulte_officielle": "Vert : très facile",
+     "type": "descente",
+     "note": "3 km -300 m"
+    },
+    {
+     "nom": "Champignon",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu : facile",
+     "type": "descente",
+     "note": "2,5 km -300 m"
+    },
+    {
+     "nom": "Casse Blanche",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu : facile",
+     "type": "descente",
+     "note": "3 km -380 m"
+    },
+    {
+     "nom": "Les Estaris",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu : facile",
+     "type": "descente",
+     "note": "4 km -420 m"
+    },
+    {
+     "nom": "Rocket",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu : facile",
+     "type": "descente",
+     "note": "0,5 km -80 m"
+    },
+    {
+     "nom": "Whisl'air",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge : difficile",
+     "type": "descente",
+     "note": "3,5 km -550 m"
+    },
+    {
+     "nom": "Les Gardettes",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge : difficile",
+     "type": "descente",
+     "note": "3 km -420 m; by SEMC"
+    },
+    {
+     "nom": "Mirabeau",
+     "couleur": "noire",
+     "difficulte_officielle": "Noir : très difficile",
+     "type": "descente",
+     "note": "2 km -300 m"
+    },
+    {
+     "nom": "Zone de progression",
+     "couleur": "verte",
+     "difficulte_officielle": "Vert : très facile",
+     "type": "zone de progression",
+     "note": "370 m -25 m; NEW 2026"
+    },
+    {
+     "nom": "Montcheny n°8",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu : facile",
+     "type": "enduro FFC",
+     "note": "7 km -550 m; trait pointillé"
+    },
+    {
+     "nom": "Piste Cavalière n°9",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge : difficile",
+     "type": "enduro FFC",
+     "note": "12 km -570 m; trait pointillé"
+    },
+    {
+     "nom": "Les 1000 virages n°11",
+     "couleur": "noire",
+     "difficulte_officielle": "Noir : très difficile",
+     "type": "enduro FFC",
+     "note": "12 km -1370 m; trait pointillé"
+    }
+   ],
+   "remarques": "Dépliant 2026 (ouverture 04/07 au 30/08/2026). Texte: '3 télémix, 9 pistes de descente tous niveaux et une nouvelle zone de progression' + 3 itinéraires enduro FFC. 9 descentes + zone de progression + 3 enduro relevés. Couleurs: légende du plan (Vert très facile, Bleu facile, Rouge difficile, Noir très difficile). Itinéraires XC et VTTAE non comptés. 'attendues' = 9 pistes de descente annoncées; le total relevé inclut en plus zone et enduro (statut complet car tout relevé). (attendues mis à 13 = total relevé annoncé par le plan/la page)."
+  },
+  "bp-bike-park-peyragudes": {
+   "id": "bp-bike-park-peyragudes",
+   "nom": "Bike Park Peyragudes",
+   "source": {
+    "url_plan": "https://storage.googleapis.com/npy-website-media-prod/peyragudes-plan-des-pistes-2026.webp",
+    "url_page": "https://www.n-py.com/fr/peyragudes/bike-park",
+    "type": "image",
+    "millesime": "plan été 2026",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "illisible",
+   "attendues": 23,
+   "pistes": [],
+   "remarques": "Page: '23 pistes' en titre; texte: '20 pistes de VTT enduro niveau vert à noir' + 6 itinéraires libres d'accès depuis le télésiège Le Privilège. Plan 2026 disponible seulement en 1134x756 px: noms des pistes illisibles. Légende du plan: VTT DH (pointillé: facile / difficulté moyenne / très difficile) et VTT Enduro (facile / moyen / difficile / très difficile, tracés jaune/bleu/rouge/noir). Aucune piste individuelle relevée. Plan haute résolution à chercher auprès de la station."
+  },
+  "bp-bike-park-piau-engaly": {
+   "id": "bp-bike-park-piau-engaly",
+   "nom": "Bike Park Piau-Engaly",
+   "source": {
+    "url_plan": "https://storage.googleapis.com/npy-website-media-prod/piau_engaly_plan_pistes_fabian_bike_center.jpg",
+    "url_page": "https://www.n-py.com/fr/piau-engaly/bike-park",
+    "type": "image",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "partiel",
+   "attendues": null,
+   "pistes": [
+    {
+     "nom": "Good Moud'",
+     "couleur": "verte",
+     "difficulte_officielle": "pastille n°32 verte (couleur d'après pastille, pas de difficulté écrite)",
+     "type": null,
+     "note": "Fabian Bike Center; 780 m, 20 m; départ Pont du Moudang"
+    },
+    {
+     "nom": "Goupil",
+     "couleur": "bleue",
+     "difficulte_officielle": "pastille n°33 bleue",
+     "type": null,
+     "note": "Fabian Bike Center; 2,5 km, 320 m"
+    },
+    {
+     "nom": "Classic de Fabian",
+     "couleur": "rouge",
+     "difficulte_officielle": "pastille n°34 rouge",
+     "type": null,
+     "note": "Fabian Bike Center; 1,5 km, 240 m"
+    },
+    {
+     "nom": "TNM Trail",
+     "couleur": "noire",
+     "difficulte_officielle": "pastille n°35 noire",
+     "type": null,
+     "note": "Fabian Bike Center; 1,3 km, 240 m"
+    },
+    {
+     "nom": "Grande Verte",
+     "couleur": "verte",
+     "difficulte_officielle": "pastille n°40 verte",
+     "type": null,
+     "note": "Piau Bike Center; 4,25 km, 460 m; départ Campbielh"
+    },
+    {
+     "nom": "Piste école",
+     "couleur": "verte",
+     "difficulte_officielle": "pastille n°41 verte",
+     "type": null,
+     "note": "Piau Bike Center; 320 m, 7 m; Tapis école"
+    },
+    {
+     "nom": "Piste multiroues",
+     "couleur": "bleue",
+     "difficulte_officielle": "pastille n°42 bleue",
+     "type": null,
+     "note": "Piau Bike Center; 3,10 km, 320 m"
+    },
+    {
+     "nom": "Badet",
+     "couleur": "bleue",
+     "difficulte_officielle": "pastille n°43 bleue",
+     "type": null,
+     "note": "Piau Bike Center; 4 km, 340 m"
+    },
+    {
+     "nom": "Piste de liaison",
+     "couleur": "bleue",
+     "difficulte_officielle": "pastille n°44 bleue",
+     "type": null,
+     "note": "Piau Bike Center; 5,5 km, 800 m; liaison"
+    },
+    {
+     "nom": "Grande Verte montée",
+     "couleur": "bleue",
+     "difficulte_officielle": "pastille n°45 bleue",
+     "type": null,
+     "note": "Piau Bike Center; 4,25 km, 460 m; départ Engaly; montée"
+    }
+   ],
+   "remarques": "Plan 'Circuits VTT' sans millésime visible (2 secteurs: Piau Bike Center 40-45, Fabian Bike Center 32-35). Aucune difficulté écrite, couleur lue sur les pastilles numérotées (légende non explicite sur la signification des couleurs). Statut partiel: nombre non annoncé, et circuits 40-45 plutôt familiaux/liaison que bike park de descente; bike park DH à confirmer."
+  },
+  "bp-bike-park-pra-loup": {
+   "id": "bp-bike-park-pra-loup",
+   "nom": "Bike Park Pra-Loup",
+   "source": {
+    "url_plan": "https://www.praloup.com/wp-content/uploads/2025/07/plan-dh-vtt-pra-loup.pdf",
+    "url_page": "https://www.praloup.com/activites/bike-park-de-pra-loup/",
+    "type": "texte",
+    "millesime": "plan PDF mis en ligne 2025/07 (non consulté); page saison 2026",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 5,
+   "pistes": [
+    {
+     "nom": "Family & Kids",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente (initiation famille)",
+     "note": "5,5 km"
+    },
+    {
+     "nom": "Blue Brothers",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "4,2 km; virages relevés, forêt"
+    },
+    {
+     "nom": "The Flow",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "2,7 km"
+    },
+    {
+     "nom": "Rock & Run (La technique)",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "2,1 km"
+    },
+    {
+     "nom": "Red Carpet (La rapide)",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "800 m"
+    }
+   ],
+   "remarques": "Page officielle: '5 pistes, 5 ambiances', couleurs données par emojis/intertitres (verte, bleues, rouges); 'Les noires: à venir pour les experts'. Plan PDF non consulté."
+  },
+  "bp-bike-park-puy-saint-vincent": {
+   "id": "bp-bike-park-puy-saint-vincent",
+   "nom": "Bike Park Puy-Saint-Vincent",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.puysaintvincent.com/en/fiche/bike-park",
+    "type": "texte",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Page officielle sans liste de pistes ni plan (carte non trouvée). Recherche web: fiches Géotrek du Parc national des Écrins mentionnent 'piste de descente n°1 Family trail' (très facile, ~4 km) et 'n°3 Easy going' (facile, ~3,4 km), couleurs non précisées, fiches non ouvertes: non relevées comme pistes. Aucune piste relevée."
+  },
+  "bp-bike-park-risoul": {
+   "id": "bp-bike-park-risoul",
+   "nom": "Bike Park Risoul",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.risoul.com/skill-zone-risoul-bike-park.html",
+    "type": "aucun",
+    "millesime": null,
+    "date_releve": "2026-12-15"
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "L'URL du fichier ne concerne que la Skill Zone (zone d'initiation). Page principale bike park/plan introuvable via le site (404 sur les URL testées). Un résumé de recherche (non vérifié, page officielle non ouverte) évoque: 2 vertes (Family Fun, Family Kids), 3 bleues (Blueberry, Big Ride, Easy Flow), 2 rouges enduro, + Family Ride DH vert 1,7 km; non retenu comme relevé."
+  },
+  "bp-bike-park-roubion-les-buisses": {
+   "id": "bp-bike-park-roubion-les-buisses",
+   "nom": "Bike Park Roubion-les-Buisses",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.explorenicecotedazur.com/en/ressort/bike-park-roubion-les-buisses/",
+    "type": "texte",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "introuvable",
+   "attendues": 9,
+   "pistes": [],
+   "remarques": "Fiche office de tourisme: '9 downhill trails for all levels, from green to black', ouvert 01/05 au 31/12/2026. Aucun plan ni liste de noms/couleurs trouvé. Aucune piste relevée."
+  },
+  "bp-bike-park-saint-lary": {
+   "id": "bp-bike-park-saint-lary",
+   "nom": "Bike Park Saint-Lary",
+   "source": {
+    "url_plan": "https://www.saintlary.com/app/uploads/saintlary-tourisme/2022/09/thumbs/photo-plan-bike-park-1920x1080.jpg",
+    "url_page": "https://www.saintlary.com/summer/to-do-on-site/mountain-biking/mountain-bike-park/",
+    "type": "image",
+    "millesime": "image de plan datée 2022/09 (recadrée, partielle); PDF 'Download the Bike Park map' non récupéré",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "partiel",
+   "attendues": 10,
+   "pistes": [
+    {
+     "nom": "Family Rider",
+     "couleur": "verte",
+     "difficulte_officielle": "green trail (page)",
+     "type": "flow",
+     "note": null
+    },
+    {
+     "nom": "Easy Rider",
+     "couleur": "bleue",
+     "difficulte_officielle": "blue trail (page)",
+     "type": "flow",
+     "note": null
+    },
+    {
+     "nom": "Ricou",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "étiquette bleue sur le plan"
+    },
+    {
+     "nom": "Woodstock",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "flow (haut et bas/Jumpline selon la page)",
+     "note": null
+    },
+    {
+     "nom": "All In",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "flow",
+     "note": null
+    },
+    {
+     "nom": "Shorewood",
+     "couleur": "rouge",
+     "difficulte_officielle": "red run (page)",
+     "type": "north shore (ponts en bois)",
+     "note": null
+    },
+    {
+     "nom": "Vipère",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": null
+    },
+    {
+     "nom": "Full Mountain",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": null
+    },
+    {
+     "nom": "KBourre",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "étiquette noire sur le plan"
+    },
+    {
+     "nom": "Razorback",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": null,
+     "note": "couleur d'étiquette grise, non déterminable"
+    }
+   ],
+   "remarques": "Page officielle: '10 trails, from green to black'. L'image du plan accessible est une photo recadrée (une partie droite du plan coupée): noms lus sur les étiquettes colorées. Page confirme Family Rider (green), Easy Rider (blue), Shorewood/Woodstock haut/Woodstock bas (Jumpline)/All In en rouge. Razorback étiquetée gris/blanc (couleur non identifiable avec certitude). 'Retour Téléphérique' est une liaison (jaune). Liste possiblement incomplète et plan ancien (2022)."
+  },
+  "bp-bike-park-savoie-grand-revard": {
+   "id": "bp-bike-park-savoie-grand-revard",
+   "nom": "Bike Park Savoie Grand Revard",
+   "source": {
+    "url_plan": "https://www.chamberymontagnes.com/app/uploads/chambery/2025/07/thumbs/Plan-des-pistes-VTT-DESCENTE-Savoie-Grand-Revard-1920x1379.webp",
+    "url_page": "https://www.chamberymontagnes.com/en/savoie-grand-revard/things-to-do-in-savoie-grand-revard/mountain-biking-and-bike-park/bike-park-in-savoie-grand-revard/",
+    "type": "image",
+    "date_releve": "2026-12-15",
+    "millesime": "2025"
+   },
+   "statut": "complet",
+   "attendues": 5,
+   "pistes": [
+    {
+     "nom": "la Chevauchée",
+     "couleur": "verte",
+     "difficulte_officielle": "Difficulté modérée (trait vert)",
+     "type": null,
+     "note": "couleur lue sur le tracé"
+    },
+    {
+     "nom": "la Blues",
+     "couleur": "bleue",
+     "difficulte_officielle": "Difficulté moyenne (trait bleu)",
+     "type": null,
+     "note": null
+    },
+    {
+     "nom": "Orionde express",
+     "couleur": "bleue",
+     "difficulte_officielle": "Difficulté moyenne (trait bleu)",
+     "type": null,
+     "note": null
+    },
+    {
+     "nom": "Red alert",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficulté élevée (trait rouge)",
+     "type": null,
+     "note": null
+    },
+    {
+     "nom": "la Déversante",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile / niveau expert (trait noir)",
+     "type": null,
+     "note": null
+    }
+   ],
+   "remarques": "Plan 'VTT DESCENTE' daté 2025/07 (upload 2025; plan 2026 non vérifié). Légende: '5 pistes DH, dénivelé négatif 200 m, accessibles en VTT, VTTAE et fatbike'. Noms écrits sur le tracé; couleurs d'après légende."
+  },
+  "bp-bike-park-serre-chevalier": {
+   "id": "bp-bike-park-serre-chevalier",
+   "nom": "Bike Park Serre Chevalier",
+   "source": {
+    "url_plan": "https://www.serre-chevalier.com/sites/default/files/styles/1440_auto/public/2026-06/visuel-plan-vtt-2026.jpg",
+    "url_page": "https://www.serre-chevalier.com/en/altitude-area/mtb-bike-park",
+    "type": "image",
+    "millesime": "plan VTT 2026 (visuel); PDF/Calaméo complet non accessible",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "illisible",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Seul un visuel basse résolution (1212 px) du plan 2026 est accessible: noms de pistes illisibles. Le PDF complet est hébergé sur Calaméo/Adobe (non accessible). Page officielle cite seulement: nouvelle piste verte DH 'Marmotte' (1 km, jonction avec 'Soupline'), boucle n°33 (Grand Serre Che), pas de liste complète."
+  },
+  "bp-bike-park-tignes": {
+   "id": "bp-bike-park-tignes",
+   "nom": "Bike Park Tignes",
+   "source": {
+    "url_plan": "https://www.valdisere.com/app/uploads/valdisere/2025/06/PLAN-BIKE-PARK-2025.pdf",
+    "url_page": "https://www.tignes.net/activites/ete/bike-park",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "2025"
+   },
+   "statut": "partiel",
+   "attendues": 46,
+   "pistes": [
+    {
+     "nom": "Bellev'hard",
+     "couleur": "noire",
+     "difficulte_officielle": "Double Noir / Noir (les deux mentions)",
+     "type": "flow",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Fast Wood",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "flow",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Wild Isère",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "flow",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Flowy Jumper",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "flow",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Blue Lagoon",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "flow",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Flower Power",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "flow",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Fée Magique",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "flow",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Wood-e-Wood",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "flow",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Borsalino",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "flow",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Popeye",
+     "couleur": "verte",
+     "difficulte_officielle": "Vert",
+     "type": "flow",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Val Pesto",
+     "couleur": "verte",
+     "difficulte_officielle": "Vert",
+     "type": "flow",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Sheepy Steppe",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "tech",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Tabasco",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "tech",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Daï Daï",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "tech",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Rogo Mongo",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "tech",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Into The Wild",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "tech",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Lucky Lac",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "tech",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Rock'n Ride",
+     "couleur": "noire",
+     "difficulte_officielle": "Noir / Double Noir (les deux mentions)",
+     "type": "tech",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Very Bike Trip",
+     "couleur": "noire",
+     "difficulte_officielle": "Noir / Double Noir (les deux mentions)",
+     "type": "tech",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Freezy",
+     "couleur": "noire",
+     "difficulte_officielle": "Noir / Double Noir (les deux mentions)",
+     "type": "tech",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    },
+    {
+     "nom": "Petit Alaska",
+     "couleur": "noire",
+     "difficulte_officielle": "Noir / Double Noir (les deux mentions)",
+     "type": "tech",
+     "note": "plan Tignes–Val d'Isère 2025, tableau 'Noms des parcours'"
+    }
+   ],
+   "remarques": "Plan 'Bike Park Tignes - Val d'Isère' ÉTÉ 2025 (plan 2026 non trouvé). Pastilles du plan: 4 vertes, 16 bleues, 12 rouges, 13 noires, 1 double noire = 46 pistes (230 km). Seules 21 pistes nommées dans le tableau 'Noms des parcours' (classées Flow/Tech); les ~25 autres ne sont pas nommées sur ce plan. Bike park commun Tignes/Val d'Isère (pistes côté Val d'Isère incluses). Les circuits VTTAE ne sont pas comptés. Pour les 'Noir / Double Noir' le plan ne distingue pas, couleur notée noire."
+  },
+  "bp-bike-park-val-d-isere": {
+   "id": "bp-bike-park-val-d-isere",
+   "nom": "Bike Park Val d'Isère",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.valdisere.com/val-disere-en-ete/vtt-et-vttae/itineraires-bike-park/",
+    "type": "texte",
+    "millesime": "saison 2026 (4 juillet au 30 août 2026)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "partiel",
+   "attendues": null,
+   "pistes": [
+    {
+     "nom": "Bollinette",
+     "couleur": "verte",
+     "difficulte_officielle": "Débutant – Vert",
+     "type": "descente",
+     "note": "2 km, -100 m; secteur Tovière"
+    },
+    {
+     "nom": "Tarentaise Airline",
+     "couleur": "bleue",
+     "difficulte_officielle": "Initié – Bleu",
+     "type": "descente",
+     "note": "4,7 km, -400 m; Tovière"
+    },
+    {
+     "nom": "Gun Powder",
+     "couleur": "bleue",
+     "difficulte_officielle": "Initié – Bleu",
+     "type": "descente",
+     "note": "4 km, -510 m; Tovière"
+    },
+    {
+     "nom": "Borsattack",
+     "couleur": "bleue",
+     "difficulte_officielle": "Initié – Bleu",
+     "type": "descente",
+     "note": "2,7 km, -300 m; Tovière"
+    },
+    {
+     "nom": "Fresse Tagada",
+     "couleur": "rouge",
+     "difficulte_officielle": "Confirmé – Rouge",
+     "type": "descente",
+     "note": "1 km, -90 m; Tovière"
+    },
+    {
+     "nom": "Kangooride",
+     "couleur": "rouge",
+     "difficulte_officielle": "Confirmé – Rouge",
+     "type": "descente",
+     "note": "2,6 km, -400 m; Tovière"
+    },
+    {
+     "nom": "Black Metal",
+     "couleur": "noire",
+     "difficulte_officielle": "Expert – Noir",
+     "type": "descente",
+     "note": "1 km, -250 m; Tovière"
+    },
+    {
+     "nom": "Gypsy",
+     "couleur": "noire",
+     "difficulte_officielle": "Expert – Noir",
+     "type": "descente",
+     "note": "1,3 km, -240 m; Tovière"
+    },
+    {
+     "nom": "Kamasutrail",
+     "couleur": "noire",
+     "difficulte_officielle": "Expert – Noir",
+     "type": "descente",
+     "note": "2,5 km, -340 m; Tovière"
+    },
+    {
+     "nom": "Moustache",
+     "couleur": "noire",
+     "difficulte_officielle": "Expert – Noir",
+     "type": "descente",
+     "note": "1 km, -170 m; Tovière"
+    },
+    {
+     "nom": "Scarefresse",
+     "couleur": "noire",
+     "difficulte_officielle": "Expert – Noir",
+     "type": "descente",
+     "note": "1 km, -150 m; Tovière; décrite 'double noire' dans le texte"
+    },
+    {
+     "nom": "Smoothie",
+     "couleur": "verte",
+     "difficulte_officielle": "Débutant – Vert",
+     "type": "descente",
+     "note": "6 km, -460 m; Palafour"
+    },
+    {
+     "nom": "Tarte à Lognan",
+     "couleur": "bleue",
+     "difficulte_officielle": "Initié – Bleu",
+     "type": "descente",
+     "note": "2,3 km, -300 m; Palafour"
+    },
+    {
+     "nom": "Boisses Vegas",
+     "couleur": "bleue",
+     "difficulte_officielle": "Initié – Bleu",
+     "type": "descente",
+     "note": "7 km; Palafour"
+    },
+    {
+     "nom": "Jump Around",
+     "couleur": "bleue",
+     "difficulte_officielle": "Initié – Bleu",
+     "type": "descente",
+     "note": "4,1 km, -460 m; Palafour"
+    },
+    {
+     "nom": "Wonder-Boisses",
+     "couleur": "bleue",
+     "difficulte_officielle": "Initié – Bleu",
+     "type": "enduro",
+     "note": "4 km, +75/-530 m; Palafour"
+    },
+    {
+     "nom": "Rocky Trail",
+     "couleur": "rouge",
+     "difficulte_officielle": "Confirmé – Rouge",
+     "type": "enduro",
+     "note": "2,5 km, +60/-300 m; Palafour"
+    },
+    {
+     "nom": "Salon de la Vache",
+     "couleur": "noire",
+     "difficulte_officielle": "Expert – Noir",
+     "type": "enduro",
+     "note": "4,6 km, +60/-780 m; Palafour"
+    },
+    {
+     "nom": "Conduite Forcée",
+     "couleur": "noire",
+     "difficulte_officielle": "Expert – Noir",
+     "type": "trail (type non précisé)",
+     "note": "2,2 km, +500/-790 m; Tignes 1800"
+    },
+    {
+     "nom": "Forest Bump",
+     "couleur": "noire",
+     "difficulte_officielle": "Expert – Noir",
+     "type": "trail (type non précisé)",
+     "note": "2,1 km, +60/-780 m; Brévières"
+    },
+    {
+     "nom": "Rock'n Ride",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "secteur Bellevarde; niveau non relevé"
+    },
+    {
+     "nom": "Tabasco",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "secteur Bellevarde; niveau non relevé"
+    },
+    {
+     "nom": "Very Bike Trip",
+     "couleur": null,
+     "difficulte_officielle": null,
+     "type": "enduro",
+     "note": "secteur Bellevarde; niveau non relevé"
+    },
+    {
+     "nom": "Gara T Fresse",
+     "couleur": "bleue",
+     "difficulte_officielle": "Initié – Bleu",
+     "type": "montée E-Bike",
+     "note": "4,6 km, +450 m; Tovière"
+    },
+    {
+     "nom": "E-Zyride",
+     "couleur": "verte et bleue",
+     "difficulte_officielle": "Débutant – Vert & Initié – Bleu",
+     "type": "montée VTTAE",
+     "note": "1,4 km & 3 km"
+    },
+    {
+     "nom": "Cow Lanta",
+     "couleur": "bleue",
+     "difficulte_officielle": "Initié – Bleu",
+     "type": "boucle VTTAE",
+     "note": "10,6 km"
+    },
+    {
+     "nom": "Chardon'Up",
+     "couleur": "rouge",
+     "difficulte_officielle": "Confirmé – Rouge",
+     "type": "montée E-Bike",
+     "note": "10 km"
+    },
+    {
+     "nom": "Dark Jador",
+     "couleur": "noire",
+     "difficulte_officielle": "Expert – Noir",
+     "type": "montée E-Bike",
+     "note": "5 km"
+    }
+   ],
+   "remarques": "Bike Park Tignes - Val d'Isère (230 km de pistes et parcours). Données lues dans la page officielle 'Pistes et plans du Bike Park' (champ 'Niveau de difficulté'). Pas de plan image/PDF téléchargé (plan interactif lumiplay et 'plan des pistes VTT live'). Secteur Bellevarde (pistes enduro Rock'n Ride, Tabasco, Very Bike Trip + boucles e-bike B1-B4/R1-R3 et montée Fée Magique): niveaux non relevés. Liste Tovière/Palafour/Tignes 1800/Brévières complète d'après la page, mais le total officiel n'est pas annoncé, donc statut partiel. Montées VTTAE/boucles e-bike listées avec leur niveau mais sans compter parmi pistes de descente."
+  },
+  "bp-bike-park-val-louron": {
+   "id": "bp-bike-park-val-louron",
+   "nom": "Bike Park Val Louron",
+   "source": {
+    "url_plan": "https://www.vallee-du-louron.com/sites/valLouron/files/2024-08/8-pages-VTT-125X170mm-7.pdf",
+    "url_page": "https://www.vallee-du-louron.com/en/vtt-enduro-et-dh",
+    "type": "texte",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "La page 'VTT enduro et DH' annonce 31 itinéraires balisés (fiches interactives, appli Louron Bike and Trail, plans papier vendus 3 EUR en office de tourisme) mais pas de plan en ligne avec noms/couleurs; le dépliant PDF (2024) ne contient que des conseils de pratique. Mentionne une piste verte 'FlowTrail' de 13 km Peyragudes-Loudenvielle (non nommée). Aucune piste relevée."
+  },
+  "bp-bike-park-valberg": {
+   "id": "bp-bike-park-valberg",
+   "nom": "Bike Park Valberg",
+   "source": {
+    "url_plan": "https://www.valberg.com/app/uploads/2024/03/valberg-plan-vtt-bikepark-2026.pdf",
+    "url_page": "https://www.valberg.com/domaine/bike-park-de-valberg/",
+    "type": "pdf",
+    "millesime": "plan VTT & Bike Park 2026",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 7,
+   "pistes": [
+    {
+     "nom": "13 La Verte",
+     "couleur": "verte",
+     "difficulte_officielle": "Facile",
+     "type": "descente",
+     "note": "6,8 km, -379 m"
+    },
+    {
+     "nom": "7 Tetra",
+     "couleur": "bleue",
+     "difficulte_officielle": "Moyen",
+     "type": "descente",
+     "note": "3 km, -395 m"
+    },
+    {
+     "nom": "8 Pinguiller",
+     "couleur": "bleue",
+     "difficulte_officielle": "Moyen",
+     "type": "descente",
+     "note": "2,8 km, -360 m"
+    },
+    {
+     "nom": "9 L'œil du Mêlé",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile",
+     "type": "descente",
+     "note": "1,7 km, -300 m"
+    },
+    {
+     "nom": "10 La Giordy",
+     "couleur": "noire",
+     "difficulte_officielle": "Très Difficile",
+     "type": "descente",
+     "note": "2,1 km, -374 m"
+    },
+    {
+     "nom": "11 En Avant Vent",
+     "couleur": "noire",
+     "difficulte_officielle": "Très Difficile",
+     "type": "descente",
+     "note": "1,4 km, -369 m"
+    },
+    {
+     "nom": "12 Loïc Bruni",
+     "couleur": "autre (pastille claire)",
+     "difficulte_officielle": "Élite",
+     "type": "descente",
+     "note": "1,5 km, -356 m"
+    }
+   ],
+   "remarques": "Plan 2026: '7 pistes tous niveaux' (page web dit 6 pistes au secteur des Eguilles). Tableau 'Niveau' du plan lu (identique au plan 2025). Couleurs lues sur les pastilles du plan 2026: 13 vert, 7-8 bleu, 9 rouge, 10-11 noir, 12 blanc/crème (Élite). 'attendues' = 7 du plan."
+  },
+  "bp-bike-park-valloire": {
+   "id": "bp-bike-park-valloire",
+   "nom": "Bike Park Valloire",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.valloire.net/profiter-de-valloire/activites-outdoor/le-velo/bike-park-en-savoie-a-valloire/",
+    "type": "texte",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "introuvable",
+   "attendues": 10,
+   "pistes": [],
+   "remarques": "Page officielle: Bike Park Valloire-Galibier '10 pistes de descente tous niveaux + 5 itinéraires VTTAE'; Bike Park de la Valloirette: 2 parcours (1 vert, 1 bleu). Aucun plan ni liste nommée accessible (autres sites donnent 8, 15, 16 ou 17 pistes: chiffres divergents, non vérifiés). Aucune piste relevée."
+  },
+  "bp-bike-park-valmorel": {
+   "id": "bp-bike-park-valmorel",
+   "nom": "Bike Park Valmorel",
+   "source": {
+    "url_plan": "https://www.valmorel.com/wp-content/uploads/2022/05/Plan-Bikepark-complet-2022-compressed.pdf",
+    "url_page": "https://www.valmorel.com/activites-ete/bikepark-vtt-cyclos/",
+    "type": "pdf",
+    "millesime": "plan 2022 (dernier plan trouvé; page web 2026 non lisible sans JS)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 6,
+   "pistes": [
+    {
+     "nom": "D30 Rochat Bike",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "4 km, 510 m D-; départ TSD Altispace"
+    },
+    {
+     "nom": "D31 Tournée Générale",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,8 km, 300 m; TSD Altispace"
+    },
+    {
+     "nom": "D32 Pédale Douce",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "7 km, 615 m; TSD Altispace"
+    },
+    {
+     "nom": "D40 Green Show",
+     "couleur": "verte",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "4,5 km, 450 m; TCB Pierrafort"
+    },
+    {
+     "nom": "D41 Sans les Roulettes",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "2 km, 230 m; TCB Pierrafort"
+    },
+    {
+     "nom": "D42 Valmortel",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "2,3 km, 450 m; TCB Pierrafort"
+    }
+   ],
+   "remarques": "Couleurs lues sur les codes de numéros du plan (tableau 'Parcours Descente (DH)'); répartition 2 vertes, 2 bleues, 1 rouge, 1 noire cohérente avec un guide récent (6 pistes DH). Plan ancien: à confirmer pour 2026 (Green Show et Tournée Générale confirmés en accès libre 2026 par fiche tiers). Pas de difficulté en texte. Plan comprend aussi enduro E20-E27 et XC non relevés ici."
+  },
+  "bp-bike-park-villard-de-lans": {
+   "id": "bp-bike-park-villard-de-lans",
+   "nom": "Bike Park Villard-de-Lans",
+   "source": {
+    "url_plan": "https://www.villarddelans-correnconenvercors.com/app/uploads/villarddelanscorrencon/2026/06/plan-des-pistes-vtt-et-kart_compressed.pdf",
+    "url_page": "https://uk.villarddelans-correnconenvercors.com/the-activities/sport-in-the-great-outdoors/bike/bike-park-downhill-cycling/",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "été 2026"
+   },
+   "statut": "partiel",
+   "attendues": null,
+   "pistes": [
+    {
+     "nom": "Vertaco",
+     "couleur": "verte",
+     "difficulte_officielle": "Facile",
+     "type": null,
+     "note": "couleur lue sur le tracé (légende: Facile=vert, Moyen=bleu, Difficile=rouge, Très difficile=noir)"
+    },
+    {
+     "nom": "Pifpaf",
+     "couleur": "bleue",
+     "difficulte_officielle": "Moyen",
+     "type": null,
+     "note": "couleur lue sur le tracé (légende: Facile=vert, Moyen=bleu, Difficile=rouge, Très difficile=noir)"
+    },
+    {
+     "nom": "Mickey Trail",
+     "couleur": "bleue",
+     "difficulte_officielle": "Moyen",
+     "type": null,
+     "note": "couleur lue sur le tracé (légende: Facile=vert, Moyen=bleu, Difficile=rouge, Très difficile=noir)"
+    },
+    {
+     "nom": "Old School",
+     "couleur": "bleue",
+     "difficulte_officielle": "Moyen",
+     "type": null,
+     "note": "couleur lue sur le tracé (légende: Facile=vert, Moyen=bleu, Difficile=rouge, Très difficile=noir)"
+    },
+    {
+     "nom": "Guitoune",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile",
+     "type": null,
+     "note": "couleur lue sur le tracé (légende: Facile=vert, Moyen=bleu, Difficile=rouge, Très difficile=noir)"
+    },
+    {
+     "nom": "Kevina",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile",
+     "type": null,
+     "note": "couleur lue sur le tracé (légende: Facile=vert, Moyen=bleu, Difficile=rouge, Très difficile=noir)"
+    },
+    {
+     "nom": "Tsepas",
+     "couleur": "rouge/noire",
+     "difficulte_officielle": "Difficile (haut, rouge) puis Très difficile (bas, noir) d'après le tracé",
+     "type": null,
+     "note": "nom écrit deux fois sur le plan; tronçon haut rouge, tronçon bas noir; incertain si une seule piste bicolore ou deux"
+    }
+   ],
+   "remarques": "Plan été 2026 (A4, 'plan des pistes VTT et kart'). Le plan ne donne pas de liste/tableau: couleurs lues sur le tracé et la légende. Nombre attendu non annoncé (null), donc statut partiel par prudence (Tsepas ambigu). Un 'Vertaco' est écrit 2 fois (même piste continue)."
+  },
+  "bp-domaine-vtt-d-areches-beaufort": {
+   "id": "bp-domaine-vtt-d-areches-beaufort",
+   "nom": "Domaine VTT d'Arêches-Beaufort",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://en.areches-beaufort.com/?p=2835",
+    "type": "aucun",
+    "millesime": null,
+    "date_releve": "2026-12-15"
+   },
+   "statut": "introuvable",
+   "attendues": 41,
+   "pistes": [],
+   "remarques": "Domaine VTT FFC (41 itinéraires balisés annoncés, 225 km) surtout enduro/XC/VTTAE, pas un bike park à remontées classique. La page liste des noms (Bleue Arêchoise, Quefinette, Les Quefins enduro; XC n°1 Marcôt, n°2 Curtillets, n°6 Cuvy-Bonnets Rouges, n°7 Grand-Parre, n°9 Black Friend, n°13 Secret Spot, n°17 La Charmette) sans couleur/difficulté. Plan/niveaux uniquement dans le topo-guide payant (non consulté). Aucune couleur relevée."
+  },
+  "bp-domaine-vtt-de-chalmazel": {
+   "id": "bp-domaine-vtt-de-chalmazel",
+   "nom": "Domaine VTT de Chalmazel",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://loiretourisme.com/en/the-loire/loire-forez/what-to-see-what-to-do/station-de-chalmazel",
+    "type": "aucun",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Page Loire Tourisme générique (station); aucune liste de pistes VTT ni plan. Aucune piste relevée."
+  },
+  "bp-domaine-vtt-luchon-superbagneres": {
+   "id": "bp-domaine-vtt-luchon-superbagneres",
+   "nom": "Domaine VTT Luchon-Superbagnères",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.haute-garonne-montagne.com/?p=2905",
+    "type": "texte",
+    "millesime": "fiche 2025-2026",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 3,
+   "pistes": [
+    {
+     "nom": "Sahage",
+     "couleur": "bleue",
+     "difficulte_officielle": "Color: blue; difficulté technique 4/10, physique 5/10",
+     "type": "VTT descente",
+     "note": "départ plateau de Superbagnères; trail 17 sur la carte; déviation temporaire (travaux ONF)"
+    },
+    {
+     "nom": "K-Bour",
+     "couleur": "rouge",
+     "difficulte_officielle": "Color: red; technique 6/10, physique 5/10",
+     "type": "VTT descente",
+     "note": "piste temporairement fermée (travaux forestiers ONF); trail 15"
+    },
+    {
+     "nom": "La Soulan",
+     "couleur": "noire",
+     "difficulte_officielle": "Color: black; technique 9/10, physique 6/10",
+     "type": "VTT descente",
+     "note": "trail 16"
+    }
+   ],
+   "remarques": "Fiche officielle: '3 major mountain biking trails' avec couleur, difficulté technique/physique /10. Carte dynamique (n°15, 16, 17) non consultée. K-Bour et Sahage signalés avec avis de travaux forestiers ONF (K-Bour: 'piste temporairement fermée'; Sahage: 'déviation temporaire')."
+  },
+  "bp-domaine-vtt-oz-vaujany": {
+   "id": "bp-domaine-vtt-oz-vaujany",
+   "nom": "Domaine VTT Oz-Vaujany",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.oz-en-oisans.com/summer/offers/domaine-vtt-espace-alpe-dhuez-oz-en-summer-5878260/",
+    "type": "aucun",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Oz-Vaujany fait partie du Grand domaine VTT Alpe d'Huez; la fiche ne contient pas de liste de pistes. Les pistes concernées (ex. La Mad'Oz, Le Boulangeard, Les Balcons, L'Enversin d'Oz) figurent dans le plan Alpe d'Huez (voir out de bp-alpe-d-huez-bike-park: EN2 Chemin des Combes rouge, EN4 Le Boulangeard rouge, EN9 Les Balcons noire, EN11 La Mad'Oz rouge, plan 2025) mais l'affectation à Oz n'est pas confirmée par un plan propre à Oz. Aucune piste relevée ici (pas de doublon)."
+  },
+  "bp-evo-bike-park": {
+   "id": "bp-evo-bike-park",
+   "nom": "EVO Bike Park",
+   "source": {
+    "url_plan": "https://evobikepark.com/wp-content/uploads/2025/03/Plandespistes2025_Web.jpg",
+    "url_page": "https://www.evobikepark.com/",
+    "type": "image",
+    "millesime": "plan des pistes 2025 (page 2026 du site renvoie la même image)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 11,
+   "pistes": [
+    {
+     "nom": "1 Savage Train",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "2 Dirty Wave",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "3 Slate Line",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "4 Jungle Trail",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "5 Whip It",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "6 North Shore",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "north shore",
+     "note": null
+    },
+    {
+     "nom": "7 Chainsaw",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "8 Original Gangsta",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "9 Double Black Mamba",
+     "couleur": "double noire (teinte bordeaux foncé)",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "nom 'Double Black'"
+    },
+    {
+     "nom": "10 Griffus Line",
+     "couleur": "noire/double noire (bordeaux foncé; à confirmer)",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "11 Stratos Line",
+     "couleur": "noire/double noire (bordeaux foncé; à confirmer)",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": null
+    }
+   ],
+   "remarques": "Site: '11 pistes ... bleues, rouges, noires et double noires'. Pas de libellé de niveau sur le plan: couleur lue sur les pastilles/tracés (9 Double Black Mamba, 10 Griffus Line, 11 Stratos Line en bordeaux foncé, rattachées à 'double noire' par le texte du site: 9 par son nom, 10 et 11 par la teinte, à confirmer). Autres zones: A Pumptrack, B Zone d'initiation, C Dirt Area, D Air Bag (non comptées)."
+  },
+  "bp-grand-tourmalet-bareges-bike-park": {
+   "id": "bp-grand-tourmalet-bareges-bike-park",
+   "nom": "Grand Tourmalet Barèges Bike Park",
+   "source": {
+    "url_plan": "https://storage.googleapis.com/npy-website-media-prod/bike_park_tourmalet_bareges_plan.pdf",
+    "url_page": "https://www.n-py.com/fr/grand-tourmalet/bike-park",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "2024"
+   },
+   "statut": "complet",
+   "attendues": 11,
+   "pistes": [
+    {
+     "nom": "D1 Marmotte",
+     "couleur": "verte",
+     "difficulte_officielle": "Très facile (couleur du numéro/légende)",
+     "type": "descente",
+     "note": "2,7 km; nouveauté 2024"
+    },
+    {
+     "nom": "D2 Renard",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile (couleur du numéro/légende)",
+     "type": "descente",
+     "note": "2,7 km; nouveauté 2024"
+    },
+    {
+     "nom": "D3 Isard",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile (couleur du numéro/légende)",
+     "type": "descente",
+     "note": "1,8 km; nouveauté 2024"
+    },
+    {
+     "nom": "D4 Abeilles",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile (couleur du numéro/légende)",
+     "type": "descente",
+     "note": "2,6 km; "
+    },
+    {
+     "nom": "D5 Gypaète",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile (couleur du numéro/légende)",
+     "type": "descente",
+     "note": "0,5 km; "
+    },
+    {
+     "nom": "D6 Isard",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile (couleur du numéro/légende)",
+     "type": "descente",
+     "note": "1,2 km; nom identique à D3 sur le plan"
+    },
+    {
+     "nom": "E1 Desman",
+     "couleur": "verte",
+     "difficulte_officielle": "Très facile (couleur du numéro/légende)",
+     "type": "enduro",
+     "note": "D- 260 m, 3,3 km; "
+    },
+    {
+     "nom": "E2 Coq",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile (couleur du numéro/légende)",
+     "type": "enduro",
+     "note": "D- 510 m, 4,1 km; "
+    },
+    {
+     "nom": "E3 Ours",
+     "couleur": "verte",
+     "difficulte_officielle": "Très facile (couleur du numéro/légende)",
+     "type": "enduro",
+     "note": "D- 300 m, 4,8 km; "
+    },
+    {
+     "nom": "E4 Patou",
+     "couleur": "verte",
+     "difficulte_officielle": "Très facile (couleur du numéro/légende)",
+     "type": "enduro",
+     "note": "D- 260 m, 4,0 km; "
+    },
+    {
+     "nom": "E5 Cerf",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile (couleur du numéro/légende)",
+     "type": "enduro",
+     "note": "D- 525 m, 4,9 km; "
+    }
+   ],
+   "remarques": "Dépliant/plan daté TARIFS 2024 (le plan en ligne sur la page est celui de 2024; plan 2025/2026 non trouvé). Légende: Très facile=vert, Facile=bleu, Difficile=rouge, Très difficile=noir. Pistes de descente D1-D6 + parcours enduro E1-E5. Itinéraires de montée VTTAE (3) et piétons non comptés. Pas de nombre annoncé: attendues = nombre de pistes listées."
+  },
+  "bp-la-norma-bike-park": {
+   "id": "bp-la-norma-bike-park",
+   "nom": "La Norma Bike Park",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.la-norma.fr/en/equipement/la-norma-bike-park-la-norma/",
+    "type": "aucun",
+    "millesime": null,
+    "date_releve": "2026-12-15"
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Site la-norma.fr renvoie 403 via proxy. Fiches tierces/office: 'Marmottons Practice Park' (zone de pratique avec modules d'équilibre, accès libre, dès 5 ans, 15/06-31/10) et un itinéraire enduro (montée enduro balisée). Pas de pistes de descente colorées ni plan identifiés."
+  },
+  "bp-les-2-alpes-bike-park": {
+   "id": "bp-les-2-alpes-bike-park",
+   "nom": "Les 2 Alpes Bike Park",
+   "source": {
+    "url_plan": "https://www.les2alpes.com/app/uploads/les-deux-alpes/2026/05/PLAN-VTT-ETE-2026-1.pdf",
+    "url_page": "https://www.les2alpes.com/summer/discover/the-high-altitude-area/bike-park/",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "été 2026"
+   },
+   "statut": "complet",
+   "attendues": 23,
+   "pistes": [
+    {
+     "nom": "Vallée Blanche",
+     "couleur": "verte",
+     "difficulte_officielle": "Très facile, VTTiste débutant",
+     "type": "descente",
+     "note": "F 5 km -440 m"
+    },
+    {
+     "nom": "L'Ange",
+     "couleur": "verte",
+     "difficulte_officielle": "Très facile, VTTiste débutant",
+     "type": "descente",
+     "note": "F 7 km -730 m"
+    },
+    {
+     "nom": "Les 2 Shralps",
+     "couleur": "verte",
+     "difficulte_officielle": "Très facile, VTTiste débutant",
+     "type": "descente",
+     "note": "F 1,2 km -120 m"
+    },
+    {
+     "nom": "La 3200",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile, VTTiste moyen",
+     "type": "descente",
+     "note": "F 4,5 km -600 m; NEW"
+    },
+    {
+     "nom": "Grand Nord",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile, VTTiste moyen",
+     "type": "descente",
+     "note": "F 2 km -360 m; NEW"
+    },
+    {
+     "nom": "Pied Moutet",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile, VTTiste moyen",
+     "type": "descente",
+     "note": "F 4,5 km -440 m"
+    },
+    {
+     "nom": "Lilith",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile, VTTiste moyen",
+     "type": "descente",
+     "note": "F 5 km -730 m"
+    },
+    {
+     "nom": "Blueberry",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile, VTTiste moyen",
+     "type": "descente",
+     "note": "F 2,4 km -320 m; NEW"
+    },
+    {
+     "nom": "Bike-Patrollers",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile, VTTiste moyen",
+     "type": "descente",
+     "note": "F 3 km -390 m"
+    },
+    {
+     "nom": "Styx",
+     "couleur": "bleue",
+     "difficulte_officielle": "Facile, VTTiste moyen",
+     "type": "descente",
+     "note": "ST 0,5 km -100 m"
+    },
+    {
+     "nom": "Venosc",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile, bon VTTiste",
+     "type": "descente",
+     "note": "F 3,5 km -830 m"
+    },
+    {
+     "nom": "Diable",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile, bon VTTiste",
+     "type": "descente",
+     "note": "F 5,3 km -730 m"
+    },
+    {
+     "nom": "Red Line",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile, bon VTTiste",
+     "type": "descente",
+     "note": "ST 1,2 km -300 m"
+    },
+    {
+     "nom": "Tallias",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile, bon VTTiste",
+     "type": "descente",
+     "note": "F 2 km -320 m"
+    },
+    {
+     "nom": "Super Venosc",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile, bon VTTiste",
+     "type": "descente",
+     "note": "ST 2,2 km -400 m"
+    },
+    {
+     "nom": "666",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile, bon VTTiste",
+     "type": "descente",
+     "note": "ST 5 km -830 m"
+    },
+    {
+     "nom": "Belle Étoile",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile, bon VTTiste",
+     "type": "descente",
+     "note": "F 1,5 km -200 m"
+    },
+    {
+     "nom": "Sapins",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile, très bon VTTiste",
+     "type": "descente",
+     "note": "F 2,5 km -500 m"
+    },
+    {
+     "nom": "Black Garden",
+     "couleur": "noire (liseré blanc)",
+     "difficulte_officielle": "Élite niveau compétiteur (Extremely difficult, élite level, competitor)",
+     "type": "descente",
+     "note": "ST 1,8 km -500 m"
+    },
+    {
+     "nom": "Fury",
+     "couleur": "noire (liseré blanc)",
+     "difficulte_officielle": "Élite niveau compétiteur (Extremely difficult, élite level, competitor)",
+     "type": "descente",
+     "note": "ST 3 km -700 m"
+    },
+    {
+     "nom": "N°1 Rocky line",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficile, bon VTTiste",
+     "type": "enduro",
+     "note": "ST 2 km -360 m"
+    },
+    {
+     "nom": "N°2 Mountain of Hell",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile, très bon VTTiste",
+     "type": "enduro",
+     "note": "ST 2 km -300 m"
+    },
+    {
+     "nom": "N°3 Cuculet",
+     "couleur": "noire",
+     "difficulte_officielle": "Très difficile, très bon VTTiste",
+     "type": "enduro",
+     "note": "ST 7 km +75/-1000 m"
+    }
+   ],
+   "remarques": "Plan VTT été 2026, tableau 'Classement des parcours VTT' (couleur = bandeau de ligne; F=Flow, ST=Single Trail). 20 pistes de descente + 3 itinéraires enduro. Itinéraires de randonnée VTT/VAE/gravel (Voie verte, Vallons de Bons, Thuit, Molière, Petite Aiguille, Défi 3200 gravel) et zones spécifiques (Atelier débutants, Easy Park) non comptés. 'attendues' = pistes listées (pas de nombre annoncé)."
+  },
+  "bp-morzine-bike-park-pleney": {
+   "id": "bp-morzine-bike-park-pleney",
+   "nom": "Morzine Bike Park (Pleney)",
+   "source": {
+    "url_plan": "https://en.morzine-avoriaz.com/app/uploads/2026/03/bikepark-plan-vtt-2026.pdf",
+    "url_page": "https://en.morzine-avoriaz.com/discover-morzine/summer/mtb-ebikes/morzine-bikepark/",
+    "type": "pdf",
+    "millesime": "plan 2026 (saison 12 juin - 13 sept 2026)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 10,
+   "pistes": [
+    {
+     "nom": "18 Retour Morzine",
+     "couleur": "bleue (pastille)",
+     "difficulte_officielle": null,
+     "type": "descente (retour station)",
+     "note": "6,5 km, -630 m; page web: piste verte de retour"
+    },
+    {
+     "nom": "19 Atray",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "2,9 km, -320 m"
+    },
+    {
+     "nom": "20 Twisty",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "4,4 km, -500 m"
+    },
+    {
+     "nom": "21 Chevreuil",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,7 km, -230 m; liaison Pleney-Charniaz-Les Gets"
+    },
+    {
+     "nom": "22 Super 8",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "2,5 km, -470 m"
+    },
+    {
+     "nom": "23 Mainline",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "2,3 km, -430 m"
+    },
+    {
+     "nom": "24 Repeat",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "3,7 km, -351 m; côté Charniaz"
+    },
+    {
+     "nom": "25 Woodride",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "descente",
+     "note": "1,45 km, -250 m; nouveauté 2026"
+    },
+    {
+     "nom": "26 Legal 1.0",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "descente (mini)",
+     "note": "0,4 km, -96 m"
+    },
+    {
+     "nom": "27 Legal 2.0",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "descente (mini)",
+     "note": "0,35 km, -117 m"
+    }
+   ],
+   "remarques": "Page: '10 trails: 5 blue, 1 red, 4 black + 1 return trail to the resort'. Tableau 'Domaine de Morzine - Descentes' du plan: 10 pistes (couleur lue sur les pastilles; légende: facile=vert, moyennement difficile=bleu, difficile=rouge, très difficile=noir, élite=jaune). Retour Morzine (18) a une pastille bleue sur le plan alors que le texte de la page parle d'une piste verte de retour: écart non résolu. Woodride (nouvelle noire 2026), Legal 1.0/2.0 (mini noires 2026). Le plan inclut aussi le domaine des Gets (cf. fiche Les Gets) et 'Morzine par les Mouilles' (enduro, bleu)."
+  },
+  "bp-pistes-de-descente-de-pralognan": {
+   "id": "bp-pistes-de-descente-de-pralognan",
+   "nom": "Pistes de descente de Pralognan",
+   "source": {
+    "url_plan": "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/116/46/17313396/Plan+VTT+descente+A5+WEB.pdf",
+    "url_page": "https://www.pralognan.com/en/prestataire/pralognan-la-vanoise-4773689",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "complet",
+   "attendues": 2,
+   "pistes": [
+    {
+     "nom": "La piste du Genépi",
+     "couleur": "bleue",
+     "difficulte_officielle": "Difficulté : bleue",
+     "type": "descente",
+     "note": "3,35 km, D- 400 m; départ Les Barmettes, accès télésiège du Genépi; 'parcours ludique entièrement remodelé'"
+    },
+    {
+     "nom": "La piste des Flottes",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficulté : rouge",
+     "type": "descente",
+     "note": "4,3 km, D- 607 m; départ Mont-Bochor, accès téléphérique du Mont-Bochor; 'parcours sportif'"
+    }
+   ],
+   "remarques": "Plan VTT de descente (A5, 3 pages) sans millésime imprimé; les dates d'ouverture (ex. 'À partir du 19 juin', 'Du 3 juillet au 5 septembre') correspondent au calendrier 2021: plan probablement ancien, à confirmer. Le texte du plan mentionne 2 pistes seulement."
+  },
+  "bp-pistes-de-descente-du-prarion": {
+   "id": "bp-pistes-de-descente-du-prarion",
+   "nom": "Pistes de descente du Prarion",
+   "source": {
+    "url_plan": "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/19/43/31861523/plan_ete_lhsg.pdf",
+    "url_page": "https://en.chamonix.com/activities/summer/mountain-bike/mountain-bike-trails/downhill-mountain-biking-prarion-les-houches-descent-alpages-respect",
+    "type": "texte",
+    "millesime": "page office de tourisme Chamonix (année non précisée); plan PDF non consulté",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "complet",
+   "attendues": 7,
+   "pistes": [
+    {
+     "nom": "Respect (Blue Alpine descent)",
+     "couleur": "bleue",
+     "difficulte_officielle": "Medium",
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "Bouquetins (Red downhill)",
+     "couleur": "rouge",
+     "difficulte_officielle": "Difficult",
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "Chamois (Piste de descente noire)",
+     "couleur": "noire",
+     "difficulte_officielle": "Very difficult",
+     "type": "descente",
+     "note": null
+    },
+    {
+     "nom": "Saucette",
+     "couleur": "bleue",
+     "difficulte_officielle": null,
+     "type": "MTB/enduro",
+     "note": null
+    },
+    {
+     "nom": "Sauce myrtille",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "MTB/enduro",
+     "note": null
+    },
+    {
+     "nom": "Sherwood",
+     "couleur": "rouge",
+     "difficulte_officielle": null,
+     "type": "MTB/enduro",
+     "note": null
+    },
+    {
+     "nom": "Sherwoody",
+     "couleur": "noire",
+     "difficulte_officielle": null,
+     "type": "MTB/enduro",
+     "note": null
+    }
+   ],
+   "remarques": "Page officielle: 3 pistes de descente permanentes + 4 itinéraires MTB/Enduro rejoignant la piste permanente. Difficultés écrites telles quelles dans la page (Medium / Difficult / Very difficult). 'attendues' = 3+4 comptés d'après la page."
+  },
+  "bp-singletracks-bike-park": {
+   "id": "bp-singletracks-bike-park",
+   "nom": "Singletracks Bike Park (Bike Park Limousin)",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://en.visitlimousin.com/stay/leisure-activities-and-facilities/sports-and-leisure-activities-in-haute-vienne/singletracks-bike-park-fait-par-des-riders-pour-des-riders-la-jonchere-saint-maurice-la-jonchere-saint-maurice-en-4155068",
+    "type": "aucun",
+    "date_releve": "2026-12-15",
+    "millesime": null
+   },
+   "statut": "introuvable",
+   "attendues": null,
+   "pistes": [],
+   "remarques": "Aucun plan/liste en ligne trouvé via la fiche touristique. Nombre de pistes contradictoire selon sources: 19 (fiches FR/Cirkwi, 'de la verte à la noire') vs 16 (fiche EN). Site opérateur: bikepark-limousin.com (non consulté). Aucune piste relevée."
+  },
+  "bp-super-vtt-bike-park-super-besse": {
+   "id": "bp-super-vtt-bike-park-super-besse",
+   "nom": "Super VTT - Bike Park Super-Besse",
+   "source": {
+    "url_plan": null,
+    "url_page": "https://www.sancy.com/fr/fiche/equipement/super-vtt-super-besse_TFO4717734/",
+    "type": "texte",
+    "millesime": "saison 2026 (20/06-13/09/2026)",
+    "date_releve": "2026-12-15"
+   },
+   "statut": "partiel",
+   "attendues": 9,
+   "pistes": [],
+   "remarques": "Fiche officielle: 9 parcours DH (~23 km, 500 m D-): 1 verte, 5 bleues, 2 rouges, 1 noire + espace ludique, bike park, zone de maniabilité. Aucun nom de piste ni plan (lien 'Plan VTT DH' non récupéré). Seule piste nommée trouvée via source tierce: 'Bois Joli' (verte, ouverte 2024), non relevée ici car non officielle. Aucune piste individuelle relevée."
+  },
+  "bp-vars-bike-park": {
+   "id": "bp-vars-bike-park",
+   "nom": "Vars Bike Park",
+   "source": {
+    "url_plan": "https://www.vars.com/app/uploads/vars/2026/08/WEB-Plan-VTT-Vars-2026.pdf",
+    "url_page": "https://www.vars.com/fr/activites-et-experiences/activites/vars-terre-de-velo/vars-bike-park/",
+    "type": "pdf",
+    "date_releve": "2026-12-15",
+    "millesime": "2026"
+   },
+   "statut": "complet",
+   "attendues": 14,
+   "pistes": [
+    {
+     "nom": "Découv'verte",
+     "couleur": "verte",
+     "difficulte_officielle": "Vert",
+     "type": "descente",
+     "note": "3,4 km, -350 m"
+    },
+    {
+     "nom": "Golden Green",
+     "couleur": "verte",
+     "difficulte_officielle": "Vert",
+     "type": "descente",
+     "note": "1,66 km, -220 m"
+    },
+    {
+     "nom": "Squirel",
+     "couleur": "verte",
+     "difficulte_officielle": "Vert",
+     "type": "descente",
+     "note": "0,85 km, -80 m"
+    },
+    {
+     "nom": "Crazy Marmot",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "descente",
+     "note": "2,3 km, -190 m/+20 m"
+    },
+    {
+     "nom": "Marmottons",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "descente",
+     "note": "3,9 km, -360 m/+10 m"
+    },
+    {
+     "nom": "Rainbow Line",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "descente",
+     "note": "3,5 km, -600 m; accessible aux fauteuils tout terrain"
+    },
+    {
+     "nom": "Taillefer",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "descente",
+     "note": "2,5 km, -350 m"
+    },
+    {
+     "nom": "Caribou",
+     "couleur": "bleue",
+     "difficulte_officielle": "Bleu",
+     "type": "enduro",
+     "note": "4 km, -370 m"
+    },
+    {
+     "nom": "Red Rabbit",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "enduro",
+     "note": "2,52 km, -420 m"
+    },
+    {
+     "nom": "Before the fall",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "enduro",
+     "note": "1,18 km, -214 m/+60 m"
+    },
+    {
+     "nom": "Elixir",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "enduro",
+     "note": "5,5 km, -760 m/+11 m"
+    },
+    {
+     "nom": "In the sky",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "enduro",
+     "note": "3,9 km, -550 m/+15 m"
+    },
+    {
+     "nom": "Mystik Valley",
+     "couleur": "rouge",
+     "difficulte_officielle": "Rouge",
+     "type": "enduro",
+     "note": "4,7 km, -850 m/+20 m"
+    },
+    {
+     "nom": "On the rocks",
+     "couleur": "noire",
+     "difficulte_officielle": "Noir",
+     "type": "enduro",
+     "note": "2 km, -390 m"
+    }
+   ],
+   "remarques": "Plan VTT Vars 2026 (Forêt Verte 360, domaine relié Vars-Risoul): tableaux 'Pistes de descente (DH)' 7 lignes et 'Pistes enduro' 7 lignes, colonne Niveau écrite (Vert/Bleu/Rouge/Noir). Pistes XC/VTTAE (Balcons de Vars, Lac de Peyrol, Farmers Track, Vars>Embrun, Tour de la Forêt Blanche, Green Valley, Lumberjack, Black Wood, Under the Crest, All Around Vars) non comptées. Le côté Risoul (bike park Risoul) n'est pas dans ce plan tableau. attendues=lignes du tableau (pas de nombre annoncé)."
+  }
+ }
+}
