@@ -10,3 +10,6 @@ Règles :
 - `debut`/`fin` = période d'ouverture continue de la saison `saison` ; le reste (pré-ouvertures, week-ends) va dans `periode`.
 
 Après une modification, recopier dans l'appli avec `node scripts/bikeparks/sync.mjs` (copie hors ligne livrée à la prochaine OTA).
+
+## Relevé des pistes (`pistes.json`, `COUVERTURE.md`)
+Pistes de chaque bike park relevées sur les plans officiels (15/12/2026) : nom, couleur, difficulté officielle telle que publiée, source et millésime. `statut` : complet / partiel / illisible / introuvable. Une valeur `null` = non lisible ou non publiée (jamais estimée). Les parcs « introuvable » ou « illisible » sont à compléter quand le parc publie un plan lisible.
