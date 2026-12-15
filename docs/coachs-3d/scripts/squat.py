@@ -8,23 +8,53 @@ bpy.context.view_layer.objects.active=a;bpy.ops.object.mode_set(mode='POSE')
 P=a.pose.bones
 for p in P: p.rotation_mode='XYZ'
 AX=float(sys.argv[sys.argv.index('--AX')+1]) if '--AX' in sys.argv else 1.0
-ARM=1;ARMR=float(sys.argv[sys.argv.index('--armr')+1]) if '--armr' in sys.argv else -1;
+ARM=1;ARMR=float(sys.argv[sys.argv.index('--armr')+1]) if '--armr' in sys.argv else 1;
 for o in bpy.data.objects:
     if o.name.startswith('logo_'): o.hide_render=True
 a_rest=a.data.bones['root'].matrix_local.to_3x3()
+SHOES=[o for o in bpy.data.objects if o.type=='MESH' and 'shoes' in o.name]
+def minz():
+    dg=bpy.context.evaluated_depsgraph_get();m=1e9
+    for o in SHOES:
+        e=o.evaluated_get(dg);me=e.to_mesh()
+        m=min(m,min((e.matrix_world@v.co).z for v in me.vertices));e.to_mesh_clear()
+    return m
+def ground():
+    for _ in range(2):
+        d=minz()-0.0
+        P['root'].location=P['root'].location-a_rest.inverted()@Vector((0,0,d))
+        bpy.context.view_layer.update()
 def pose(t,amp=1.0):  # t 0..1 (0 debout, 0.5 bas, 1 debout)
-    k=0.5-0.5*math.cos(2*math.pi*t)*1.0
-    k=0.5-0.5*math.cos(2*math.pi*t)
+    def ss(x): x=min(1,max(0,x));return x*x*x*(x*(6*x-15)+10)
+    # 0-0.12 debout, 0.12-0.50 descente lente, 0.50-0.60 bas, 0.60-0.88 montée, 0.88-1 debout
+    if t<0.12: k=0
+    elif t<0.50: k=ss((t-0.12)/0.38)
+    elif t<0.60: k=1.0+0.015*math.sin((t-0.5)*math.pi/0.1)
+    elif t<0.88: k=1-ss((t-0.60)/0.28)
+    else: k=0
+    kb=ss(min(1,k*1.0))
     a=math.radians(78)*k*amp;sh=math.radians(30)*k*amp;lean=math.radians(32)*k*amp
     for s in 'LR':
         P[f'upperleg01.{s}'].rotation_euler=(-a,0,0)
         P[f'lowerleg01.{s}'].rotation_euler=(a+sh,0,0)
         P[f'foot.{s}'].rotation_euler=(-sh,0,0)
         P[f'upperarm01.{s}'].rotation_euler=((1 if s=='L' else ARMR)*math.radians(48)*k,0,0)
-    P['spine05'].rotation_euler=(lean,0,0)
+    P['spine05'].rotation_euler=(lean*0.8,0,0)
+    for nb in ('spine04','spine03','spine02','spine01'):
+        if nb in P: P[nb].rotation_euler=(lean*0.1,0,0)
+    for nb in ('neck01','neck02','neck03'):
+        if nb in P: P[nb].rotation_euler=(-lean*0.18,0,0)
+    P['head'].rotation_euler=(-lean*0.12,0,0)
     wd=Vector((0,0.21*k,-0.43*k));P['root'].location=a_rest.inverted()@wd
+    bpy.context.view_layer.update()
+    ground()
     for p in P: p.keyframe_insert('rotation_euler')
     P['root'].keyframe_insert('location')
+if '--clay' in sys.argv or True:
+    mat=bpy.data.materials.new('clay');mat.use_nodes=True;mat.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=(0.55,0.55,0.58,1);mat.node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value=0.8
+    bpy.context.view_layer.material_override=mat
+    for o in bpy.data.objects:
+        if o.name in('montre',) or o.name.startswith(('Human.eyebrow','Human.eyelash','Human.high-poly','Human.teeth')): o.hide_render=True
 if stills:
     for t,name in ((0,'debout'),(0.5,'bas')):
         pose(t);bpy.context.view_layer.update()
