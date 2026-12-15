@@ -7044,7 +7044,9 @@
       "pedals": "Specialized Dirt"
      },
      "id": "86872c9f21",
-     "geoId": "cat-specialized-enduro-2019-68bf"
+     "geoId": "cat-specialized-enduro-2019-68bf",
+     "shockSize": "216 × 57 mm",
+     "shockSource": "https://www.specialized.com/fr/fr/enduro-comp-29/p/154324"
     },
     {
      "year": "2018",
@@ -7247,7 +7249,9 @@
       "pedals": "Specialized Platform, Cr-Mo, 9/16\" spindle"
      },
      "id": "58b21dd655",
-     "geoId": "cat-specialized-enduro-2018-c9b8"
+     "geoId": "cat-specialized-enduro-2018-c9b8",
+     "shockSize": "216 × 57 mm",
+     "shockSource": "https://www.specialized.com/fr/fr/enduro-elite-275/p/129057"
     },
     {
      "year": "2018",
@@ -7315,7 +7319,9 @@
       "pedals": "Specialized Platform, Cr-Mo, 9/16\" spindle"
      },
      "id": "364ecdf88f",
-     "geoId": "cat-specialized-enduro-2018-c9b8"
+     "geoId": "cat-specialized-enduro-2018-c9b8",
+     "shockSize": "216 × 57 mm",
+     "shockSource": "https://www.specialized.com/fr/fr/enduro-comp-275/p/128923"
     },
     {
      "year": "2018",
@@ -7687,7 +7693,9 @@
       "brakesR": "SRAM Guide RS Carbon, metallic pads, 180mm Centerline rotor",
       "pedals": "Nylon, CEN std., w/ toe clips"
      },
-     "id": "4d51694edb"
+     "id": "4d51694edb",
+     "shockSize": "216 × 57 mm",
+     "shockSource": "https://www.specialized.com/fr/fr/s-works-enduro-29/p/106625"
     },
     {
      "year": "2016",
@@ -8228,7 +8236,9 @@
       "brakesR": "Formula C1, alloy caliper, metallic pad, 180mm rotor"
      },
      "id": "c7c23d3538",
-     "geoId": "cat-specialized-enduro-2014-f103"
+     "geoId": "cat-specialized-enduro-2014-f103",
+     "shockSize": "216 × 57 mm",
+     "shockSource": "https://www.specialized.com/fr/fr/enduro-comp-29/p/51917"
     },
     {
      "year": "2014",
@@ -8262,7 +8272,9 @@
       "brakesR": "Formula C1, alloy caliper, metallic pad, 180mm rotor"
      },
      "id": "39c15ed8af",
-     "geoId": "cat-specialized-enduro-2014-f089"
+     "geoId": "cat-specialized-enduro-2014-f089",
+     "shockSize": "216 × 57 mm",
+     "shockSource": "https://www.specialized.com/fr/fr/enduro-comp/p/49722"
     },
     {
      "year": "2012",
@@ -19124,7 +19136,9 @@
       "post": "X-Fusion Manic, infinite adjustable, two-bolt head, bottom mount cable routing, remote SLR LE lever, 34.9mm, S2: 125mm, S3/S4: 150mm, S5: 170mm"
      },
      "id": "98db5209da",
-     "geoId": "cat-specialized-kenevo-sl-2022-7191"
+     "geoId": "cat-specialized-kenevo-sl-2022-7191",
+     "shockSize": "230 × 62,5 mm",
+     "shockSource": "https://www.specialized.com/fr/fr/turbo-kenevo-sl-comp/p/199105"
     },
     {
      "year": "2022",
@@ -19155,7 +19169,9 @@
       "post": "RockShox Reverb AXS, 30.9mm, S2: 125mm, S3: 150mm, S4/S5: 170mm"
      },
      "id": "ab353a3c05",
-     "geoId": "cat-specialized-kenevo-sl-2022-7191"
+     "geoId": "cat-specialized-kenevo-sl-2022-7191",
+     "shockSize": "230 × 62,5 mm",
+     "shockSource": "https://www.specialized.com/fr/fr/s-works-turbo-kenevo-sl/p/199107"
     }
    ],
    "years": [
@@ -20387,7 +20403,9 @@
       "post": "X-Fusion Manic, infinite adjustable, two-bolt head, bottom mount cable routing, remote SRL LE lever, 34.9mm, XS:100 mm, S: 125mm, M/L: 150mm, XL:170mm of travel"
      },
      "id": "9ed21529f1",
-     "geoId": "cat-specialized-levo-sl-2020-dde3"
+     "geoId": "cat-specialized-levo-sl-2020-dde3",
+     "shockSize": "210 × 52,5 mm",
+     "shockSource": "https://www.specialized.com/fr/fr/turbo-levo-sl-comp/p/154888"
     },
     {
      "year": "2020",
@@ -20454,7 +20472,9 @@
       "tireR": "Eliminator, GRID TRAIL casing, GRIPTON® compound, 2Bliss Ready, 29x2.3\""
      },
      "id": "ad5fdd08d2",
-     "geoId": "cat-specialized-levo-sl-2020-5d3a"
+     "geoId": "cat-specialized-levo-sl-2020-5d3a",
+     "shockSize": "210 × 52,5 mm",
+     "shockSource": "https://www.specialized.com/fr/fr/s-works-turbo-levo-sl/p/154903"
     }
    ],
    "years": [
@@ -39406,7 +39426,9 @@
       "post": "PNW Loam post w/travel adjust S2: 125mm, S3: 170mm, S4/S5/S6: 200mm"
      },
      "id": "0bf247fb0b",
-     "geoId": "cat-specialized-turbo-levo-2026-ede9"
+     "geoId": "cat-specialized-turbo-levo-2026-ede9",
+     "shockSize": "210 × 55 mm",
+     "shockSource": "https://www.specialized.com/fr/fr/turbo-levo-4-expert/p/4218705"
     },
     {
      "year": "2026",
