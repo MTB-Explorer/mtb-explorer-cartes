@@ -59,6 +59,8 @@ ALIAS = {  # noms différents d'un même événement (sources qui ne s'accordent
 }
 
 def same(a, b):
+    # deux éditions d'années différentes ne sont jamais le même événement
+    if a.get('edition') and b.get('edition') and a['edition'] != b['edition']: return False
     na, nb = ALIAS.get(norm(a['nom']), norm(a['nom'])), ALIAS.get(norm(b['nom']), norm(b['nom']))
     if na == nb and (a.get('pays') or 'FR') == (b.get('pays') or 'FR'): return True
     if a.get('id') and a.get('id') == b.get('id'): return True
@@ -87,7 +89,7 @@ def clean(e, origine):
     if e['pays'] != 'FR': e['region'] = PAYS.get(e['pays'], e.get('region') or e['pays']); e['dep'] = ''
     if e.get('cat') not in CATS: e['cat'] = 'vtt'
     if e.get('type') not in TYPES: e['type'] = 'course'
-    e['disciplines'] = [d for d in (e.get('disciplines') or [e['cat']]) if d in CATS | {'salon'}] or [e['cat']]
+    e['disciplines'] = [d for d in (e.get('disciplines') or [e['cat']]) if d in CATS | {'salon', 'gravel', 'vttae'}] or [e['cat']]
     e['importance'] = max(1, min(5, int(e.get('importance') or 2)))
     if not e.get('datesConfirmees') or not e.get('debut'):
         e['datesConfirmees'] = False; e['debut'] = ''; e['fin'] = ''
@@ -114,6 +116,15 @@ def merge_into(base, extra):
     if extra.get('datesConfirmees') and not base.get('datesConfirmees'):
         for k in ('debut', 'fin', 'mois', 'edition'): base[k] = extra[k]
         base['datesConfirmees'] = True; base['source'] = extra['source']; base.pop('derniere', None)
+    elif (extra.get('datesConfirmees') and base.get('datesConfirmees') and extra.get('debut')
+          and (extra['debut'], extra['fin']) != (base['debut'], base['fin'])
+          and (extra.get('verifieLe') or '') > (base.get('verifieLe') or '')):
+        # source plus récente : nouvelles dates, l'ancienne date est gardée dans l'historique (report éventuel)
+        base.setdefault('historique', []).append({'debut': base['debut'], 'fin': base['fin'], 'source': base.get('source'), 'remplaceLe': extra['verifieLe']})
+        for k in ('debut', 'fin', 'mois', 'edition'): base[k] = extra[k]
+        base['source'] = extra['source']
+    if extra.get('verifieLe') and (extra['verifieLe'] > (base.get('verifieLe') or '')): base['verifieLe'] = extra['verifieLe']
+    if extra.get('statut') in ('reporte', 'annule'): base['statut'] = extra['statut']
     if not base.get('derniere') and extra.get('derniere') and not base.get('datesConfirmees'): base['derniere'] = extra['derniere']
     base['importance'] = max(base.get('importance') or 1, extra.get('importance') or 1)
     for k in ('accroche', 'accrocheEn', 'pays', 'dep'):
@@ -135,6 +146,9 @@ def main():
     for f in sorted(SRC.glob('*.json')):
         data = json.loads(f.read_text())
         for raw in data.get('evenements', []):
+            if (raw.get('lat') is None or raw.get('lon') is None):
+                ref = next((k for k in keep if raw.get('lieu') and norm(k.get('lieu')) == norm(raw['lieu'])), None)
+                if ref: raw = {**raw, 'lat': ref['lat'], 'lon': ref['lon']}
             c = clean(raw, f.stem)
             if not c: refused.append(raw.get('nom')); continue
             if c['id'] in exclus or norm(c['nom']) in exclus: continue

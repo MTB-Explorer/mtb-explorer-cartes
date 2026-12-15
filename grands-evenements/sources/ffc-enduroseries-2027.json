@@ -1,0 +1,283 @@
+{
+ "evenements": [
+  {
+   "nom": "Enduro Series Brassac",
+   "pays": "FR",
+   "lieu": "Brassac",
+   "dep": "81",
+   "region": "Occitanie",
+   "lat": 43.636,
+   "lon": 2.524,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro",
+    "vttae"
+   ],
+   "importance": 3,
+   "debut": "2027-05-15",
+   "fin": "2027-05-16",
+   "datesConfirmees": true,
+   "mois": "2027-05",
+   "site": "https://www.enduroseries.fr/",
+   "source": "https://www.enduroseries.fr/",
+   "accroche": "Première étape 2027, VTT et VTTAE",
+   "accrocheEn": "Opening 2027 round, MTB and e-MTB",
+   "verifieLe": "2026-12-15"
+  },
+  {
+   "nom": "Enduro Series Isola 2000",
+   "pays": "FR",
+   "lieu": "Isola 2000",
+   "dep": "06",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.187,
+   "lon": 7.157,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro",
+    "vttae"
+   ],
+   "importance": 3,
+   "debut": "2027-07-24",
+   "fin": "2027-07-25",
+   "datesConfirmees": true,
+   "mois": "2027-07",
+   "site": "https://www.enduroseries.fr/",
+   "source": "https://www.enduroseries.fr/",
+   "accroche": "Étape d’altitude, VTT et VTTAE",
+   "accrocheEn": "High-altitude round, MTB and e-MTB",
+   "verifieLe": "2026-12-15"
+  },
+  {
+   "nom": "Enduro Series Valmeinier",
+   "pays": "FR",
+   "lieu": "Valmeinier",
+   "dep": "73",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.2,
+   "lon": 6.48,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro",
+    "vttae"
+   ],
+   "importance": 3,
+   "debut": "2027-07-31",
+   "fin": "2027-08-01",
+   "datesConfirmees": true,
+   "mois": "2027-07",
+   "site": "https://www.enduroseries.fr/",
+   "source": "https://www.enduroseries.fr/",
+   "accroche": "Étape alpine, VTT et VTTAE",
+   "accrocheEn": "Alpine round, MTB and e-MTB",
+   "verifieLe": "2026-12-15"
+  },
+  {
+   "nom": "Enduro Series Valberg (VTTAE)",
+   "pays": "FR",
+   "lieu": "Valberg",
+   "dep": "06",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.092,
+   "lon": 6.929,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro",
+    "vttae"
+   ],
+   "importance": 2,
+   "debut": "2027-09-25",
+   "fin": "2027-09-26",
+   "datesConfirmees": true,
+   "mois": "2027-09",
+   "site": "https://www.enduroseries.fr/",
+   "source": "https://www.enduroseries.fr/",
+   "accroche": "Étape VTTAE seulement",
+   "accrocheEn": "E-MTB only round",
+   "verifieLe": "2026-12-15"
+  },
+  {
+   "nom": "Enduro Series Ajaccio",
+   "pays": "FR",
+   "lieu": "Ajaccio",
+   "dep": "2A",
+   "region": "Corse",
+   "lat": 41.919,
+   "lon": 8.738,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro",
+    "vttae"
+   ],
+   "importance": 3,
+   "debut": "2027-10-30",
+   "fin": "2027-10-31",
+   "datesConfirmees": true,
+   "mois": "2027-10",
+   "site": "https://www.enduroseries.fr/",
+   "source": "https://www.enduroseries.fr/",
+   "accroche": "Finale corse, VTT et VTTAE",
+   "accrocheEn": "Corsican finale, MTB and e-MTB",
+   "verifieLe": "2026-12-15"
+  },
+  {
+   "nom": "Enduro des 3 Caps Gassin",
+   "pays": "FR",
+   "lieu": "Gassin",
+   "dep": "83",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 43.24,
+   "lon": 6.592,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 1,
+   "debut": "2027-02-14",
+   "fin": "2027-02-14",
+   "datesConfirmees": true,
+   "mois": "2027-02",
+   "site": "https://velo.ffc.fr/calendrier/?_discipline=vtt",
+   "source": "https://velo.ffc.fr/calendrier/?_discipline=vtt",
+   "accroche": "Enduro régional dans le Var",
+   "accrocheEn": "Regional enduro in the Var",
+   "verifieLe": "2026-12-15"
+  },
+  {
+   "nom": "6 Heures du CREPS Saint-Raphaël",
+   "pays": "FR",
+   "lieu": "Saint-Raphaël",
+   "dep": "83",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 43.425,
+   "lon": 6.768,
+   "type": "course",
+   "cat": "vtt",
+   "disciplines": [
+    "vtt"
+   ],
+   "importance": 1,
+   "debut": "2027-01-30",
+   "fin": "2027-01-30",
+   "datesConfirmees": true,
+   "mois": "2027-01",
+   "site": "https://velo.ffc.fr/calendrier/?_discipline=vtt",
+   "source": "https://velo.ffc.fr/calendrier/?_discipline=vtt",
+   "accroche": "Six heures de VTT dans le Var",
+   "accrocheEn": "Six-hour MTB race in the Var",
+   "verifieLe": "2026-12-15"
+  },
+  {
+   "nom": "VTT Chabrières Guéret",
+   "pays": "FR",
+   "lieu": "Guéret",
+   "dep": "23",
+   "region": "Nouvelle-Aquitaine",
+   "lat": 46.17,
+   "lon": 1.871,
+   "type": "course",
+   "cat": "vtt",
+   "disciplines": [
+    "vtt"
+   ],
+   "importance": 1,
+   "debut": "2027-02-27",
+   "fin": "2027-02-27",
+   "datesConfirmees": true,
+   "mois": "2027-02",
+   "site": "https://velo.ffc.fr/calendrier/?_discipline=vtt",
+   "source": "https://velo.ffc.fr/calendrier/?_discipline=vtt",
+   "accroche": "Épreuve régionale de VTT à Guéret",
+   "accrocheEn": "Regional MTB event in Guéret",
+   "verifieLe": "2026-12-15"
+  },
+  {
+   "nom": "Indoor de Tours BMX",
+   "pays": "FR",
+   "lieu": "Tours",
+   "dep": "37",
+   "region": "Centre-Val de Loire",
+   "lat": 47.394,
+   "lon": 0.684,
+   "type": "course",
+   "cat": "bmx",
+   "disciplines": [
+    "bmx"
+   ],
+   "importance": 3,
+   "debut": "2027-01-23",
+   "fin": "2027-01-24",
+   "datesConfirmees": true,
+   "mois": "2027-01",
+   "site": "https://velo.ffc.fr/calendrier/?_discipline=bmx",
+   "source": "https://velo.ffc.fr/calendrier/?_discipline=bmx",
+   "accroche": "Course internationale de BMX en salle",
+   "accrocheEn": "International indoor BMX race",
+   "verifieLe": "2026-12-15"
+  },
+  {
+   "nom": "UCI C1 BMX Sarrians",
+   "pays": "FR",
+   "lieu": "Sarrians",
+   "dep": "84",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.012,
+   "lon": 4.974,
+   "type": "course",
+   "cat": "bmx",
+   "disciplines": [
+    "bmx"
+   ],
+   "importance": 3,
+   "debut": "2027-02-27",
+   "fin": "2027-02-28",
+   "datesConfirmees": true,
+   "mois": "2027-02",
+   "site": "https://velo.ffc.fr/calendrier/?_discipline=bmx",
+   "source": "https://velo.ffc.fr/calendrier/?_discipline=bmx",
+   "accroche": "Course UCI C1 de BMX",
+   "accrocheEn": "UCI C1 BMX race",
+   "verifieLe": "2026-12-15"
+  },
+  {
+   "nom": "Trophée de la Raviole BMX Mours",
+   "pays": "FR",
+   "lieu": "Mours-Saint-Eusèbe",
+   "dep": "26",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.14,
+   "lon": 5.0,
+   "type": "course",
+   "cat": "bmx",
+   "disciplines": [
+    "bmx"
+   ],
+   "importance": 1,
+   "debut": "2027-02-06",
+   "fin": "2027-02-06",
+   "datesConfirmees": true,
+   "mois": "2027-02",
+   "site": "https://velo.ffc.fr/calendrier/?_discipline=bmx",
+   "source": "https://velo.ffc.fr/calendrier/?_discipline=bmx",
+   "accroche": "Trophée régional de BMX (Drôme)",
+   "accrocheEn": "Regional BMX trophy (Drôme)",
+   "verifieLe": "2026-12-15"
+  }
+ ],
+ "ecartes": [
+  {
+   "nom": "Enduro Series Pyrénées 11–12 septembre",
+   "raison": "ville non indiquée sur enduroseries.fr (15/12/2026) ; la fiche Luchon existante reste en dates à confirmer"
+  },
+  {
+   "nom": "FFC Pernes, Levens, Eycenac, Job, Charmeil ; BMX Bolbec",
+   "raison": "absents de la 1re page du calendrier FFC (143 pages) ; dates non confirmées, rien ajouté"
+  }
+ ]
+}
