@@ -7490,6 +7490,38 @@
    "verifieLe": "2026-12-16",
    "organisateur": "APE L’Humelette de Terves",
    "statutFederal": "non confirmé"
+  },
+  {
+   "id": "rando-raid-des-ajoncs-2027",
+   "nom": "Rando Raid des Ajoncs",
+   "edition": 2027,
+   "debut": "2027-01-24",
+   "fin": "2027-01-24",
+   "mois": "2027-01",
+   "datesConfirmees": true,
+   "lieu": "La Tremblade",
+   "dep": "17",
+   "region": "Nouvelle-Aquitaine",
+   "lat": 45.779,
+   "lon": -1.237,
+   "cat": "rando",
+   "disciplines": [
+    "vtt"
+   ],
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "site": "https://sport.ikinoa.com/fr/evt/randoraiddesajoncs2027",
+   "source": "https://www.la-tremblade.fr/agenda/rando-raid-des-ajoncs/",
+   "accroche": "Randonnée VTT 36 et 56 km en forêt de la Coubre",
+   "accrocheEn": "36 and 56 km MTB rides in the Coubre forest",
+   "credit": "Visuel MTB Explorer · infos : sport.ikinoa.com",
+   "pays": "FR",
+   "importance": 1,
+   "origine": "veille-ajoncs-2027",
+   "verifieLe": "2026-12-16",
+   "affiche": false,
+   "coupe": false
   }
  ]
 }
