@@ -78,3 +78,13 @@ Si l'essai 1 ou 3 échoue, le cockpit Minimal est proposé sur Android seulement
 
 ## 5. À confirmer par seb avant le Lot 1 ou 2
 Pro ou Premium dans les textes ; garder à la fois Rouler et Enregistrer ; « Itinéraire » en bouton flottant ou non ; météo dans le bandeau (gratuite ou Pro) ; prêt à accepter que le Minimal garde l'écran allumé sur iPhone.
+
+## 4. Compléments après lecture de ChatGPT (16/12, 6 h)
+
+- **Lot 0 seul d'abord** : résultats présentés à seb avant tout travail sur la nouvelle navigation.
+- **Tests de non-régression à ajouter à chaque lot** : données et préférences conservées après mise à jour (clé `mtb-v1`), autorisations GPS, restauration d'une sortie interrompue (`restore()`), droits Team, anciens liens de partage.
+- **Lot 2/3 (carte)** : « Pistes pour mon niveau » propose boucles **et** pistes individuelles **et** petits circuits (moins de 10 km) ; difficulté, distance et dénivelé affichés séparément ; donnée absente = « inconnu » écrit.
+- **Lot 3** : accès rapide de remplacement quand le bandeau « Aujourd'hui » disparaît ; test à 5 personnes à refaire après corrections.
+- **Garage** : formulation prudente, jamais « sûr » ; aucune donnée constructeur, réglage ni historique supprimé.
+- **Batterie** : aucune annonce avant mesure.
+- **Mesure** : relever les parcours réels (démarrer, trouver une piste, consulter ses activités) pour pondérer les appuis.

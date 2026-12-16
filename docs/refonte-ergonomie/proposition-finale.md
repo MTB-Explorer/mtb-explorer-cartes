@@ -128,3 +128,26 @@ Pro (et non Premium) dans l'appli tant que seb n'a pas tranché ; Rouler et Enre
 ## Annexe pour les développeurs
 
 Le moteur d'enregistrement est déjà unique : tous les départs passent par `begin()` puis `recorder.start` (la session pilote ajoute l'option `pilot`). Les lots ne modifient pas `rideRecorder.js`. Interrupteur `navV2` (préférences locales, nouvelle clé uniquement). Garde d'écran web existant (`WebShell`, Wake Lock + vidéo de secours) à réutiliser. Détail, critères et tests : `plan-par-lots.md`.
+
+## Réponse de ChatGPT (16/12/2026, 6 h) et ce qui en découle
+
+ChatGPT recommande **définitivement Cap Terrain Grand Public** comme direction. Plus aucune autre organisation générale n'est à produire. Après validation explicite de seb : **commencer uniquement le lot 0**, présenter les résultats, puis seulement envisager la navigation.
+
+| Point | Réponse | Suite retenue |
+|---|---|---|
+| 1, 3, 4, 6, 8, 12, 13 | Accord | Lot 0 d'abord ; Rouler et Enregistrer gardés ; Itinéraire en bas à gauche ; pas de météo dans « Aujourd'hui » ; écran noir iPhone après essai réel ; Pisteur, Pilote, Trackwall conservés avec sous-titres ; garage complet sous « Détails techniques » avec accès direct aux réglages de suspension |
+| 2 | Accord | « Aujourd'hui » seulement s'il est utile, **avec un autre accès rapide aux outils quand il disparaît** (à prévoir au lot 3) |
+| 5 | Réserve | Pro conservé pour l'instant ; ChatGPT préfère Premium commercialement, **à faire valider par seb** |
+| 7 | Réserve | Mesurer les parcours réels ; pondérer : démarrer une sortie, trouver une piste, consulter ses activités |
+| 9 | Réserve | 28 à 39 j = estimation, pas un délai ; **aucun gain de batterie annoncé avant mesure** |
+| 10 | Complément | Vérifier aussi : données conservées après mise à jour, préférences personnalisées, autorisations GPS, restauration d'une sortie interrompue, droits Team, anciens liens de partage |
+| 11 | Réserve | Test à 5 personnes = première évaluation qualitative ; corriger puis **refaire les essais** |
+| 12 | Complément | Proposer aussi des **pistes individuelles et de petits circuits** : 10 km peut être trop long pour un débutant |
+
+**Exigences de fond ajoutées**
+- Ne jamais confondre difficulté technique, pente et longueur d'une piste. Un parcours conseillé à un débutant tient compte de la difficulté, de la distance, du dénivelé et des informations de terrain ; **une information inconnue est signalée clairement**.
+- Garage : ne jamais dire qu'un vélo est « mécaniquement sûr » d'après le seul historique d'entretien (la phrase « Presque prêt » devient « Rien d'urgent d'après ton entretien », à formuler avec prudence).
+- Sortie : Pause, Danger et Terminer restent toujours accessibles (exception assumée au principe d'un seul bouton principal).
+- La simplicité ne passe jamais par la suppression d'une fonction ni le masquage d'une information de sécurité.
+- Réglages : rubriques classées par besoin de la personne.
+- ChatGPT précise que ses avis reposent sur la documentation et les maquettes, à confirmer par des essais réels.
