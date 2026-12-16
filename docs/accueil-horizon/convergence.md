@@ -16,7 +16,7 @@
 
 a) **Animation et sortie en cours.** D'après le code (App.js, démarrage), l'animation se joue au démarrage à froid si elle est activée, sans condition sur la sortie ; la sortie interrompue est relue de façon asynchrone (`recorder.restore`). Après un plantage ou un retour d'appli pendant une sortie, elle pourrait donc se jouer. Garde à ajouter et à tester. *(Lecture de code, pas encore testé sur téléphone.)*
 b) **Plein soleil.** Il n'existe que **pendant une sortie** (réglage actuel : soleil > 10° à la position GPS). Il n'y a donc pas de « carte au repos en plein soleil » : l'état 8 de la maquette est une sortie en cours. Un plein soleil hors sortie serait une nouvelle fonction (à décider par seb).
-c) **« Enregistrer » dans le planificateur** sauvegarde un itinéraire, pas une sortie. Une fois « Enregistrer » retiré du bas de la carte, je propose le libellé **« Garder l'itinéraire »** pour ne pas recréer la confusion.
+c) **« Enregistrer » dans le planificateur** sauvegarde un itinéraire, pas une sortie. Une fois « Enregistrer » retiré du bas de la carte, je propose le libellé **« Sauvegarder l’itinéraire »** pour ne pas recréer la confusion.
 d) **Pause et couleur.** L'ambre de la pause est proche du bronze. Je signale la pause par le mot « En pause », le pictogramme ❚❚ et un anneau en pointillé, jamais par la couleur seule.
 e) **Itinéraire pendant la sortie.** Aujourd'hui le bouton reste visible ; je le masque (la place sert à « Signaler », eau, Me localiser). À confirmer par seb.
 f) **Chrono dans la médaille.** Des chiffres de 13 px dans un rond de 52 px : à tester en gants et au soleil. Repli : la médaille ne garde que « En cours » (le chrono est déjà dans le bandeau).
@@ -41,3 +41,13 @@ Répartition proposée (un porteur par sujet, pas de doublon) :
 ## 4. Ce qui n'est pas encore vérifié
 
 Aucun des tests de ta liste §9 n'a été fait : c'est une maquette et une lecture de code, pas une version testée sur téléphone. À faire après le développement de H1 : Android et iPhone web, petits et grands écrans, plein soleil, gaucher et gants, enregistrement et pause, session pilote, gratuit et Premium, batterie. Aucun gain de performance n'est annoncé. Différenciation gratuit/Premium : le « PREMIUM » doré existe déjà dans Équipe ; aucun marquage n'est nécessaire sur la carte.
+
+## 5. Décisions finales de convergence (16/12, 11 h 18 Paris)
+
+Validées sur le principe par ChatGPT (message relayé par seb), **sous réserve des essais réels et de l'autorisation explicite de seb avant tout développement et toute publication** :
+- Horizon Bronze B ; séparation **Fond de carte** (Fond + Hors ligne) / **Filtres** (Lieux + Chemins + Affichage) ; suppression des doublons ; garde « pas d'animation d'ouverture pendant une sortie restaurée ».
+- Libellé **« Sauvegarder l'itinéraire »** (remplace « Sauvegarder l’itinéraire » proposé plus haut).
+- **Chrono lisible dans le bandeau principal** ; la médaille n'a pas à le porter à tout prix (repli : « En cours » seul).
+- **Itinéraire masqué pendant la sortie**, à condition de garder les fonctions de guidage et de sécurité (Signaler, eau, Me localiser, guidage de l'itinéraire suivi).
+- **Plein soleil manuel hors sortie** : à étudier plus tard (nouvelle fonction, pas dans H1).
+- Répartition : ChatGPT valide la PR 530 et simplifie le Garage ; Claude porte la Carte (H1 boutons + médaille + Fond/Filtres, H2 animation courte, H3 préréglage de couleur), puis Moi/Sorties, puis Dashboard/Fil/Calendrier/recherche.
