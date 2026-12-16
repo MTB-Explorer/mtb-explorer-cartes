@@ -216,10 +216,12 @@
     last = d;
     if (!marker) marker = L.marker(ll, { icon: icon('') }).addTo(map); else marker.setLatLng(ll);
     if (first) { map.setView(ll, 15); first = false; } else if (follow) map.panTo(ll);
-    var figs = [];
-    if (d.kmh != null && !d.paused) figs.push('<div class="fig"><b>' + Math.round(d.kmh) + '</b><small>km/h</small></div>');
-    if (d.alt != null) figs.push('<div class="fig"><b>' + d.alt + '</b><small>m d’altitude</small></div>');
-    $('figs').innerHTML = figs.join('');
+    // Chiffres montrés par nœuds DOM + textContent (jamais innerHTML) : audit sécurité du 16/12/2026. Les valeurs ont déjà
+    // été forcées en nombres dans load(), mais la page partage son origine avec l'appli web : aucune insertion de HTML.
+    var figs = $('figs'); figs.textContent = '';
+    var fig = function (v, unit) { var f = document.createElement('div'), b = document.createElement('b'), sm = document.createElement('small'); f.className = 'fig'; b.textContent = String(v); sm.textContent = unit; f.appendChild(b); f.appendChild(sm); figs.appendChild(f); };
+    if (d.kmh != null && !d.paused) fig(Math.round(d.kmh), 'km/h');
+    if (d.alt != null) fig(d.alt, 'm d’altitude');
     $('go').href = 'https://www.google.com/maps/dir/?api=1&destination=' + d.lat + ',' + d.lon;
     tick();
     showAlert(d);
@@ -234,7 +236,14 @@
     }).then(function (j) {
       if (!j || !j.fields) return;
       fails = 0;
-      var f = j.fields, d = { pseudo: val(f.pseudo), lat: val(f.lat), lon: val(f.lon), alt: val(f.alt), kmh: val(f.kmh), t: val(f.t), paused: !!val(f.paused), exp: val(f.exp), alert: val(f.alert), med: val(f.med) };
+      // Chaque valeur est contrôlée : un nombre fini ou rien, un texte ou rien. Les règles Firestore l'imposent déjà ; ici c'est la
+      // seconde barrière (une règle pas à jour ne doit jamais laisser passer de HTML ni de paramètres dans un lien).
+      var num = function (v) { return typeof v === 'number' && isFinite(v) ? v : null; };
+      var txt = function (v, n) { return typeof v === 'string' ? v.slice(0, n) : ''; };
+      var f = j.fields, al = val(f.alert), md = val(f.med);
+      if (al && typeof al === 'object') al = { state: al.state === 'sent' ? 'sent' : al.state === 'countdown' ? 'countdown' : null, since: num(al.since), until: num(al.until), lat: num(al.lat), lon: num(al.lon), acc: num(al.acc), t: num(al.t) }; else al = null;
+      if (md && typeof md === 'object') md = { blood: txt(md.blood, 8), allergies: txt(md.allergies, 160), meds: txt(md.meds, 160), notes: txt(md.notes, 160), cName: txt(md.cName, 40), cPhone: txt(md.cPhone, 24) }; else md = null;
+      var d = { pseudo: txt(val(f.pseudo), 20), lat: num(val(f.lat)), lon: num(val(f.lon)), alt: num(val(f.alt)), kmh: num(val(f.kmh)), t: num(val(f.t)), paused: !!val(f.paused), exp: num(val(f.exp)), alert: al, med: md };
       if (d.exp && d.exp < Date.now()) { stop('Lien terminé', 'Ce lien de suivi a expiré.'); return; }
       show(d);
     }).catch(function () { fails++; if (fails >= 2) $('ago').textContent = 'connexion perdue, nouvel essai…'; });
