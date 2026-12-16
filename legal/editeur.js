@@ -12,7 +12,10 @@ window.EDITEUR = {
   function fill() {
     document.querySelectorAll('[data-ed]').forEach(function (el) {
       var k = el.getAttribute('data-ed'), v = (E[k] || '').trim();
-      if (k === 'email' && v) { el.innerHTML = '<a href="mailto:' + v + '">' + v + '</a>'; }
+      if (k === 'email' && v) { // nœuds DOM, jamais innerHTML (audit sécurité 16/12/2026)
+        var a = document.createElement('a'); a.setAttribute('href', 'mailto:' + v.replace(/[^A-Za-z0-9.@+_-]/g, '')); a.textContent = v;
+        el.textContent = ''; el.appendChild(a);
+      }
       else if (v) { el.textContent = (k === 'ville' ? ', ' : '') + v; }
       else if (k !== 'ville') { el.textContent = TODO; el.className += ' todo'; }
     });

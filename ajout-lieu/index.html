@@ -56,7 +56,7 @@ button[disabled]{opacity:.5;cursor:not-allowed}
   var to = ((window.EDITEUR || {}).email || '').trim();
   var $ = function (id) { return document.getElementById(id); };
   if (!to) { $('go').disabled = true; $('err').textContent = "L'adresse de contact n'est pas encore en ligne : l'envoi sera possible très bientôt."; }
-  var isUrl = function (s) { return /^(https?:\/\/)?[^\s.]+\.[^\s]{2,}$/i.test(s); };
+  var isUrl = function (s) { return /^(https?:\/\/)?[^\s.:]+\.[^\s]{2,}$/i.test(s); }; // pas de « javascript: », « data: »… (audit 16/12/2026)
   $('f').addEventListener('submit', function (e) {
     e.preventDefault();
     if (!to) return;
