@@ -7413,6 +7413,45 @@
     "https://www.helloasso.com/associations/clubvttlavy"
    ],
    "statutFederal": "non confirmé"
+  },
+  {
+   "id": "rando-marche-vtt-saint-benoit-2027",
+   "nom": "36e Rando Marche VTT Saint-Benoît",
+   "edition": 2027,
+   "debut": "2027-01-10",
+   "fin": "2027-01-10",
+   "mois": "2027-01",
+   "datesConfirmees": true,
+   "lieu": "Saint-Benoît",
+   "dep": "86",
+   "region": "Nouvelle-Aquitaine",
+   "lat": 46.558,
+   "lon": 0.344,
+   "cat": "rando",
+   "disciplines": [
+    "rando",
+    "vtt"
+   ],
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "site": "https://cyclosaintbenoit86.fr/",
+   "source": "https://veloenfrance.fr/randonnee/36e-marche-vtt-st-benoit-janvier-2027",
+   "accroche": "Randonnée VTT de 25, 35 ou 45 km au départ de La Hune",
+   "accrocheEn": "25, 35 or 45 km MTB ride from La Hune",
+   "credit": "Visuel MTB Explorer · infos : veloenfrance.fr",
+   "pays": "FR",
+   "importance": 1,
+   "origine": "veille-saint-benoit-2027",
+   "verifieLe": "2026-12-16",
+   "organisateur": "Cyclo Saint Benoit",
+   "precisionCoordonnees": "Départ La Hune, 1 avenue du Champ de la Caille, coordonnées fédérales arrondies",
+   "sourceCoordonnees": "https://veloenfrance.fr/randonnee/36e-marche-vtt-st-benoit-janvier-2027",
+   "statutFederal": "Calendrier FFVélo",
+   "aussi": [
+    "https://www.vttrando.fr/evenement/36e-rando-marche-vtt-st-benoit/",
+    "https://www.nafix.fr/sortie/fiche-36e-rando-marche-vtt-st-benoit-95626-1.html"
+   ]
   }
  ]
 }
