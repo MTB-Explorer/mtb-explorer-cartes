@@ -29,3 +29,7 @@ Source : mémoire du projet au 15/12/2026. Dépôt public : aucun prix ni identi
 8. **Migration** des préférences du carrousel et des raccourcis du menu montagne vers la nouvelle organisation.
 9. **Interrupteur de retour** (`navV2`) pendant la transition : oui/non.
 10. **Ordre de passage** : accepter le « Lot 0 » (confort, tailles, boîtes de dialogue, onglet actif) tout de suite, indépendamment du choix d'organisation ?
+11. **Cap Terrain (16/12)** : retenir l'organisation 4 comme cible, avec les amendements A1 à A4 du rapport (bandeau contextuel, état « En cours » du bouton central, feuille Rouler avec « Démarrer » en tête, carte d'accueil pour les comptes sans team).
+12. **Deux démarrages (Rouler et Enregistrer)** : les garder tous les deux, ou ne garder que Rouler après une période d'essai ?
+13. **« Itinéraire » dans les boutons flottants** (libère 52 px en bas) : accepter de modifier le choix du 07/12 ?
+14. **Wake Lock sur iPhone web** : accepter que le mode Minimal garde l'écran allumé, en le disant clairement.

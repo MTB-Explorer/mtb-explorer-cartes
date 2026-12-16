@@ -1,8 +1,8 @@
 # MTB Explorer : étude de refonte ergonomique (analyse de Claude)
 
-Rapport autonome, à transmettre à ChatGPT pour une contre-analyse. Date : 15/12/2026. Auteur : Claude (thread « refonte ergonomique »). Aucun code de l'appli n'a été modifié, rien n'est déployé.
+Rapport autonome, à transmettre à ChatGPT pour une contre-analyse. Date : 15/12/2026, mis à jour le 16/12 (ajout de l'organisation 4 Cap Terrain, proposée par seb, et correction des appuis). Auteur : Claude (thread « refonte ergonomique »). Aucun code de l'appli n'a été modifié, rien n'est déployé.
 
-Documents liés (même dossier) : `etat-des-lieux.md` (défauts avec preuves), `decisions.md` (validé / à ré-arbitrer), `maquettes/comparatif.html` (33 écrans, 3 organisations, mêmes données fictives et mêmes dimensions 360 × 740 ; sources et générateur dans `maquettes/source/`).
+Documents liés (même dossier) : `etat-des-lieux.md` (défauts avec preuves), `decisions.md` (validé / à ré-arbitrer), `maquettes/comparatif.html` (comparatif interactif, 4 organisations × 11 écrans + 3 compléments, mêmes données fictives et mêmes dimensions 360 × 740 ; sources et générateur dans `maquettes/source/`).
 
 ## 1. Base d'analyse
 
@@ -26,7 +26,7 @@ Défauts que je ne vois dans aucune des trois propositions : écrans orphelins (
 
 ### B, Performance
 - **D'accord** : séance du jour, objectifs, comparaison des chronos, garage lié aux performances.
-- **Désaccord** : c'est un **profil de pratiquant**, pas une organisation. Faire de Coach et Team le centre de l'appli relègue la carte (le vrai différenciateur) et remplit l'accueil de contenus **Pro verrouillés** pour la majorité gratuite, ce qui contredit « les fonctions gratuites doivent rester réellement utiles ». Les bonnes idées de B sont reprises comme **contenu** de l'accueil, selon la discipline, dans les trois organisations finales.
+- **Désaccord** : c'est un **profil de pratiquant**, pas une organisation. Faire de Coach et Team le centre de l'appli relègue la carte (le vrai différenciateur) et remplit l'accueil de contenus **Pro verrouillés** pour la majorité gratuite, ce qui contredit « les fonctions gratuites doivent rester réellement utiles ». Les bonnes idées de B sont reprises comme **contenu** de l'accueil, selon la discipline, dans les quatre organisations finales.
 
 ### C, Adaptatif
 - **D'accord** : les quatre contextes (Explorer, Rouler, S'entraîner, Compétition) décrivent bien les intentions ; la personnalisation des raccourcis est utile.
@@ -46,40 +46,41 @@ Barre : **Aujourd'hui · Carte · [ROULER] · Équipe · Moi**.
 - **Équipe** : Team, Amis et Fil au même endroit (aujourd'hui éclatés entre le menu, Profil et Actualités). Gratuit : discussion, invitations ; Premium : pisteur, pilote, vidéo, direct, Trackwall, avec bénéfice concret dans une seule carte verrouillée.
 - **Moi** : Progrès (coach, bien-être, trophées), Garage, Parcours (sorties passées, mes parcours, import et montres), Réglages. Les réglages quittent la barre et gagnent une section **Confort** (gants, gaucher, animations, taille du texte, plein soleil).
 
-Limites assumées : c'est le plus gros changement pour les utilisateurs actuels (Calendrier et Garage ne sont plus des onglets), il contredit deux décisions de seb (pas de page d'accueil, boutons carte du 07/12), et la page « Aujourd'hui » demande de l'alimenter avec des données **qui existent déjà localement** (aucun nouveau serveur).
+Limites assumées (révisé le 16/12 : après recomptage, D est la moins bonne en appuis, voir section 5) : c'est le plus gros changement pour les utilisateurs actuels (Calendrier et Garage ne sont plus des onglets), il contredit deux décisions de seb (pas de page d'accueil, boutons carte du 07/12), et la page « Aujourd'hui » demande de l'alimenter avec des données **qui existent déjà localement** (aucun nouveau serveur).
 
-## 5. Les trois organisations finales
+## 5. Les quatre organisations finales
 
-Maquettes : `maquettes/comparatif.html` (ou `option-1-terrain.html`, `option-2-contextes.html`, `option-3-cap.html`). Chaque organisation montre : accueil, carte et commandes, menu principal, sous-menu, sortie GPS, garage, coach, Team gratuit, Team Premium, calendrier, paramètres.
+Maquettes : `maquettes/comparatif.html` (interactif : choix des organisations et de l'écran, main gauche, zones sûres, texte +15 %, plein soleil) ou une page par organisation. Chaque organisation montre les mêmes 11 écrans : accueil, carte et commandes, menu principal, sous-menu, sortie GPS, garage, coach, Team gratuit, Team Premium, calendrier, paramètres. Cap Terrain ajoute 3 compléments (cockpits Statistiques et Minimal, état du terrain et alertes).
 
-| | 1 · Terrain (A évoluée) | 2 · Contextes (C évoluée) | 3 · Cap (D) |
-|---|---|---|---|
-| Barre | Carte · Sorties · Calendrier · Garage · **Plus** | Explorer · Rouler · S'entraîner · Compét. · Moi | Aujourd'hui · Carte · **Rouler** · Équipe · Moi |
-| Idée | Corriger sans bouleverser | 4 intentions, barre fixe | Parcours avant / pendant / après |
-| Accueil | Carrousel réductible sur la carte | Une page d'accueil par contexte | Page « Aujourd'hui » |
-| Démarrer une sortie | Bouton Rouler en bas de la carte | Onglet Rouler | Bouton central, partout |
-| Gaucher | Miroir (réglage) | Miroir (réglage) | Naturel (centre) + réglage pour le reste |
-| Complexité (estimation) | ~8 à 12 jours | ~15 à 22 jours | ~25 à 35 jours, par lots |
-| Performance | Neutre | Neutre | Positive : le lancement n'ouvre plus la carte (WebView) par défaut |
-| Batterie | Neutre | Neutre | Positive : cockpit noir, aucune nouvelle animation |
-| Risque principal | « Plus » devient un fourre-tout | Frontières floues entre contextes | Changement d'habitudes, page à alimenter |
-
-**Parcours : appuis comptés depuis l'écran le plus courant**
-
-| Tâche | Aujourd'hui | 1 | 2 | 3 |
+| | 1 · Terrain (A évoluée) | 2 · Contextes (C évoluée) | 3 · Cap (D) | 4 · Cap Terrain (seb) |
 |---|---|---|---|---|
-| Démarrer une sortie (depuis la carte) | 1 | 1 | 2 | 1 |
-| Démarrer une sortie (depuis le Garage) | 2 | 1 | 2 | 1 |
-| Ouvrir la séance du jour du coach | 4 | 3 | 2 | 0 à 1 |
-| Régler mes suspensions | 2 | 2 | 3 | 3 (1 depuis « Prêt à rouler ? ») |
-| Inviter quelqu'un dans la team | 4 | 3 | 2 | 2 |
-| Revoir mes sorties passées | 2 | 2 | 2 | 3 |
-| Importer une sortie Garmin | 3 | 3 | 3 | 3 |
-| Signaler un danger en roulant | 2 | 1 + type | 2 | 1 + type |
-| Carte hors ligne | 3 | 3 | 2 | 2 |
-| Événement du week-end | 1 | 1 | 2 | 2 (ou 0) |
+| Barre | Carte · Sorties · Calendrier · Garage · Plus | Explorer · Rouler · S'entraîner · Compét. · Moi | Aujourd'hui · Carte · **Rouler** · Équipe · Moi | Carte · Calendrier · **Rouler** · Équipe · Moi |
+| Accueil | Carrousel réductible sur la carte | Une page par contexte | Page « Aujourd'hui » | **Carte immersive + bandeau rétractable** |
+| Démarrer | Bouton sur la carte | Onglet Rouler | Bouton central (préparation affichée) | Bouton central (feuille) + raccourci Enregistrer |
+| Calendrier | Onglet | Dans Explorer | Vue de la carte | **Onglet conservé** |
+| Cockpit de sortie | Carte | Chiffres | Carte, pages glissantes | **Carte, Statistiques ou Minimal au choix** |
+| Complexité (estimation) | ~8 à 12 j | ~15 à 22 j | ~25 à 35 j | ~20 à 28 j |
+| Total d'appuis (11 tâches, aujourd'hui = 26) | 27 | 27 | 29 | **25** |
 
-D améliore quatre tâches (démarrer depuis le Garage, séance du coach, inviter dans la team, carte hors ligne) et en dégrade trois (réglages de suspension, sorties passées, événement du week-end). Je l'assume pour les deux premières, moins fréquentes que « rouler » ; l'événement du week-end est compensé par la ligne « Cette semaine » de l'accueil, mais c'est le point à surveiller.
+**Parcours : appuis pour accomplir la tâche** (saisie exclue ; vert = meilleur, voir `maquettes/comparatif.html` pour le détail)
+
+| Tâche | Aujourd'hui | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Démarrer (depuis la carte) | 1 | 1 | 2 | 2 | 1 |
+| Démarrer (depuis un autre écran) | 2 | 2 | 2 | 2 | 2 (1 avec « Démarrage direct ») |
+| Séance du jour du coach | 3 | 3 | 1 | 1 | 1 |
+| Accéder au garage | 1 | 1 | 2 | 2 | 1 |
+| Régler mes suspensions | 2 | 2 | 3 | 3 | 2 |
+| Inviter dans la team | 4 | 4 | 3 | 3 | 3 |
+| Sorties passées | 2 | 2 | 2 | 3 | 3 |
+| Relever Garmin | 3 | 4 | 3 | 4 | 4 |
+| Signaler un danger | 2 | 2 | 2 | 2 | 2 |
+| 1re carte hors ligne | 5 | 5 | 5 | 5 | 5 |
+| Événement du week-end | 1 | 1 | 2 | 2 | 1 |
+| **Total** | **26** | **27** | **27** | **29** | **25** |
+
+**Correction de mon rapport du 15/12** : j'avais sous-compté la carte hors ligne (3 au lieu de 5 : ☰, Hors ligne, Nouvelle zone, zone, Télécharger) et l'invitation dans la team (3 au lieu de 4), compté « démarrer depuis le Garage » à 1 dans les organisations 1 et 3 alors que c'est 2, et annoncé que D améliorait six tâches. Après recomptage, **D (organisation 3) est la moins bonne en appuis** (29 contre 26 aujourd'hui) ; seule Cap Terrain passe sous l'existant. Les totaux ne sont pas pondérés par la fréquence réelle (aucune mesure d'usage).
+
 
 ## 6. Exigences communes : réponse par exigence
 
@@ -103,30 +104,60 @@ D améliore quatre tâches (démarrer depuis le Garage, séance du coach, invite
 
 Inchangés (voir `decisions.md`). Règles d'affichage proposées, sans changer les droits : une seule pastille par fonction ; **le bénéfice avant le verrou** (« Compare tes secteurs, filme, suis ta team ») ; **une carte verrouillée par écran, jamais de fenêtre intrusive** ; toujours rappeler ce qui reste gratuit ; l'accueil ne montre jamais plus d'un contenu Pro à la fois. À arbitrer : vocabulaire Pro/Premium et météo sur l'accueil.
 
-## 8. Recommandation et feuille de route
+## 8. Cap Terrain (proposition de seb du 16/12) : avis critique
 
-**Ma recommandation : cible 3 (Cap), livrée par lots, avec l'organisation 1 comme repli.** Chaque lot est en JavaScript seul (mise à jour OTA), réversible, et s'arrête sans perte si seb change d'avis.
+**Ce que je valide** : carte immersive comme accueil, calendrier en onglet (l'une des rares tâches du week-end à 1 appui), carrousel personnalisable conservé (décision du 12/12 et consigne « ne pas recréer de page d'accueil »), bouton Rouler central, raccourci Enregistrer maintenu. C'est la seule des quatre qui fait baisser le total d'appuis et elle heurte le moins de décisions déjà prises.
 
-| Lot | Contenu | Valable quelle que soit l'organisation |
+**Réponse aux 9 points demandés**
+
+| Point | Réponse |
+|---|---|
+| Accès rapide garage et coach | Bandeau Aujourd'hui sur la carte : Prêt · Coach · Garage, **1 appui** depuis la carte. Aussi dans Moi. |
+| Outils Pisteur, Pilote, Secteurs, Vidéo, terrain, chrono | Tous conservés : Équipe (8 tuiles Premium : Pisteur, Pilote, Vidéo, Trackwall, En direct, Compétitions, Alertes, Chronos team), « Session pilote » dans la feuille Rouler, **État du terrain** sur la carte et dans Équipe (complément 3). |
+| Unifier le démarrage GPS sans tout supprimer | Tous les chemins (Rouler, Enregistrer, Session pilote) appellent le même départ ; deux raccourcis gardés. |
+| Cockpit au choix | Carte, Statistiques, Minimal, mémorisé ; Minimal reprend l'écran minimal existant. |
+| Préparation non bloquante | La feuille Rouler affiche **Démarrer** en premier, préparation repliée ; réglage « Démarrage direct » à 1 appui. |
+| Vrais nombres d'appuis | Recomptés dans le code (section 5), avec correction de mes erreurs. |
+| Calendrier de la maquette Terrain | Corrigé : le calendrier réel (grille du mois, filtres discipline et région, défi du mois, affiches, dispos team Pro) remplace mon écran inventé ; dates fictives vérifiées (23 janv. est un samedi). |
+| Textes assez grands dehors | Minimum 12 px, chiffres de cockpit ≥ 44 px, boutons de sortie 76 px, option « Texte +15 % » dans la maquette. Non testé sur appareil. |
+| iPhone web | Faisable sans natif, avec trois limites : pas de vibration ni d'API batterie sur Safari (la ligne « batterie » de Prêt est masquée, on agrandit les cibles au lieu de vibrer) ; l'enregistrement s'arrête écran verrouillé, donc Minimal doit garder l'écran allumé (Wake Lock : **à vérifier sur iPhone**, comportement variable en mode application installée) et ne fait gagner de batterie que sur les écrans OLED ; l'état du bandeau reste local, sans service natif. |
+
+**Défauts et risques que je vois**
+
+1. **Quatre couches en bas de la carte** (bandeau 48 px + dock 52 px + bouton central + barre 62 px, soit ~22 % de l'écran) : l'immersion promise est réduite et les doigts se gênent. Règle à tenir : le bandeau se replie dès que l'on déplace la carte, ou qu'une feuille s'ouvre.
+2. **Rouler et Enregistrer se ressemblent** et démarrent presque la même chose. À différencier clairement (Rouler = feuille avec options, Enregistrer = démarrage direct avec les derniers choix) et à ré-évaluer après quelques semaines d'usage.
+3. **Rouler n'est pas un onglet** mais une action : pendant une sortie, il faut un état « En cours » (le bouton central revient au cockpit) pour ne pas perdre la sortie en changeant d'onglet.
+4. **Le menu « montagne » disparaît de la carte** : les habitués perdent un repère ; prévoir une bulle d'explication au premier lancement et la recherche d'aide (`appSearch`) pour « où est passé Coach ? ».
+5. **Sorties passées (3) et Garmin (4)** sont plus loin qu'aujourd'hui. Acceptable pour Garmin (rare) ; pour « Analyser » après une sortie, je propose une 4e tuile « Dernière sortie » dans le bandeau pendant 24 h.
+6. **Le bandeau ne doit pas verrouiller visuellement le Pro** : un compte gratuit voit « Étirements du jour » à la place de la séance Pro, et jamais une tuile cadenassée.
+7. **Compte sans team** : l'onglet Équipe ne doit pas être vide (carte « Créer ou rejoindre une team », Amis et Fil restent utiles).
+
+**Meilleure solution ?** Pas une cinquième organisation : **Cap Terrain avec quatre amendements** : (A1) bandeau contextuel (avant sortie : Prêt · Coach · Garage ; après sortie : Dernière sortie · Coach · Garage ; nouveau compte : Choisir mon vélo) qui se replie en bougeant la carte ; (A2) bouton central avec état « En cours » ; (A3) feuille Rouler avec « Démarrer » en tête et préparation repliée, « Démarrage direct » en réglage ; (A4) carte d'accueil dans Équipe pour les comptes sans team. Variante à arbitrer, non retenue par défaut : déplacer « Itinéraire » dans les boutons flottants pour libérer 52 px en bas (contredit le choix du 07/12).
+
+## 9. Recommandation et feuille de route
+
+**Ma recommandation (révisée le 16/12) : organisation 4, Cap Terrain avec les amendements A1 à A4, livrée par lots ; l'organisation 1 reste le repli le plus léger.** Je n'ai plus de raison de privilégier D : après recomptage elle est la moins bonne en appuis, elle supprime le carrousel et déplace le calendrier.
+
+| Lot | Contenu | Estimation |
 |---|---|---|
-| 0 (5 à 7 j) | Onglet actif sur les écrans orphelins, section **Confort** (gants, main, animations, texte), cibles ≥ 48 px et police ≥ 12, `ConfirmDialog` sur les parcours critiques | **Oui** |
-| 1 (4 à 6 j) | Nouvelle barre, Moi / Plus, regroupement des réglages | Selon l'option |
-| 2 (6 à 8 j) | « Aujourd'hui » et « Prêt à rouler ? » | Option 3 |
-| 3 (5 à 7 j) | Rouler unique + cockpit | Options 1 et 3 |
-| 4 (5 à 7 j) | Équipe regroupée, vues Carte (Itinéraires, Événements) | Option 3 |
+| 0 | Confort commun : onglet actif sur les écrans orphelins, section Confort (gants, main, animations, texte), cibles ≥ 48 px, police ≥ 12, `ConfirmDialog` sur les parcours critiques | 5 à 7 j |
+| 1 | Nouvelle barre (Carte · Calendrier · Rouler · Équipe · Moi), Moi regroupé, Équipe regroupée (Team, Amis, Fil) | 6 à 8 j |
+| 2 | Feuille Rouler unifiée + 3 cockpits (Carte, Statistiques, Minimal) | 6 à 8 j |
+| 3 | Bandeau rétractable bâti sur le carrousel actuel, contextuel (A1) | 4 à 6 j |
 
-Interrupteur `navV2` pour revenir à l'ancienne barre pendant la transition ; migration des préférences du carrousel ; recherche d'aide (`appSearch`) pour « où est passé X ? » ; tests existants adaptés lot par lot.
+Tout est en JavaScript (mise à jour OTA), réversible par un interrupteur `navV2`, sans nouveau module natif. Estimations de conception, pas des mesures.
 
-## 9. Points à challenger par ChatGPT
+
+## 10. Points à challenger par ChatGPT
 
 1. Mon constat des écrans orphelins est-il confirmé de son côté ? A-t-il d'autres défauts de navigation ?
-2. Le calendrier doit-il rester un onglet (fidélisation, calendrier de compétitions) malgré la logique « vue de la carte » ?
-3. « Prêt à rouler ? » a-t-il assez de valeur pour justifier une page d'accueil, malgré la consigne actuelle ?
-4. Ordre des lots : le Lot 0 doit-il partir immédiatement ?
-5. Mes estimations de jours et mes effets sur la batterie (aucune mesure faite) : lesquelles lui semblent optimistes ?
-6. Avis sur la contrainte iPhone = web : D dépend-il de capacités indisponibles sur le web (batterie, haptique, bulle) ?
+2. Cap Terrain : le bandeau rétractable sur la carte (Prêt · Coach · Garage) est-il le bon compromis entre accès rapide et carte immersive, ou vaut-il mieux une seule ligne avec Enregistrer ?
+3. Garder à la fois Rouler (feuille) et Enregistrer (direct) : clarté ou doublon ?
+4. Mes comptes d'appuis (section 5) : voit-il des erreurs ? Quelle pondération par fréquence proposerait-il ?
+5. iPhone web : le Wake Lock et le mode Minimal tiennent-ils en application installée ?
+6. Mes estimations de jours et de batterie (aucune mesure faite) : lesquelles lui semblent optimistes ?
 
-## 10. Désaccords entre Claude et ChatGPT à présenter à seb
+## 11. Désaccords entre Claude et ChatGPT à présenter à seb
 
 | Sujet | ChatGPT | Claude | Pourquoi |
 |---|---|---|---|

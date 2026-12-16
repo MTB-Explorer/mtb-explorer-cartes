@@ -54,7 +54,7 @@ table.cmp{border-collapse:collapse;width:100%;font-size:12.5px;margin:8px 0}tabl
 .tag{display:inline-block;background:#23272D;border-radius:6px;padding:1px 7px;font-size:11px;margin:1px}
 .pill{display:inline-block;border-radius:10px;padding:2px 8px;font-size:11px;font-weight:700}
 .nav3{display:flex;gap:8px;flex-wrap:wrap}
-a{color:#FF6A00}
+a{color:#FF6A00}.calg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;font-size:12px;margin-top:4px}.calg b{font-weight:600;min-height:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:8px;position:relative}.calg b.ev{background:#FF6A0030}.calg b.td{outline:2px solid #FF6A00}.calg u{width:5px;height:5px;border-radius:3px;background:#FF6A00;position:absolute;bottom:3px}
 """
 
 P = {

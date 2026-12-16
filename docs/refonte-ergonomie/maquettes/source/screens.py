@@ -15,9 +15,9 @@ def avatar():
     return '<div class="avatar">LM</div>'
 
 def fabs_top():
-    return (f'<div class="fab" style="top:8px;left:10px">{ic("search", 22)}</div>'
-            f'<div class="fab" style="top:8px;right:10px">{ic("locate", 22)}</div>'
-            f'<div class="fab" style="top:64px;right:10px">{ic("layers", 22)}</div>')
+    return (f'<div class="fab l" style="top:8px;left:10px">{ic("search", 22)}</div>'
+            f'<div class="fab r" style="top:8px;right:10px">{ic("locate", 22)}</div>'
+            f'<div class="fab r" style="top:64px;right:10px">{ic("layers", 22)}</div>')
 
 def week_card():
     return (f'<div class="card"><div class="row"><span class="b">Ma semaine</span><span class="sp"></span><span class="mu">3 / 4 sorties</span></div>'
@@ -28,7 +28,7 @@ def session_card(pro_badge=True):
             f'<div class="b" style="font-size:16px">{D["session"]}</div><div class="mu sm">Parcours conseillé à 6 km · adapté à ta forme</div></div>')
 
 def events_rows(n=3):
-    ev = [('SAM. 19 DÉC.', 'Rando du Garlaban', '42 km · 3 amis y vont'), ('DIM. 10 JANV.', 'Open VTT Pays d’Aix', 'XC · inscriptions ouvertes'), ('SAM. 24 JANV.', 'Enduro des Calanques', 'Enduro · compétition · Pro : dispo team')]
+    ev = [('SAM. 19 DÉC.', 'Rando du Garlaban', '42 km · 3 amis y vont'), ('DIM. 10 JANV.', 'Open VTT Pays d’Aix', 'XC · inscriptions ouvertes'), ('SAM. 23 JANV.', 'Enduro des Calanques', 'Enduro · compétition · Pro : dispo team')]
     return ''.join(f'<div class="card" style="display:flex;gap:10px;align-items:center"><div style="width:58px" class="b sm" ><span style="color:#FF6A00">{d}</span></div><div><div class="b">{t}</div><div class="mu sm">{s}</div></div></div>' for d, t, s in ev[:n])
 
 def gauges():
@@ -47,6 +47,19 @@ def lock_card(title, benefit, free_alt=''):
     return (f'<div class="card gd"><div class="row">{ic("lock", 18, "#D4AF37")}<span class="b">{title}</span><span class="sp"></span>{pro()}</div>'
             f'<div class="sm" style="margin:4px 0">{benefit}</div>{f"<div class=mu>{free_alt}</div>" if free_alt else ""}<div class="btn sec" style="min-height:44px;margin-bottom:0">Voir ce que ça apporte</div></div>')
 
+
+def cal_body(title_extra=''):
+    days = ''.join('<i></i>' for _ in range(1)) + ''.join(
+        f'<b class="{"ev" if d in (12, 19, 26) else ""}{" td" if d == 16 else ""}">{d}{"<u></u>" if d in (12, 19, 26) else ""}</b>' for d in range(1, 32))
+    return (
+        '<div><span class="chip on">Toutes</span><span class="chip">Enduro</span><span class="chip">XC</span><span class="chip">Rando</span><span class="chip">BMX</span></div>'
+        '<div><span class="chip on">Partout</span><span class="chip">Provence-Alpes-Côte d’Azur</span><span class="chip">Occitanie</span></div>'
+        '<div class="card" style="margin:4px 0;padding:8px"><div class="row"><span class="b">Décembre 2026</span><span class="sp"></span>' + ic("back", 22) + ic("chev", 22) + '</div>'
+        '<div class="calg mu"><span>L</span><span>M</span><span>M</span><span>J</span><span>V</span><span>S</span><span>D</span></div><div class="calg">' + days + '</div></div>'
+        '<div class="card or" style="padding:8px 12px"><div class="mu sm">DÉFI DU MOIS</div><div class="b sm">100 km de sentiers verts · 62 % réalisé</div></div>'
+        + lock_card('Dispos de la team et des amis', 'Qui roule samedi, et qui vient aux événements.')
+        + events_rows(1))
+
 def tools_hint(txt):
     return f'<div class="note">{txt}</div>'
 
@@ -64,7 +77,7 @@ def o1_home():
 
 def o1_map():
     body = (mapsvg(route=True) + fabs_top() +
-            f'<div class="fab" style="top:120px;right:10px">{ic("alert", 22, "#F5B800")}</div><div class="fab" style="top:176px;right:10px">{ic("dl", 22)}</div>'
+            f'<div class="fab r" style="top:120px;right:10px">{ic("alert", 22, "#F5B800")}</div><div class="fab r" style="top:176px;right:10px">{ic("dl", 22)}</div>'
             f'<div class="chip" style="position:absolute;top:14px;left:66px;z-index:10;background:#181B1Fee;min-height:32px">Zoom 13 · sentiers affichés</div>'
             f'<div class="sheet" style="bottom:84px;padding-bottom:8px"><div class="row"><span class="b">Boucle du Garlaban</span><span class="sp"></span><span class="mu">24,8 km · 920 m D+</span></div><div class="mu sm">Itinéraire · 3 bleus · 1 rouge</div></div>'
             f'<div class="dock"><div class="btn sec" style="flex:0 0 96px;margin:0">{ic("route", 20)}Itinéraire</div><div class="btn xl" style="flex:1;margin:0">{ic("rec", 24, "#121212", 3)}Rouler</div></div>'
@@ -114,7 +127,7 @@ def o1_team(pro_on):
     return phone(f'<div class="pad">{topbar(ic("back", 22), "Team", pro() if pro_on else "")}{cards}</div>', n1(4))
 
 def o1_calendar():
-    body = f'<div class="pad">{topbar("", "Calendrier")}<div class="seg"><div class="on">Événements</div><div>Mes sorties</div><div>Équipe ' + pro() + '</div></div><div><span class="chip on">Enduro</span><span class="chip">XC</span><span class="chip">Rando</span><span class="chip">&lt; 50 km</span></div>{events_rows()}</div>'
+    body = f'<div class="pad">{topbar("", "Calendrier")}{cal_body()}</div>'
     return phone(body, n1(2))
 
 def o1_settings():
@@ -185,7 +198,7 @@ def o2_team(pro_on):
     return phone(body + '</div>', n2(3))
 
 def o2_calendar():
-    body = f'<div class="pad">{topbar(ic("back", 22), "Explorer › Événements")}<div><span class="chip on">Rando</span><span class="chip">Compétition</span><span class="chip">Défis</span></div>{events_rows()}</div>'
+    body = f'<div class="pad">{topbar(ic("back", 22), "Explorer › Événements")}{cal_body()}</div>'
     return phone(body, n2(0))
 
 def o2_settings():
@@ -246,14 +259,14 @@ def o3_team(pro_on):
     body = (f'<div class="pad">{topbar("", "Équipe", pro() if pro_on else "")}<div class="seg"><div class="on">Team</div><div>Amis</div><div>Fil</div></div>'
             f'<div class="card"><div class="b">{D["team"]}</div><div style="margin-top:6px">{team_members()}</div></div>')
     if pro_on:
-        body += f'<div class="card gd"><div class="row"><span class="b">Prochain objectif</span><span class="sp"></span><span class="mu sm">24 janv.</span></div><div class="sm">Enduro des Calanques · 4 pilotes inscrits</div></div><div class="tiles"><div class="tile">{ic("timer", 22, "#D4AF37")}Pisteur</div><div class="tile">{ic("helmet", 22, "#D4AF37")}Pilote</div><div class="tile">{ic("video", 22, "#D4AF37")}Vidéo</div><div class="tile">{ic("users", 22, "#D4AF37")}Direct</div></div>{sector_table()}'
+        body += f'<div class="card gd"><div class="row"><span class="b">Prochain objectif</span><span class="sp"></span><span class="mu sm">23 janv.</span></div><div class="sm">Enduro des Calanques · 4 pilotes inscrits</div></div><div class="tiles"><div class="tile">{ic("timer", 22, "#D4AF37")}Pisteur</div><div class="tile">{ic("helmet", 22, "#D4AF37")}Pilote</div><div class="tile">{ic("video", 22, "#D4AF37")}Vidéo</div><div class="tile">{ic("users", 22, "#D4AF37")}Direct</div></div>{sector_table()}'
     else:
         body += f'<div class="list">{listrow("chat", "Discussion", "3 nouveaux messages")}{listrow("star", "Inviter quelqu’un", "Par pseudo ou e-mail")}</div>' + lock_card('Pisteur, pilote, vidéo, direct', 'Chronos par secteur, vidéo comparée, suivi en direct.', 'Gratuit : discussion, membres, invitations.')
     return phone(body + '</div>', n3(3))
 
 def o3_calendar():
     seg = '<div class="seg" style="position:absolute;top:8px;left:66px;right:66px;z-index:11;margin:0;background:#181B1Fee"><div>Carte</div><div>Itinéraires</div><div class="on">Événements</div></div>'
-    body = f'<div class="pad" style="padding-top:60px">{seg}<div><span class="chip on">Enduro</span><span class="chip">XC</span><span class="chip">Rando</span><span class="chip">Mes amis ' + pro() + '</span></div>' + events_rows() + '</div>'
+    body = f'<div class="pad" style="padding-top:56px">{seg}' + cal_body() + '</div>'
     return phone(body, n3(1))
 
 def o3_settings():
