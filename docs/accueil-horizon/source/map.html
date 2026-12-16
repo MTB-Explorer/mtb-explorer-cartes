@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="node_modules/maplibre-gl/dist/maplibre-gl.css">
+<style>html,body,#m{margin:0;padding:0;width:100%;height:100%;background:#0C0C0C}</style></head><body><div id="m"></div>
+<script type="module">import * as ml from "./node_modules/maplibre-gl/dist/maplibre-gl.mjs"; window.maplibre=ml.default||ml; window.__go();</script>
+<script>
+const q=new URLSearchParams(location.search);
+const P={lat:+q.get('lat'),lon:+q.get('lon'),z:+q.get('z'),pitch:+q.get('pitch'),b:+q.get('b'),ex:+(q.get('ex')||1.4),trails:q.get('trails')!=='0'};
+window.__go=async()=>{
+ const style=await (await fetch('https://tiles.openfreemap.org/styles/dark')).json();
+ style.sources.dem={type:'raster-dem',tiles:['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png'],tileSize:256,encoding:'terrarium',maxzoom:14,attribution:'Mapzen / OpenStreetMap'};
+ // couches : on cache les libellés lourds, on garde routes/chemins, on ajoute le relief bronze de l'appli
+ const layers=style.layers; const idxFirstRoad=layers.findIndex(l=>/road|transport|highway|path|tunnel|bridge/.test(l.id));
+ const hs={id:'relief',type:'hillshade',source:'dem',paint:{'hillshade-exaggeration':0.55,'hillshade-shadow-color':'#000000','hillshade-highlight-color':'#ffd9a8','hillshade-accent-color':'#1a120c','hillshade-illumination-direction':335,'hillshade-illumination-anchor':'viewport'}};
+ layers.splice(idxFirstRoad>0?idxFirstRoad:3,0,hs);
+ style.terrain={source:'dem',exaggeration:P.ex};
+ window.map=new maplibre.Map({container:'m',style,center:[P.lon,P.lat],zoom:P.z,pitch:P.pitch,bearing:P.b,interactive:false,attributionControl:false,fadeDuration:0,preserveDrawingBuffer:true});
+ map.on('load',()=>{ if(P.trails){
+   const src='openmaptiles';
+   const flt=['all',['==',['get','class'],'path']];
+   const col=['match',['%',['to-number',['coalesce',['id'],0]],7],0,'#2ECC40',1,'#1E90FF',2,'#E8202A',3,'#E8E4DC',4,'#E8E4DC',5,'#1E90FF','#E8E4DC'];
+   map.addLayer({id:'tr-case',type:'line',source:src,'source-layer':'transportation',filter:['in',['get','class'],['literal',['path','track']]],paint:{'line-color':'#0C0C0C','line-width':['interpolate',['linear'],['zoom'],11,1.6,15,4],'line-opacity':0.8}});
+   map.addLayer({id:'tr-line',type:'line',source:src,'source-layer':'transportation',filter:['in',['get','class'],['literal',['path','track']]],paint:{'line-color':col,'line-width':['interpolate',['linear'],['zoom'],11,0.8,15,2.2],'line-opacity':0.92}});
+ }
+  const done=()=>{window.__ready=true};
+  map.once('idle',()=>setTimeout(done,700));
+ });
+};
+</script></body></html>
