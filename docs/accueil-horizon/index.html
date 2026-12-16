@@ -1,0 +1,321 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Étude accueil MTB Explorer : Horizon Bronze</title><meta name="claude:search" content="Rapport illustré en français sur une refonte possible de l’écran principal d’une appli de VTT : comparaison de trois maquettes de téléphone sur le même fond de carte (bronze ou orange, droitier ou gaucher, texte normal ou agrandi), animation d’entrée en quatre images, avantages, inconvénients et décisions à prendre. Écrans sombres, tons bronze et graphite."><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0A0B0D;color:#F4F5F6;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:16px;max-width:1500px;margin:0 auto}
+h1{font-size:25px;margin:4px 0 6px}h2{font-size:19px;margin:30px 0 8px;color:#E8C08A}h3{font-size:15px;margin:0 0 4px;color:#E8C08A}
+p,li{color:#C9CDD2}.lead{max-width:860px;margin:4px 0 10px}ul{margin:6px 0 6px 20px}b{color:#F4F5F6}
+.bar{display:flex;gap:18px;flex-wrap:wrap;align-items:center;background:#15171A;border:1px solid #2A2E33;border-radius:12px;padding:10px 14px;margin:12px 0;position:sticky;top:0;z-index:99}
+.bar label{font-size:13px;color:#9AA1AA}.bar button{background:#23272D;color:#F4F5F6;border:1px solid #343A41;border-radius:20px;padding:8px 14px;font-size:13px;cursor:pointer;min-height:38px}
+.bar button.on{background:#C99A62;color:#1A120C;border-color:#C99A62;font-weight:700}
+.grid{display:flex;gap:22px;overflow-x:auto;padding:8px 2px 16px;align-items:flex-start}.cell{flex:0 0 auto;width:360px}
+.cap{font-size:13px;color:#9AA1AA;margin-top:8px;width:360px}.cap b{color:#E8C08A}.cap ul{margin-left:16px}.cap li{color:#B7BCC2;margin:2px 0}
+.ph{position:relative;width:360px;height:740px;border-radius:30px;border:6px solid #23272D;background:#0C0C0C url(img/fond.jpg) center/cover;overflow:hidden;box-shadow:0 6px 24px #000a;font-size:calc(13px*var(--fs))}
+.t-bronze{--acc:#C99A62;--onacc:#1A120C;--hi:#E8C08A;--sf:rgba(26,18,12,.90);--sf2:#251A11;--bd:#3A2A1B;--tx:#F6ECDF;--mu:#B9A48C;--bar:#140E09;--glow:rgba(201,154,98,.35)}
+.t-orange{--acc:#FF6A00;--onacc:#121212;--hi:#FF9A4D;--sf:rgba(24,27,31,.92);--sf2:#23272D;--bd:#2F343B;--tx:#F4F5F6;--mu:#9AA1AA;--bar:#181B1F;--glow:rgba(255,106,0,.35)}
+.ph{--fs:1;color:var(--tx)}.ph.xl{--fs:1.3}
+.sb{position:absolute;top:0;left:0;right:0;height:28px;display:flex;justify-content:space-between;align-items:center;padding:0 18px;font-size:11px;color:#fff;text-shadow:0 1px 3px #000;z-index:40}
+.ov{position:absolute;z-index:10}
+.row{position:absolute;left:10px;right:10px;display:flex;justify-content:space-between;align-items:flex-start;gap:8px;pointer-events:none;z-index:10}.lefty .row{flex-direction:row-reverse}.lefty .fl{left:auto!important;right:10px}
+.col{display:flex;flex-direction:column;gap:8px;align-items:center}
+.btn{width:48px;height:48px;border-radius:24px;background:var(--sf);border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;color:var(--tx);box-shadow:0 2px 8px #0008;flex:0 0 auto}
+.btn.on{background:var(--acc);color:var(--onacc);border-color:var(--acc)}.btn.txt{font-weight:800;font-size:calc(14px*var(--fs))}
+.cap3{width:48px;border-radius:24px;background:var(--sf);border:1px solid var(--bd);display:flex;flex-direction:column;box-shadow:0 2px 8px #0008}
+.cap3 div{height:48px;display:flex;align-items:center;justify-content:center;color:var(--tx)}.cap3 div+div{border-top:1px solid var(--bd)}.cap3 .txt{font-weight:800;font-size:calc(14px*var(--fs))}
+.search{flex:1;min-width:0;height:48px;border-radius:24px;background:var(--sf);border:1px solid var(--bd);display:flex;align-items:center;gap:9px;padding:0 15px;color:var(--mu);font-size:calc(14px*var(--fs));box-shadow:0 2px 8px #0008;white-space:nowrap;overflow:hidden}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 13px;border-radius:18px;background:var(--sf);border:1px solid var(--bd);color:var(--tx);font-size:calc(12.5px*var(--fs));box-shadow:0 2px 6px #0007;white-space:nowrap}
+.chip b{color:var(--hi);font-weight:700}.chip.ac{border-color:var(--acc)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.pill{display:flex;align-items:center;gap:7px;min-height:52px;padding:0 18px;border-radius:26px;font-weight:800;font-size:calc(15px*var(--fs));box-shadow:0 3px 10px #0009;white-space:nowrap}
+.pill.fill{background:var(--acc);color:var(--onacc)}.pill.out{background:var(--sf);color:var(--hi);border:1.5px solid var(--acc)}.pill.red{background:#E8202A;color:#fff}
+.dock.small .pill{padding:0 12px;font-size:calc(14px*var(--fs))}.zoom{background:var(--sf);border:1px solid var(--bd);border-radius:8px;padding:3px 8px;font-size:11px;color:var(--tx)}
+.dock{position:absolute;left:10px;right:10px;display:flex;align-items:flex-end;justify-content:space-between;gap:8px;z-index:12}.lefty .dock{flex-direction:row-reverse}
+.nav{position:absolute;left:0;right:0;bottom:16px;height:62px;display:flex;background:var(--bar);border-top:1px solid var(--bd);z-index:30}
+.nav div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:calc(10.5px*var(--fs));color:var(--mu);min-height:56px}
+.nav div.on{color:var(--acc);font-weight:700}
+.nav .ride{color:var(--acc);font-weight:800;position:relative}.nav .ride i{width:58px;height:58px;border-radius:50%;margin-top:-22px;background:var(--acc);display:flex;align-items:center;justify-content:center;color:var(--onacc);box-shadow:0 3px 10px #000b;border:3px solid var(--bar)}
+.nav .ride.med i{background:#0E0A06 center/cover;border:2.5px solid var(--acc);box-shadow:0 0 0 3px var(--bar),0 0 14px var(--glow),0 3px 10px #000b;overflow:hidden;position:relative}
+.nav .ride.med i img{position:absolute;width:76px;left:-13px;top:-13px}
+.nav .ride.act i{animation:p 2.2s ease-out infinite}
+@keyframes p{0%{box-shadow:0 0 0 3px var(--bar),0 0 0 3px var(--glow)}100%{box-shadow:0 0 0 3px var(--bar),0 0 0 16px transparent}}
+.gest{position:absolute;left:0;right:0;bottom:0;height:16px;background:var(--bar);display:flex;justify-content:center;align-items:center;z-index:30}.gest i{width:110px;height:4px;border-radius:2px;background:#5a6068}
+.hero{position:absolute;left:50%;transform:translateX(-50%);width:262px;bottom:76px;z-index:11;pointer-events:none;filter:drop-shadow(0 6px 10px #000c)}
+.tray{position:absolute;left:0;right:0;bottom:78px;height:92px;z-index:9;background:linear-gradient(to top,var(--sf) 0,var(--sf) 45%,transparent 100%)}
+.hz{position:absolute;left:10px;right:10px;height:2px;background:linear-gradient(90deg,transparent,var(--acc),transparent);opacity:.8}
+.tag{position:absolute;z-index:50;background:#1d4ed8;color:#fff;border-radius:9px;font-size:10px;font-weight:800;padding:1px 6px;box-shadow:0 1px 4px #000a}
+.me{width:14px;height:14px;border-radius:7px;background:#1E90FF;border:2.5px solid #fff;box-shadow:0 0 0 8px rgba(30,144,255,.28);position:absolute;z-index:6}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin:10px 0}td,th{border:1px solid #2A2E33;padding:7px 9px;text-align:left;vertical-align:top;color:#C9CDD2}th{background:#15171A;color:#E8C08A}
+.sw{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:5px;border:1px solid #fff3}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:900px){.two{grid-template-columns:1fr}}
+.card{background:#15171A;border:1px solid #2A2E33;border-radius:12px;padding:12px 14px}
+.story{display:flex;gap:14px;overflow-x:auto;padding:6px 0 12px}.story .f{flex:0 0 auto;width:174px}.story img{width:174px;height:364px;object-fit:cover;border-radius:16px;border:3px solid #23272D;display:block}.story .f div{font-size:12.5px;color:#B7BCC2;margin-top:5px}
+.story .f.u{position:relative}.story .u .ui{position:absolute;inset:0;border-radius:16px;overflow:hidden;pointer-events:none}
+.note{background:#C99A6214;border:1px dashed #C99A62;border-radius:10px;padding:8px 11px;color:#E8C08A;font-size:13px;margin:10px 0}
+a{color:#E8C08A}
+.rep table{display:block;overflow-x:auto}.rep h1{margin-top:0}</style></head><body><div class="rep"><h1>Écran d'accueil « Horizon Bronze » : étude de Claude</h1>
+<p><em>16 décembre 2026 · étude seulement : l'appli n'a pas été modifiée, rien n'est fusionné ni publié.</em></p>
+<h2>1. Le résumé en 30 secondes</h2>
+<ul>
+<li><strong>Ma recommandation : la maquette B « Horizon ».</strong> La montagne devient le bouton <strong>Rouler</strong> (une médaille dans la barre du bas), la recherche devient une vraie barre, « Me localiser » descend sous le pouce, et trois boutons qui faisaient doublon disparaissent (<strong>Enregistrer</strong>, la <strong>montagne « Menu »</strong>, <strong>Tutoriel</strong>). On passe de <strong>11 éléments flottants à 8</strong> sans rien perdre.</li>
+<li><strong>Le bronze : oui, mais en réglage, pas imposé.</strong> Le bronze exact de l'appli est <strong>#C99A62</strong> (sombre) et <strong>#8A5E34</strong> (clair). Le thème bronze existe déjà depuis le 07/12. Je propose « Horizon Bronze » comme préréglage et comme choix par défaut des <strong>nouveaux</strong> comptes seulement, jamais appliqué de force à ceux qui ont déjà choisi leurs couleurs.</li>
+<li><strong>Ma montagne</strong> : un vrai relief alpin (données d'altitude ouvertes déjà utilisées par l'appli), rendu une fois en 3D avec une lumière chaude, puis enregistré comme <strong>image de 13 Ko</strong> : zéro calcul sur le téléphone. La montagne actuelle du bouton Menu est une image de 104 × 43 pixels, donc floue sur les écrans récents.</li>
+<li><strong>L'animation d'entrée</strong> est <strong>déjà</strong> interruptible, désactivable et compatible avec « réduire les animations ». Ce que je change : la durée (<strong>8,5 s → 4,2 s</strong>), plus d'écran photo à attendre, et une vraie carte utilisable dès la première image.</li>
+<li><strong>Ce que je ne peux pas affirmer</strong> : l'effet réel sur la batterie et la fluidité d'un vrai téléphone. Rien n'est annoncé sans mesure ; le protocole de mesure est au §9.</li>
+</ul>
+<h2>2. Ce que j'ai constaté sur l'écran actuel (code du 16/12)</h2>
+<ul>
+<li><strong>11 éléments flottants</strong> sur la carte avant même la barre du bas : ☰, loupe, localiser, 3D, 3 pastilles (Tutoriel, Aujourd'hui, Pistes pour mon niveau), indicateur de zoom, Itinéraire, montagne « Menu », Enregistrer.</li>
+<li><strong>Doublons</strong> : « Enregistrer » et « Rouler » démarrent la même sortie. La montagne « Menu » ouvre Coach, Team, Bien-être, Actualités, Amis et Publier, tous déjà accessibles par <strong>Équipe</strong> et <strong>Moi</strong> depuis Cap Terrain. Trois entrées pour préparer un trajet : Itinéraire, Pistes pour mon niveau, « Suivre un itinéraire » dans Rouler.</li>
+<li><strong>Animation d'entrée</strong> : 8,5 s de vol (5 images clés avec nuages) après un écran photo ; réglage « Animation d'entrée » existant ; « Réduire les animations » la coupe ; un toucher la passe.</li>
+<li><strong>Mode gaucher, boutons de 48/56 px</strong> (gants) et textes agrandis : déjà gérés par le lot 0 ; toute nouvelle disposition doit les respecter.</li>
+</ul>
+<h2>3. L'avis de ChatGPT et le mien, point par point</h2>
+<table>
+<thead>
+<tr>
+<th>Sujet</th>
+<th>ChatGPT</th>
+<th>Moi</th>
+<th>Pourquoi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Identité graphite + bronze + sable</td>
+<td>Adopter</td>
+<td><strong>D'accord</strong></td>
+<td>Le logo MTBE est déjà bronze, le thème bronze existe. Contrastes calculés : texte sable sur fond 16,9:1 ; bronze sur fond 7,8:1 ; texte sur bronze 7,3:1 (norme la plus stricte = 7).</td>
+</tr>
+<tr>
+<td>Bronze sur les commandes principales</td>
+<td>Partout</td>
+<td><strong>Réservé</strong> : plein bronze = Rouler + élément actif</td>
+<td>Sur la carte, le bronze est <strong>déjà un signal</strong> (lueur des sentiers populaires, liseré du pied des massifs, anneau du dernier point). Si chaque bouton est bronze, ce signal se noie.</td>
+</tr>
+<tr>
+<td>Couleurs de difficulté et d'alerte</td>
+<td>Ne pas toucher</td>
+<td><strong>D'accord</strong></td>
+<td>Bronze ≠ jaune (écart de couleur 46), ≠ point GPS orange (43), ≠ rouge (64). Les dangers restent rouges.</td>
+</tr>
+<tr>
+<td>Effets métalliques satinés, surfaces transparentes</td>
+<td>Oui, discrets</td>
+<td><strong>Transparence oui, flou et dégradés non</strong></td>
+<td>Le flou et les dégradés demandent des modules natifs absents de l'appli (compilation Play au lieu d'une mise à jour instantanée) et coûtent du GPU sur la carte. Un liseré clair de 1 px en haut des boutons suffit pour le « satin » ; la transparence simple existe déjà (<code>overlay</code>).</td>
+</tr>
+<tr>
+<td>Montagne 3D réaliste, précalculée</td>
+<td>Oui</td>
+<td><strong>D'accord sur le principe</strong></td>
+<td>Image fixe = aucun GPU en continu. Je change la résolution et l'usage (voir §6).</td>
+</tr>
+<tr>
+<td>Montagne liée au bouton Rouler</td>
+<td>À étudier</td>
+<td><strong>Oui, c'est le cœur de ma proposition</strong></td>
+<td>Une seule action principale, une seule image de marque. En médaille de 58 px, pas en grande scène (la maquette C le montre : beau mais il cache ~130 px de carte).</td>
+</tr>
+<tr>
+<td>Animation en 3 phases</td>
+<td>Oui, courte</td>
+<td><strong>D'accord, plus courte</strong></td>
+<td>Voir §7.</td>
+</tr>
+<tr>
+<td>Widgets, bandeaux rétractables, gaucher, gants, plein soleil, texte agrandi</td>
+<td>Conserver</td>
+<td><strong>D'accord</strong></td>
+<td>Tout est conservé et testé dans les maquettes (boutons Main et Texte).</td>
+</tr>
+<tr>
+<td>Itinéraire / Enregistrer / montagne centrale</td>
+<td>À repenser</td>
+<td><strong>Enregistrer disparaît, la montagne devient Rouler, Itinéraire reste</strong></td>
+<td>Plus de doublon avec Rouler.</td>
+</tr>
+</tbody>
+</table>
+<p>Je n'ai lu que le texte de ChatGPT, pas ses maquettes éventuelles : là où il ne tranche pas (durée de l'animation, taille de la montagne), je donne mon choix et la raison.</p>
+<h2>4. Ma vision de l'accueil : « une carte calme, un seul geste évident »</h2>
+<ol>
+<li><strong>Une action principale par écran</strong> : Rouler, la médaille bronze au centre de la barre.</li>
+<li><strong>Le bronze veut dire « important »</strong> : action principale et sélection. Le reste reste graphite et sable.</li>
+<li><strong>Sous le pouce</strong> : Me localiser, Itinéraire, Rouler en bas ; la recherche en haut, large et lisible.</li>
+<li><strong>Un nouveau comprend sans explication</strong> : mots courants, icône + mot, barre de recherche qui dit ce qu'elle fait.</li>
+<li><strong>Tout ce qui est rare est replié</strong> (Couches, filtres, aide), jamais supprimé.</li>
+</ol>
+<p>Palette <strong>Horizon Bronze</strong> (tirée du thème existant, rien d'inventé) : fond #0E0A06 · surface #1A120C · bord #3A2A1B · texte sable #F6ECDF · texte discret #B9A48C · <strong>bronze #C99A62</strong> · bronze clair #E8C08A (détails) · texte sur bronze #1A120C. Sur fond clair : bronze profond #8A5E34 (5,6:1 sur blanc).</p><h2 id="maquettes">Les maquettes (mêmes dimensions, même fond de carte)</h2><p>Boutons ci-dessous : change la <b>couleur</b> (bronze ou orange actuel), la <b>main</b> (gaucher) et la <b>taille du texte</b> : toutes les maquettes suivent. Fais défiler vers la droite.</p><div class="bar"><label>Couleur :</label><button data-t="t-bronze" class="on">Bronze Horizon</button><button data-t="t-orange">Orange actuel</button><label>Main :</label><button data-h="d" class="on">Droite</button><button data-h="g">Gauche</button><label>Texte :</label><button data-x="n" class="on">Normal</button><button data-x="xl">Très grand</button></div><div class="grid"><div class="cell"><h3>0 · Actuel (publié 16/12)</h3><div class="cap" style="margin:0 0 8px">Orange + graphite. Même fond de carte.</div><div class="ph t-orange"><div class="sb"><span>9:41</span><span>◔ ▮▮▮ 82 %</span></div><div class="ov" style="left:10px;top:36px"><div class="btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg></div></div>
+<div class="ov" style="right:10px;top:36px;display:flex;gap:8px"><div class="btn"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="M21 21l-5-5"/></svg></div><div class="btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/><path d="M12 2v3"/><path d="M12 19v3"/><path d="M2 12h3"/><path d="M19 12h3"/></svg></div></div>
+<div class="ov" style="right:10px;top:90px"><div class="btn txt">3D</div></div>
+<div class="ov chips fl" style="left:10px;top:92px;width:230px"><span class="chip">Tutoriel</span><span class="chip">Aujourd’hui</span><span class="chip">Pistes pour mon niveau</span></div>
+<div class="ov zoom" style="left:10px;bottom:150px">z 13,8</div>
+<div class="dock small" style="bottom:90px"><div class="pill fill"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M8 17h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></svg>Itinéraire</div>
+<div style="width:70px;text-align:center;margin-bottom:-2px"><img src="img/hub-actuel.png" width="70" height="29" alt=""><div style="font-size:11px;font-weight:700;margin-top:2px">Menu</div></div>
+<div class="pill red"><svg width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6" fill="#fff"/></svg>Enregistrer</div></div><div class="nav"><div class="on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14"/><path d="M15 6v14"/></svg><span>Carte</span></div><div class=""><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v14H4z"/><path d="M4 10h16"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><span>Calendrier</span></div><div class="ride"><i><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg></i><span>Rouler</span></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M17 11a2.5 2.5 0 1 0 0-5"/><path d="M21 19c0-2-1.5-3.6-4-4"/></svg><span>Équipe</span></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Moi</span></div></div><div class="gest"><i></i></div><div class="me" style="left:172px;top:420px"></div></div><div class="cap"><ul><li>« Enregistrer » ET « Rouler » : deux boutons pour la même action</li><li>Montagne « Menu » : ouvre Coach, Team… déjà dans Équipe / Moi</li><li>11 éléments flottants avant la barre du bas</li></ul></div></div><div class="cell"><h3>A · Bronze sobre</h3><div class="cap" style="margin:0 0 8px">Le même écran, nettoyé et passé en bronze.</div><div class="ph t-bronze"><div class="sb"><span>9:41</span><span>◔ ▮▮▮ 82 %</span></div><div class="row" style="top:36px"><div class="col" style="align-items:flex-start"><div class="btn" style="pointer-events:auto"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div></div>
+<div class="col"><div class="cap3"><div><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="M21 21l-5-5"/></svg></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/><path d="M12 2v3"/><path d="M12 19v3"/><path d="M2 12h3"/><path d="M19 12h3"/></svg></div><div class="txt">3D</div></div></div></div>
+<div class="ov chips fl" style="left:10px;top:92px;width:240px"><span class="chip ac"><b>Aujourd’hui</b> · 1 sortie, 24,8 km <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M8 17h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></svg>Pistes pour mon niveau</span></div>
+<div class="ov zoom" style="left:10px;bottom:150px">z 13,8</div>
+<div class="dock" style="bottom:90px"><div class="pill out"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M8 17h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></svg>Itinéraire</div></div><div class="nav"><div class="on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14"/><path d="M15 6v14"/></svg><span>Carte</span></div><div class=""><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v14H4z"/><path d="M4 10h16"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><span>Calendrier</span></div><div class="ride"><i><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg></i><span>Rouler</span></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M17 11a2.5 2.5 0 1 0 0-5"/><path d="M21 19c0-2-1.5-3.6-4-4"/></svg><span>Équipe</span></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Moi</span></div></div><div class="gest"><i></i></div><div class="me" style="left:172px;top:420px"></div></div><div class="cap"><ul><li>Retire Enregistrer, la montagne-menu et « Tutoriel »</li><li>Recherche · Me localiser · 3D réunis en une capsule</li><li>Itinéraire en contour : le plein bronze est réservé à Rouler</li></ul></div></div><div class="cell"><h3>B · Horizon (recommandée)</h3><div class="cap" style="margin:0 0 8px">La montagne devient le bouton Rouler.</div><div class="ph t-bronze"><div class="sb"><span>9:41</span><span>◔ ▮▮▮ 82 %</span></div><div class="row" style="top:36px"><div class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="M21 21l-5-5"/></svg><span>Chercher un lieu, une piste…</span></div><div class="btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div></div>
+<div class="row" style="top:92px;justify-content:space-between"><div style="flex:1"><span class="chip ac"><b>Aujourd’hui</b> · 1 sortie, 24,8 km <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></div><div class="col"><div class="btn txt">3D</div><div class="btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10"/><path d="M18 7h2"/><path d="M4 17h2"/><path d="M10 17h10"/><path d="M14 5v4"/><path d="M8 15v4"/></svg></div></div></div>
+<div class="ov zoom" style="left:10px;bottom:150px">z 13,8</div>
+<div class="dock" style="bottom:90px"><div class="pill out"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M8 17h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></svg>Itinéraire</div><div class="btn" style="width:56px;height:56px;border-radius:28px;color:var(--hi)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/><path d="M12 2v3"/><path d="M12 19v3"/><path d="M2 12h3"/><path d="M19 12h3"/></svg></div></div><div class="nav"><div class="on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14"/><path d="M15 6v14"/></svg><span>Carte</span></div><div class=""><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v14H4z"/><path d="M4 10h16"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><span>Calendrier</span></div><div class="ride med "><i><img src="img/medaille.webp" alt=""></i><span>Rouler</span></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M17 11a2.5 2.5 0 1 0 0-5"/><path d="M21 19c0-2-1.5-3.6-4-4"/></svg><span>Équipe</span></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Moi</span></div></div><div class="gest"><i></i></div><div class="me" style="left:172px;top:420px"></div></div><div class="cap"><ul><li>Barre de recherche visible : un nouveau comprend sans deviner</li><li>« Me localiser » en bas, sous le pouce ; couches et filtres à portée</li><li>Médaille montagne = Rouler ; chrono pendant la sortie</li></ul></div></div><div class="cell"><h3>B · pendant la sortie</h3><div class="cap" style="margin:0 0 8px">Même écran, sortie en cours.</div><div class="ph t-bronze"><div class="sb"><span>9:41</span><span>◔ ▮▮▮ 82 %</span></div><div class="row" style="top:36px"><div class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="M21 21l-5-5"/></svg><span>Chercher un lieu, une piste…</span></div><div class="btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div></div>
+<div class="row" style="top:92px;justify-content:space-between"><div style="flex:1"><span class="chip ac"><b>En cours</b> · 12:41 · 4,2 km <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></div><div class="col"><div class="btn txt">3D</div><div class="btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10"/><path d="M18 7h2"/><path d="M4 17h2"/><path d="M10 17h10"/><path d="M14 5v4"/><path d="M8 15v4"/></svg></div></div></div>
+<div class="ov zoom" style="left:10px;bottom:150px">z 13,8</div>
+<div class="dock" style="bottom:90px"><div class="pill out"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M8 17h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></svg>Itinéraire</div><div class="btn" style="width:56px;height:56px;border-radius:28px;color:var(--hi)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/><path d="M12 2v3"/><path d="M12 19v3"/><path d="M2 12h3"/><path d="M19 12h3"/></svg></div></div><div class="nav"><div class="on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14"/><path d="M15 6v14"/></svg><span>Carte</span></div><div class=""><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v14H4z"/><path d="M4 10h16"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><span>Calendrier</span></div><div class="ride med act"><i><img src="img/medaille.webp" alt=""></i><span>12:41</span></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M17 11a2.5 2.5 0 1 0 0-5"/><path d="M21 19c0-2-1.5-3.6-4-4"/></svg><span>Équipe</span></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Moi</span></div></div><div class="gest"><i></i></div><div class="me" style="left:172px;top:420px"></div></div><div class="cap"><ul><li>La médaille devient « 12:41 » : un seul bouton pour rouvrir la sortie</li><li>Rien d’autre ne bouge : mêmes boutons, mêmes places</li></ul></div></div><div class="cell"><h3>C · Sommet (immersion)</h3><div class="cap" style="margin:0 0 8px">La montagne en grand, derrière la barre.</div><div class="ph t-bronze"><div class="sb"><span>9:41</span><span>◔ ▮▮▮ 82 %</span></div><div class="row" style="top:36px"><div class="btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><div class="col"><div class="btn"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/><path d="M21 21l-5-5"/></svg></div><div class="btn txt">3D</div></div></div>
+<div class="ov chips fl" style="left:10px;top:92px;width:230px"><span class="chip ac"><b>Aujourd’hui</b> · 1 sortie, 24,8 km <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span></div>
+<div class="tray"></div>
+<img class="hero" src="img/montagne-horizon.webp" alt="">
+<div class="dock" style="bottom:90px"><div class="pill out"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M18 9a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/><path d="M8 17h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></svg>Itinéraire</div><div class="btn" style="width:52px;height:52px;border-radius:26px;color:var(--hi)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/><path d="M12 2v3"/><path d="M12 19v3"/><path d="M2 12h3"/><path d="M19 12h3"/></svg></div></div>
+<div class="ov zoom" style="left:10px;bottom:150px">z 13,8</div><div class="nav" style="background:linear-gradient(to top,var(--bar) 55%,rgba(20,14,9,.0))"><div class="on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14"/><path d="M15 6v14"/></svg><span>Carte</span></div><div class=""><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v14H4z"/><path d="M4 10h16"/><path d="M8 3v4"/><path d="M16 3v4"/></svg><span>Calendrier</span></div><div class="ride"><i><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg></i><span>Rouler</span></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M17 11a2.5 2.5 0 1 0 0-5"/><path d="M21 19c0-2-1.5-3.6-4-4"/></svg><span>Équipe</span></div><div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Moi</span></div></div><div class="gest"><i></i></div><div class="me" style="left:172px;top:420px"></div></div><div class="cap"><ul><li>Effet « waouh » maximal, proche de l’idée de ChatGPT</li><li>Cache ~130 px de carte, là où l’on lit le plus</li><li>Plus fragile en gants, texte agrandi, plein soleil</li></ul></div></div></div><h3 style="margin-top:14px">Animation d’entrée proposée (4,2 s) : 4 images clés sur le vrai moteur de carte</h3><div class="story"><div class="f"><img src="img/anim1.jpg" alt=""><div><b>0 – 1,2 s · Découverte</b><br>On part déjà sur la vraie carte (plus d’écran photo à attendre) : vue rasante du relief autour de toi.</div></div><div class="f"><img src="img/anim2.jpg" alt=""><div><b>1,2 – 2,6 s · Prise de hauteur</b><br>La caméra monte et tourne de 40° : on voit le massif prendre forme.</div></div><div class="f"><img src="img/anim3.jpg" alt=""><div><b>2,6 – 3,6 s · Vue d’ensemble</b><br>Point haut du vol (pas de nuages à dessiner : coût GPU en moins).</div></div><div class="f"><img src="img/anim4.jpg" alt=""><div><b>3,6 – 4,2 s · Ta carte</b><br>Elle se pose sur TA position, vue normale. Les boutons apparaissent un à un (0,1 s d’écart), la médaille Rouler s’allume une fois. Interactif dès la 1re image.</div></div></div><h2>5. Organisation des boutons (sans doublon avec Rouler)</h2>
+<table>
+<thead>
+<tr>
+<th>Zone</th>
+<th>Contenu</th>
+<th>Remarque</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Haut</td>
+<td><strong>Barre de recherche</strong> large + <strong>Couches</strong> (Fond, Lieux, Couleurs, Affichage, Hors ligne)</td>
+<td>Remplace ☰ et la loupe ; mêmes écrans qu'aujourd'hui</td>
+</tr>
+<tr>
+<td>Sous la recherche</td>
+<td>Bandeau <strong>Aujourd'hui</strong> rétractable (chevron)</td>
+<td>Auto / Replié / Masqué existent déjà</td>
+</tr>
+<tr>
+<td>Côté du pouce</td>
+<td><strong>3D</strong> et <strong>Filtres</strong> (raccourci vers « Lieux à afficher »)</td>
+<td>Miroir en mode gaucher. « Filtres » est un petit ajout, à valider</td>
+</tr>
+<tr>
+<td>Bas de carte</td>
+<td><strong>Itinéraire</strong> (en contour) à un bord, <strong>Me localiser</strong> (grand) à l'autre</td>
+<td>Le plein bronze est gardé pour Rouler</td>
+</tr>
+<tr>
+<td>Barre du bas</td>
+<td>Carte · Calendrier · <strong>Rouler (médaille montagne)</strong> · Équipe · Moi</td>
+<td>Pendant la sortie : la médaille affiche le chrono et revient à la sortie</td>
+</tr>
+<tr>
+<td>Retirés</td>
+<td>Enregistrer, montagne « Menu », Tutoriel</td>
+<td>Enregistrer = Rouler ; Menu = Équipe/Moi (Publier = Équipe › Fil) ; Tutoriel → Aide dans Moi › Réglages</td>
+</tr>
+</tbody>
+</table>
+<h2>6. Ma montagne 3D</h2>
+<ul>
+<li><strong>Relief réel</strong> des Alpes (Oisans), tiré des données d'altitude déjà utilisées par l'appli, modelé en 3D une seule fois hors de l'appli, éclairé comme le relief de la carte (lumière chaude #FFD9A8), avec ombres douces, roche, végétation, neige en haut, et un <strong>sentier bronze</strong> qui monte au sommet. Le bas se fond dans le fond : <strong>aucun cadre</strong>.</li>
+<li><strong>Poids</strong> : 13 Ko (version large 560 × 280) et 5 Ko (médaille 200 × 200), contre 2 Ko aujourd'hui. Aucune dépendance, aucun GPU en continu, compatible mise à jour instantanée.</li>
+<li>J'ai essayé le Ventoux, Sainte-Victoire, le Mont Blanc et l'Oisans : l'Oisans donne la silhouette la plus lisible en petit. <strong>Choix de seb</strong> : un massif générique (cette image) ou, plus tard, <strong>une image par massif</strong> découvert (même méthode, ~5 Ko chacune).</li>
+</ul>
+<h2>7. Animation d'entrée proposée (4,2 s)</h2>
+<table>
+<thead>
+<tr>
+<th>Temps</th>
+<th>Phase</th>
+<th>Ce qui se passe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 – 1,2 s</td>
+<td>Découverte</td>
+<td>Vue rasante du relief sur la vraie carte, dès la première image (plus d'écran photo)</td>
+</tr>
+<tr>
+<td>1,2 – 2,6 s</td>
+<td>Prise de hauteur</td>
+<td>La caméra monte et tourne de 40°</td>
+</tr>
+<tr>
+<td>2,6 – 3,6 s</td>
+<td>Vue d'ensemble</td>
+<td>Point haut, sans nuages à dessiner</td>
+</tr>
+<tr>
+<td>3,6 – 4,2 s</td>
+<td>Ta carte</td>
+<td>Atterrissage sur <strong>ta position</strong>, boutons qui apparaissent un à un, médaille qui s'allume une fois</td>
+</tr>
+</tbody>
+</table>
+<p>Règles : <strong>un toucher passe l'animation à tout moment</strong> ; la carte répond dès la première image ; coupée par « Réduire les animations » et par l'option existante ; jouée seulement au démarrage à froid, jamais pendant une sortie. Trois choix proposés dans Réglages : <strong>Courte (défaut), Complète</strong> (la version actuelle avec rotation 360° autour de ta position, que seb avait demandée le 08/12), <strong>Aucune</strong>. Si la carte met plus de 2,5 s à charger, on saute directement à la fin.</p>
+<h2>8. Contraintes Android et iPhone</h2>
+<ul>
+<li><strong>Android</strong> : toute la nouvelle interface se fait en JavaScript et en images : <strong>mise à jour instantanée possible</strong>, sans compilation Play. Pas de flou ni de dégradé natif (modules absents). Les boutons au-dessus de la carte (WebView) restent peu transparents (≈ 90 %) pour limiter le travail de composition.</li>
+<li><strong>iPhone (version web)</strong> : Safari accepte le WebP ; zones sûres haut et bas à respecter (encoche, barre d'accueil) ; pas de vibration ; l'option « réduire les animations » du système devrait être lue par la page (à vérifier sur un iPhone réel). Le flou existerait en web mais ne serait pas identique à Android : je l'écarte aussi.</li>
+<li><strong>Accessibilité conservée</strong> : mode gaucher (colonne de boutons et boutons du bas inversés), gants (48/56 px minimum), texte agrandi (la barre de recherche tronque son texte, les pastilles passent à la ligne), plein soleil (palette blanche existante ; l'anneau de la médaille reste visible), couleurs de difficulté et d'alerte inchangées.</li>
+<li><strong>Médaille Rouler</strong> : l'image est décorative ; le bouton garde le nom « Rouler » lu par TalkBack/VoiceOver.</li>
+</ul>
+<h2>9. Performances et batterie : ce qui est sûr et ce qui ne l'est pas</h2>
+<p><strong>Sûr (compté)</strong> : images ajoutées +16 Ko ; plus aucune montagne étirée à 2,2× ; 11 → 8 éléments flottants ; animation d'entrée divisée par 2 en durée (donc environ moitié moins de temps de rendu 3D incliné au démarrage, calcul sur la durée, pas sur l'énergie) ; pas de nuages à dessiner.</p>
+<p><strong>Non mesuré (à ne pas annoncer)</strong> : gain ou perte de batterie, fluidité sur téléphone d'entrée de gamme. Un point d'attention : la <strong>pulsation de la médaille pendant la sortie</strong> est une animation continue. Je propose <strong>3 pulsations puis fixe</strong> tant que la mesure n'a pas prouvé qu'elle est négligeable.</p>
+<p><strong>Protocole de mesure</strong> (1 h pour seb, sur son téléphone) : 3 démarrages à froid chronométrés (lancement → carte utilisable), ancienne et nouvelle version, même téléphone chargé à 100 % ; puis 30 min de sortie avec chaque version et comparaison du pourcentage de batterie. iPhone : même test sur la version web.</p>
+<h2>10. Avantages et inconvénients</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>A · Bronze sobre</th>
+<th><strong>B · Horizon (reco)</strong></th>
+<th>C · Sommet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Idée</td>
+<td>Même écran nettoyé, passé en bronze</td>
+<td>La montagne devient Rouler ; recherche visible</td>
+<td>Grande montagne derrière la barre</td>
+</tr>
+<tr>
+<td>Plus</td>
+<td>Très peu de risque ; réalisable vite</td>
+<td>Un seul bouton Rouler, reconnaissable ; recherche claire ; pouce</td>
+<td>Effet de marque maximal</td>
+</tr>
+<tr>
+<td>Moins</td>
+<td>Pas de signature « montagne » sur la carte ; recherche toujours une loupe</td>
+<td>Un nouveau comprend-il que la médaille est Rouler ? → mot « Rouler » dessous + test à 5</td>
+<td>Cache ~130 px de carte ; difficile en gants, texte agrandi, plein soleil ; plus lourd à maintenir</td>
+</tr>
+<tr>
+<td>Effort (estimation, sans engagement)</td>
+<td>1–2 jours</td>
+<td>3–4 jours</td>
+<td>4–6 jours + tests de lisibilité</td>
+</tr>
+<tr>
+<td>Risque batterie</td>
+<td>Nul</td>
+<td>Faible (médaille)</td>
+<td>Faible à moyen (grande image)</td>
+</tr>
+</tbody>
+</table>
+<h2>11. Décisions à prendre (avec ma recommandation)</h2>
+<ol>
+<li><strong>Disposition</strong> : <strong>B</strong> (ou A si tu veux le minimum).</li>
+<li><strong>Bronze</strong> : préréglage « Horizon Bronze » + défaut des <strong>nouveaux</strong> comptes seulement. Les comptes existants gardent leur choix.</li>
+<li><strong>Montagne</strong> : image générique Oisans (ci-dessus), une image par massif plus tard.</li>
+<li><strong>Animation</strong> : Courte par défaut, Complète en option, Aucune.</li>
+<li><strong>Retraits</strong> : Enregistrer, montagne « Menu », Tutoriel (déplacé dans Aide).</li>
+<li><strong>Bouton Filtres</strong> : OK / pas OK.</li>
+<li><strong>Pulsation</strong> de la médaille : 3 fois puis fixe, jusqu'à mesure.</li>
+<li><strong>Test de compréhension à 5 personnes</strong> avant toute mise en route : « où démarres-tu une sortie ? ».</li>
+</ol>
+<h2>12. Garde-fous respectés</h2>
+<p>Aucune modification de l'appli, du moteur GPS, des abonnements ni des données utilisateur ; aucune fusion ni publication ; aucun outil payant (rendu 3D fait localement avec Three.js et MapLibre, données ouvertes). Maquettes : fond de carte réel (© contributeurs OpenStreetMap, OpenFreeMap, OpenMapTiles ; relief Mapzen/AWS Terrain Tiles), <strong>couleurs de difficulté des sentiers fictives</strong>, sortie du jour fictive. Dépôt public : aucune donnée commerciale privée.</p></div><script>
+const $=s=>[...document.querySelectorAll(s)];
+function setT(t){$('.ph').forEach(p=>{p.classList.remove('t-bronze','t-orange');p.classList.add(t)});$('[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===t))}
+function setH(l){$('.ph').forEach(p=>p.classList.toggle('lefty',l));$('[data-h]').forEach(b=>b.classList.toggle('on',(b.dataset.h==='g')===l))}
+function setX(x){$('.ph').forEach(p=>p.classList.toggle('xl',x));$('[data-x]').forEach(b=>b.classList.toggle('on',(b.dataset.x==='xl')===x))}
+$('[data-t]').forEach(b=>b.onclick=()=>setT(b.dataset.t));$('[data-h]').forEach(b=>b.onclick=()=>setH(b.dataset.h==='g'));$('[data-x]').forEach(b=>b.onclick=()=>setX(b.dataset.x==='xl'));
+</script></body></html>
