@@ -1,0 +1,21 @@
+<h1>Carrousel et haut de la carte : 4 propositions comparées</h1>
+<p class="lead">Étude seulement : <b>aucune ligne de code de l'appli n'a été changée pour ce sujet</b>. Maquettes statiques (360 × 740, même fond de carte réel, thème bronze, données fictives). Chaque proposition est montrée ouverte et réduite. Rien n'est mesuré sur téléphone.</p>
+<div class="note"><b>En bref.</b> Le « gros bandeau noir » n'est pas le carrousel : c'est l'<b>en-tête de l'appli</b> (62 px sur toutes les pages). Le carrousel est une carte flottante qui s'ouvre toute seule. Je recommande la proposition <b>D</b> (ma contre-proposition) : une seule pastille « Aujourd'hui » qui remplace l'en-tête sur la carte et le carrousel, et qui s'ouvre en 3 lignes qui <i>mènent</i> aux pages au lieu de les copier.</div>
+
+<h2>1. Ce que le code fait aujourd'hui</h2>
+<ul>
+<li><b>Le bandeau noir = l'en-tête</b> (App.js, HeaderPodium.js, HeaderDefi.js) : logo, classement des 20 premiers qui défilent, défi du mois avec ma jauge. 62 px, présent sur <i>toutes</i> les pages. Il avait été validé par seb le 10/12 (« Oui parfait », le défi du mois « en haut sur toutes les pages »).</li>
+<li><b>Le carrousel</b> (Dashboard.js) : carte flottante d'environ 150 px posée sur la carte, <b>qui s'ouvre toute seule 15 s après le lancement</b> (réglable, ou « à la reprise », ou jamais). 8 fenêtres : Ma semaine, Dernière sortie, Mon coach, Mon programme, Étirements, Mes chiffres, Découvertes, Ma pratique. On glisse ou on touche les flèches. Déjà personnalisable : ordre, masquer, couleur, transparence, titre, délai.</li>
+<li><b>Deux entrées pour la même chose</b> : l'ouverture automatique et la pastille « Aujourd'hui » (lot 3) qui rouvre le même carrousel.</li>
+<li>En haut de la carte, on empile donc : en-tête (62 px) + recherche + pastilles + carrousel (150 px). C'est cet empilement qui étouffe la carte.</li>
+</ul>
+<h2>2. Doublons : ce que dit le code</h2>
+<table><tr><th>Ce qu'on veut y mettre</th><th>Où ça existe déjà</th><th>Verdict</th></tr>
+<tr><td>Défi du mois, classement</td><td>En-tête (podium + jauge) ; Calendrier (bloc Défi, classement complet)</td><td>Déjà affiché 2 fois. Ne pas ajouter une 3<sup>e</sup> copie.</td></tr>
+<tr><td>Dernière sortie, Performances (Ma semaine, Mes chiffres)</td><td>Moi (page d'accueil et Sorties)</td><td>Doublon du carrousel actuel.</td></tr>
+<tr><td>Coach sportif (séance, programme, étirements)</td><td>Moi › Coach, Moi › Bien-être</td><td>Doublon du carrousel actuel. Seule la <i>séance du jour</i> a un intérêt au premier coup d'œil.</td></tr>
+<tr><td>Prochains événements</td><td>Calendrier</td><td>N'est <b>pas</b> dans le carrousel actuel : l'ajouter crée un doublon.</td></tr>
+<tr><td>Activités de la Team</td><td>Équipe</td><td>N'est <b>pas</b> dans le carrousel actuel : l'ajouter crée un doublon.</td></tr>
+<tr><td>Ma pratique</td><td>Réglages</td><td>Doublon, aucune raison de la voir sur la carte.</td></tr>
+<tr><td>Découvertes</td><td>Nulle part ailleurs</td><td>Seule fenêtre vraiment propre au carrousel.</td></tr></table>
+<p><b>Conséquence</b> : la liste « informations à conserver » demandée par ChatGPT (défi, classement, dernière sortie, performances, coach, événements, Team) recopierait sur la carte presque tout ce que Calendrier, Équipe et Moi montrent déjà. Mon principe : <b>la carte donne 3 infos qui servent maintenant, chacune est un raccourci vers sa page</b>. Rien n'est supprimé de l'appli, rien n'est recopié.</p>

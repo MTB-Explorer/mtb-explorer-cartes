@@ -1,0 +1,32 @@
+<h2>3. Comparaison</h2>
+<p class="lead">Encombrement : hauteur de carte masquée, mesurée sur ces maquettes 360 × 740 (en-tête compris tant qu'il reste). Notes de 1 (mauvais) à 3 (bon). La colonne performance est une <b>estimation par lecture du code, pas une mesure</b> : à mesurer avec le protocole du rapport avant d'annoncer quoi que ce soit.</p>
+<table>
+<tr><th></th><th>Fermé</th><th>Ouvert</th><th>Lisibilité</th><th>Accessibilité</th><th>Performance (estimée)</th><th>Facilité</th><th>Doublons</th></tr>
+<tr><td><b>0 · Actuel</b></td><td>62 px (en-tête)</td><td>62 + 125 px</td><td><span class="score s2">2</span></td><td><span class="score s1">1</span> glisser, auto-ouverture</td><td><span class="score s1">1</span> défilement des 20 photos + carte flottante</td><td><span class="score s2">2</span></td><td><span class="score s1">1</span></td></tr>
+<tr><td><b>A · Horizon Widget</b></td><td>40 px, 0 d'en-tête</td><td>~105 px</td><td><span class="score s3">3</span> une info, gros chiffres</td><td><span class="score s2">2</span> glisser = geste caché ; ajouter ‹ › de 48 px</td><td><span class="score s2">2</span></td><td><span class="score s2">2</span> 5 fenêtres à faire défiler pour tout voir</td><td><span class="score s2">2</span> si on reste sur les fenêtres actuelles</td></tr>
+<tr><td><b>B · Tableau rétractable</b></td><td>34 px pleine largeur</td><td>~255 px, pousse la recherche</td><td><span class="score s1">1</span> texte de 11-12 px, 4 tuiles</td><td><span class="score s1">1</span> dense, mal adapté gants / texte agrandi</td><td><span class="score s2">2</span> 4-5 blocs à calculer d'un coup</td><td><span class="score s2">2</span></td><td><span class="score s1">1</span> recopie Calendrier, Équipe, Moi</td></tr>
+<tr><td><b>C · Carte immersive</b></td><td>48 px (un bouton)</td><td>~330 px</td><td><span class="score s3">3</span> en panneau</td><td><span class="score s2">2</span> bouton sans mot : à étiqueter</td><td><span class="score s3">3</span> rien tant qu'on n'ouvre pas</td><td><span class="score s1">1</span> on ne sait pas ce qu'il cache</td><td><span class="score s1">1</span> 5 lignes = presque toute l'appli</td></tr>
+<tr><td><b>D · Aujourd'hui (Claude)</b></td><td>40 px, 0 d'en-tête</td><td>~170 px (3 lignes)</td><td><span class="score s3">3</span> 3 lignes de 14 px, cibles de 52 px</td><td><span class="score s3">3</span> pas de glissé, ordre de lecture simple, repli sûr si animations réduites</td><td><span class="score s3">3</span> un texte, 3 lignes calculées à l'ouverture</td><td><span class="score s3">3</span> c'est la pastille déjà publiée</td><td><span class="score s3">3</span> raccourcis, aucune copie</td></tr></table>
+
+<h2>4. Mon avis sur les trois propositions</h2>
+<ul>
+<li><b>Horizon Widget / A</b> : bonne idée (surface graphite + finition bronze, repli automatique quand on touche la carte, logo discret). Deux réserves : « une info à la fois » oblige à glisser pour voir le reste (geste invisible, mal adapté aux gants), et sur 8 fenêtres on retrouve les doublons avec Moi. Garder le <i>style</i> et le repli automatique.</li>
+<li><b>B</b> : le bandeau de 34 px est élégant fermé, mais déplié il redevient un mini-tableau de bord de 255 px qui repousse la recherche, avec du texte petit. C'est le plus fort en doublons. À écarter.</li>
+<li><b>C</b> : le plus libre pour la carte, mais un bouton sans mot cache tout, y compris le défi du mois que seb voulait visible. Pour le grand public, « ce que je ne vois pas n'existe pas ». À garder seulement comme réglage « Masqué » (il existe déjà dans le bandeau Aujourd'hui).</li>
+<li><b>Le vrai gain commun</b> : retirer l'en-tête noir de la carte (62 px, soit 9 % de l'écran), plus que n'importe quel carrousel plié.</li></ul>
+
+<h2>5. Ma contre-proposition : D « Aujourd'hui »</h2>
+<ul>
+<li><b>Une seule pastille</b> sur la carte (celle qui existe déjà, « Aujourd'hui · … »), qui remplace l'en-tête noir <i>sur la carte</i>, le carrousel et l'auto-ouverture. Le logo y reste, discret.</li>
+<li><b>Ouverte : 3 lignes, pas plus</b> : séance du jour (Coach), défi du mois et ma place, semaine en km. Chaque ligne est un raccourci vers Moi › Coach, Calendrier, Moi › Sorties : on ne recopie rien, donc aucun doublon et rien à entretenir.</li>
+<li><b>Se comporte bien</b> : s'ouvre seule 4 s une fois par jour au lancement puis se replie ; se replie dès qu'on touche la carte ; jamais pendant une sortie ; pas d'ouverture si « réduire les animations ». Les modes Auto / Replié / Masqué déjà codés restent.</li>
+<li><b>Personnalisable</b> avec les réglages déjà là (quelles lignes, ordre, masquer) : on réutilise la logique de Dashboard.js au lieu de la jeter.</li>
+<li><b>Style de ChatGPT repris</b> : graphite semi-transparent, liseré bronze satiné (transparence simple à ~90 %, pas de flou : il n'existe pas sans recompiler l'appli).</li></ul>
+<p><b>Risques à connaître</b> : (1) l'en-tête avec le podium des 20 visages a été choisi par seb le 10/12 ; le retirer de la carte déplace le classement vers le Calendrier (où le classement complet s'ouvre déjà). (2) Sur les autres pages (Calendrier, Équipe, Moi) je ne propose pas de toucher à l'en-tête pour l'instant. (3) Maquettes statiques : le comportement réel (repli au toucher, ouverture de 4 s) est à essayer sur téléphone.</p>
+
+<h2>6. Trois décisions pour seb</h2>
+<table><tr><th>Question</th><th>Ma recommandation</th></tr>
+<tr><td>1. Retirer l'en-tête noir (logo, podium, défi) <b>sur la carte seulement</b> ?</td><td>Oui. Le défi et ma place passent dans la pastille ouverte ; le classement complet reste dans le Calendrier. Les autres pages ne changent pas.</td></tr>
+<tr><td>2. Que fait le carrousel de 8 fenêtres ?</td><td>Le remplacer par les 3 lignes de D. Ses contenus restent dans Moi. Alternative : le garder dans « Personnaliser » pour ceux qui l'aiment.</td></tr>
+<tr><td>3. L'ouverture automatique au lancement ?</td><td>4 s une fois par jour, puis repli ; ou jamais (la pastille suffit).</td></tr></table>
+<p>Si seb valide D : petit chantier (réutilise todayBanner.js et les calculs de Dashboard.js), à livrer éteint puis allumé après essai sur téléphone, comme les lots précédents. <b>Aucun code ni publication avant son accord.</b></p>
