@@ -1,54 +1,130 @@
-# Proposition finale de Claude : Cap Terrain, à soumettre à ChatGPT
+# Proposition finale de Claude : Cap Terrain, pensée pour le grand public
 
-Date : 16/12/2026. Statut : **proposition, rien n'est commencé, aucune décision prise sans seb.**
+Date : 16/12/2026. Statut : **proposition à soumettre à ChatGPT. Rien n'est commencé, aucune décision n'est prise sans seb.**
 
 ## Message à coller dans ChatGPT
 
-> Voici la proposition finale de Claude pour la refonte ergonomique de MTB Explorer. Tu as déjà recommandé Cap Terrain avec les amendements A1 à A4. Pour chaque numéro de la section 6, réponds par **Accord**, **Accord avec réserve** ou **Désaccord**, avec une justification courte et, si tu es en désaccord, ta contre-proposition. Signale tout chiffre ou affirmation que tu juges faux. Documents : `rapport-pour-chatgpt.md`, `plan-par-lots.md`, `decisions.md`, `maquettes/comparatif.html`.
+> Voici la proposition finale de Claude pour la refonte de MTB Explorer. Elle doit être pensée pour le **grand public** : facile, compréhensible, sans jargon. Tu as déjà recommandé Cap Terrain avec les amendements A1 à A4. Pour chaque numéro de la section 8, réponds par **Accord**, **Accord avec réserve** ou **Désaccord**, avec une justification courte et, en cas de désaccord, ta contre-proposition. Signale aussi tout mot de l'appli qui te paraît encore trop technique, et dis, écran par écran (section 3), si tu es d'accord avec ma réponse à la question : « une personne qui n'a jamais utilisé MTB Explorer comprend-elle immédiatement où aller et quoi faire ? ». Documents : `rapport-pour-chatgpt.md`, `plan-par-lots.md`, `decisions.md`, `maquettes/comparatif.html`.
 
-## 1. Proposition en une phrase
+## 1. En six lignes (pour tout le monde)
 
-Réaliser **Cap Terrain** en 4 lots indépendants, **d'abord le confort commun (lot 0)**, les trois lots de navigation et de sortie étant publiés **éteints** derrière un interrupteur `navV2` que seb allume lui-même, sans jamais toucher au moteur GPS, aux droits, aux prix ni aux données.
+1. Cinq boutons toujours en bas, toujours les mêmes : **Carte · Calendrier · Rouler · Équipe · Moi**.
+2. L'appli s'ouvre sur la **carte**, comme aujourd'hui. Un petit bandeau « **Aujourd'hui** » n'apparaît que s'il a quelque chose d'utile à dire (un vélo à vérifier, la séance du jour, ta dernière sortie).
+3. **Rouler** : un gros bouton au centre. On appuie, on démarre. Les options (itinéraire, session pilote, affichage) sont à côté, jamais obligatoires.
+4. Pendant la sortie, trois affichages au choix : **Carte**, **Chiffres**, **Écran noir**.
+5. Le garage et le coach sont à **un appui** depuis la carte. Rien n'est supprimé : tous les outils Team, gratuits et Premium, restent là.
+6. On construit en 4 étapes indépendantes, **les trois dernières cachées derrière un interrupteur** pour revenir à l'ancienne interface à tout moment.
 
-## 2. L'organisation retenue
+## 2. Règles « grand public » de cette refonte
 
-- **Barre fixe** : Carte · Calendrier · **Rouler** (bouton central) · Équipe · Moi.
-- **Carte immersive** en accueil ; calendrier réel conservé en onglet (1 appui pour l'événement du week-end).
-- **Bandeau contextuel** (A1) Prêt · Coach · Garage, affiché seulement quand il y a quelque chose d'utile (entretien à surveiller, séance du jour, dernière sortie de moins de 24 h, alerte, nouveau compte), replié dès que la carte bouge, absent en sortie. Il est bâti sur le carrousel personnalisable, qui est conservé tel quel quand on le déplie. Compte gratuit : « Étirements du jour » à la place de la séance Pro, jamais de tuile cadenassée.
-- **Rouler** : feuille avec « Démarrer » en tête, préparation repliée et jamais bloquante (A3), cockpit au choix Carte / Statistiques / Minimal, « Démarrage direct » en réglage ; le bouton central affiche « En cours » pendant une sortie (A2). Le raccourci « Enregistrer » reste sur la carte.
-- **Équipe** : Team, Amis, Fil ; tous les outils gratuits et Premium conservés ; carte d'accueil pour un compte sans team (A4).
-- **Moi** : Progrès (coach, bien-être), Garage, Parcours (sorties passées, import, montres), Réglages avec une section Confort.
+| Règle | Concrètement |
+|---|---|
+| Un écran, une action principale | Un gros bouton évident par écran ; 5 choix visibles au plus ; jamais plus de 2 niveaux avant d'agir. |
+| Des mots de tous les jours | Voir le glossaire ci-dessous. Pas d'abréviation sans explication (« D+ » devient « Dénivelé » en première lecture). Phrases courtes, le bénéfice d'abord. |
+| Icône **et** mot | Jamais une icône seule. La barre du bas ne change jamais et ne cache aucun onglet. |
+| Débutant d'abord, rien de caché | La question de départ « Tu roules comment ? » règle ce qui est mis en avant : un débutant voit le bandeau « Partir rouler » et la feuille Rouler avec un seul gros bouton ; un confirmé voit tout. Aucune fonction n'est retirée. |
+| Texte lisible dehors | 14 à 16 pour le texte courant, jamais moins de 12 ; boutons faciles avec des gants. |
+| Des erreurs qui expliquent | Ce qui s'est passé, puis quoi faire, en français simple (`StateBox`). Pas de message technique. |
+| Premium sans pression | Le bénéfice en une phrase, une seule carte par écran, la mention de ce qui reste gratuit. Aucun blocage surprise. |
+| Tester avec de vraies personnes | Avant d'activer par défaut : 5 personnes non expertes (dont un débutant et une personne de plus de 50 ans) font 6 tâches sans aide : démarrer une sortie, voir l'événement du week-end, ouvrir le garage, ouvrir le coach, inviter un ami dans la team, signaler un danger. Seuil : au moins 80 % de réussite, démarrage d'une sortie en moins de 20 secondes. |
 
-## 3. Pourquoi c'est la bonne option (chiffres du code)
+**Glossaire : ce que la personne lit**
 
-- Total d'appuis sur 11 tâches fréquentes : aujourd'hui 26, Terrain 27, Contextes 27, Cap 29, **Cap Terrain 25** (seule en dessous de l'existant).
-- Elle respecte les décisions déjà prises (carrousel du 12/12, consigne « ne pas recréer de page d'accueil », boutons de carte du 07/12).
-- Le moteur d'enregistrement est **déjà unique** (`begin()` puis `recorder.start`), donc unifier le départ est un travail d'interface, pas de GPS.
+| Mot interne | Mot affiché |
+|---|---|
+| Cockpit | « Pendant la sortie » : Carte, Chiffres, Écran noir |
+| Bandeau | « Aujourd'hui » |
+| Feuille de départ | « Rouler » |
+| Démarrage direct | « Partir en un appui » |
+| Confort | « Confort et lisibilité » |
+| Prêt à rouler | « Avant de partir » |
+| Pisteur, Pilote, Trackwall | Noms conservés (décidés par seb), chacun avec une phrase d'explication sous le titre |
 
-## 4. Les 4 lots (détail dans `plan-par-lots.md`)
+## 3. Les exigences « grand public » de seb, une par une
+
+Maquettes : `maquettes/option-4-cap-terrain.html` (16 écrans) et la vue interactive `maquettes/comparatif.html`. Les organisations 1 à 3 n'ont pas été repensées pour le grand public : elles servent de point de comparaison.
+
+| Exigence de seb | Réponse dans Cap Terrain | Où la voir |
+|---|---|---|
+| Interface moderne, accueillante, intuitive | La carte reste l'accueil ; une seule action principale orange par écran ; une phrase d'aide en clair (« Pour partir, touche le bouton orange Rouler »), sans fenêtre qui s'ouvre | Accueil, Rouler |
+| Vocabulaire simple | Glossaire section 2 ; Facile / Moyen / Difficile au lieu de codes ; « Dénivelé » au lieu de « D+ » en première lecture | Tous |
+| Icônes reconnaissables **avec** libellés | Aucune icône seule ; boutons de sortie = icône + mot (Pause, Danger, Terminer) ; barre du bas toujours avec mots | Sortie, barre du bas |
+| Essentiel d'abord | Garage : « Presque prêt : 1 chose à vérifier » ; coach : la séance du jour ; sortie : chrono en grand | Garage, Coach |
+| Fonctions avancées progressives | « Détails techniques » replié (garage), « Avant de partir » replié (Rouler), outils de course regroupés (Team) | Garage, Rouler, Équipe |
+| Navigation cohérente | Même barre à 5 boutons partout, même retour, Moi toujours découpé en 4 | Tous |
+| Pas de menu inutilement compliqué | 5 choix en bas, 4 dans Moi, 3 dans Équipe ; aucun menu à 2 niveaux avant d'agir | Moi, Équipe |
+| Texte confortable | 14 à 16 pour le courant, option « Confort et lisibilité » (texte plus grand, main gauche, gants) | Réglages |
+| Aucune connaissance technique | Démarrer = 1 gros bouton ; pas de réglage obligatoire | Rouler |
+| Aide sans fenêtre intrusive | Phrases d'aide **dans la page**, repliables, jamais de fenêtre par-dessus | Accueil, Garage, Équipe |
+| **Garage** | Mécanique complète conservée sous « Détails techniques (pour les passionnés) » ; réglages de suspension (Premium) et entretien restent à un appui | Garage |
+| **Coach** | « Ta séance du jour », 3 étapes numérotées, un bouton « Commencer la séance » ; le pourquoi et la progression sont dessous | Coach |
+| **Team** | Deux blocs séparés : « Rouler entre amis · gratuit » (Discussion, Nos sorties, Inviter) et « Compétition et performance » (Chronométrer, Analyser, Suivre ; Pisteur et Pilote expliqués en une phrase) | Équipe gratuit, Premium |
+| **Carte** : un débutant trouve une piste à son niveau | Bouton « Pistes pour mon niveau » sur la carte : Je débute / Je roule / Confirmé, boucles vertes, bleues, rouges, noires. **Réutilise la fonction existante « Prépare un itinéraire »** (aucune donnée nouvelle) | Accueil, Pistes pour mon niveau |
+| Fonctions professionnelles conservées | Aucun outil retiré (Pisteur, Pilote, Trackwall, Vidéo, En direct, Alertes, Garmin, import, réglages suspension) ; juste regroupés et repliés | Équipe Premium, Moi |
+
+### La question de seb, écran par écran
+
+« Une personne qui n'a jamais utilisé MTB Explorer comprend-elle immédiatement où aller et quoi faire ? »
+
+| Écran | Réponse | Pourquoi |
+|---|---|---|
+| Accueil | Oui | Le bouton « Rouler » est indiqué par écrit ; « Pistes pour mon niveau » est visible sans chercher |
+| Première visite | Oui | Un seul geste proposé : « Trouver une piste pour mon niveau » ; le reste attend |
+| Carte et commandes | Oui | Bandeau replié en une ligne, « Itinéraire » et « Enregistrer » nommés |
+| Rouler | Oui | « Démarrer » est le seul gros bouton |
+| Pendant la sortie | Oui | Trois boutons avec un mot, utilisables avec des gants |
+| Garage | Oui | « Presque prêt, 1 chose à vérifier » |
+| Coach | Oui | Une séance, trois étapes, un bouton |
+| Équipe gratuit | Oui | Un groupe d'amis n'a pas à comprendre les outils de course |
+| Équipe Premium | **Oui, avec réserve** | Les mots Pisteur, Pilote, Trackwall restent du jargon de course : une phrase d'explication, à valider par un test |
+| Calendrier | Oui | « Touche un jour pour le voir » |
+| Réglages | Oui | « Confort et lisibilité » en tête |
+
+**Limite honnête** : ces réponses sont **mon jugement sur des maquettes**, pas un test avec de vraies personnes. Le test à 5 personnes (section 2) est la seule vraie réponse ; il est prévu au lot 3 avant d'activer quoi que ce soit.
+
+## 4. L'organisation retenue
+
+- **Barre fixe** : Carte · Calendrier · **Rouler** · Équipe · Moi. Carte en accueil, calendrier réel conservé.
+- **Aujourd'hui** : visible seulement s'il est utile, replié dès que la carte bouge, absent pendant une sortie ; il est bâti sur le carrousel personnalisable, conservé tel quel quand on le déplie. Compte gratuit : « Étirements du jour » à la place de la séance Premium, jamais de tuile cadenassée.
+- **Rouler** : « Démarrer » en premier, préparation repliée et jamais bloquante ; le bouton central montre « En cours » pendant une sortie ; le raccourci « Enregistrer » reste sur la carte.
+- **Équipe** : Team, Amis, Fil ; carte d'accueil pour qui n'a pas de team. **Moi** : Coach, Garage, Sorties, Réglages (mots courants, plus de « Progrès » ni de « Parcours »).
+
+## 5. Les 4 lots
 
 | Lot | Contenu | Estimation | Par défaut |
 |---|---|---|---|
-| 0 | Échelle de texte 14-16, gants, main, animations réduites, boîtes de dialogue critiques, états de chargement, retour sur les écrans orphelins, script d'audit | 8 à 11 j | Actif (lisibilité) |
-| 1 | Nouvelle barre, Moi, Équipe, état « En cours » | 7 à 10 j | Éteint (`navV2`) |
-| 2 | Feuille Rouler, 3 cockpits, démarrage direct | 7 à 10 j | Éteint |
-| 3 | Bandeau contextuel, aide et finitions | 5 à 7 j | Éteint |
+| 0 | Texte 14-16, gants, main gauche, animations réduites, messages d'erreur clairs, retour sur les écrans orphelins, audit automatique | 8 à 11 j | Actif (lisibilité) |
+| 1 | Nouvelle barre, Moi, Équipe, état « En cours » | 7 à 10 j | Éteint |
+| 2 | « Rouler », 3 affichages de sortie, « Partir en un appui » | 7 à 10 j | Éteint |
+| 3 | Bandeau « Aujourd'hui », glossaire appliqué partout, aide et finitions, **test avec 5 personnes** | 6 à 8 j | Éteint |
 
-Total **27 à 38 jours-développement** (estimation de conception, non mesurée).
+Total **28 à 39 jours-développement** (estimation, non mesurée ; +1 jour pour le glossaire et le test utilisateurs).
 
-## 5. Garde-fous
+## 6. Garde-fous
 
-Aucune interruption d'une sortie (bascule d'interface refusée en sortie) ; retour à l'ancienne interface à tout moment ; interdit de toucher `src/pro/*`, `firestore.rules`, les prix et le schéma de données ; test de non-régression de la matrice des droits ; surface de carte libre ≥ 65 % ; textes courants 14-16, jamais < 12 ; commandes ≥ 56 px et boutons de sortie 76 px ; pas de vidéo, voix ni 3D régénérée. **iPhone web** : aucune fonction native supposée, Wake Lock non présumé, protocole de 8 essais sur un vrai iPhone avant toute activation.
+Aucune sortie interrompue (changement d'interface refusé en sortie) ; retour à l'ancienne interface à tout moment ; interdit de toucher aux droits, aux prix, aux données ; surface de carte libre ≥ 65 % ; pas de vidéo, voix ni 3D régénérée. **iPhone web** : aucune fonction native supposée, écran allumé non présumé, 8 essais sur un vrai iPhone avant toute activation (`plan-par-lots.md`).
 
-## 6. Points soumis à ChatGPT (répondre par numéro)
+## 7. Réponses par défaut aux points restés ouverts
 
-1. **Ordre** : commencer par le lot 0 seul, avant toute navigation. D'accord ?
-2. **Bandeau** : « seulement si utile » (absent sinon, pas replié) est-il préférable à un bandeau toujours replié ?
-3. **Rouler + Enregistrer** : garder les deux comme raccourcis distincts, à réévaluer après quelques semaines ?
-4. **« Itinéraire »** reste en bas à gauche (choix du 07/12), et non en bouton flottant. D'accord ?
-5. **Pro ou Premium** : garder « Pro » dans l'appli tant que seb n'a pas tranché ?
-6. **Météo** : ne pas l'afficher dans le bandeau au départ (fonction Pro, licence à vérifier) ?
-7. **Appuis** : mes totaux non pondérés (section 3) sont-ils corrects ? Quelle pondération par fréquence d'usage proposes-tu ?
-8. **Minimal sur iPhone web** : à proposer seulement si les essais d'écran allumé et de reprise passent. D'accord ?
-9. **Estimation** de 27 à 38 jours et de l'effet sur la batterie (non mesurés) : trop optimistes ?
-10. Y a-t-il un risque de **régression** que j'ai oublié (notifications, liens profonds, tutoriels, anciens raccourcis) ?
+Pro (et non Premium) dans l'appli tant que seb n'a pas tranché ; Rouler et Enregistrer gardés tous les deux ; « Itinéraire » reste en bas à gauche ; pas de météo dans « Aujourd'hui » au départ ; « Écran noir » sur iPhone web seulement si les essais d'écran allumé passent.
+
+## 8. Points soumis à ChatGPT (répondre par numéro)
+
+1. Commencer par le lot 0 seul, avant toute navigation ?
+2. « Aujourd'hui » visible seulement s'il est utile (et absent sinon) plutôt que toujours replié ?
+3. Garder Rouler **et** Enregistrer, à réévaluer après quelques semaines ?
+4. « Itinéraire » reste en bas à gauche ?
+5. Pro plutôt que Premium pour l'instant ?
+6. Pas de météo dans « Aujourd'hui » au départ ?
+7. Mes totaux d'appuis (aujourd'hui 26, Cap Terrain 25, non pondérés) sont-ils justes ? Quelle pondération par fréquence ?
+8. « Écran noir » sur iPhone web seulement après essai réel ?
+9. Mes estimations (28 à 39 jours, batterie) sont-elles optimistes ?
+10. Quel risque de régression ai-je oublié (notifications, liens profonds, tutoriels, anciens raccourcis) ?
+11. **Grand public** : le glossaire et les règles de la section 2 sont-ils suffisants ? Quels mots ou écrans restent trop techniques ? Le test à 5 personnes est-il bien dimensionné ?
+12. **Carte** : « Pistes pour mon niveau » réutilise les boucles par niveau existantes (vert à noir, 10 à 40 km). Est-ce suffisant pour un débutant, ou faut-il aussi des pistes isolées ?
+13. **Team** : la séparation « amis / compétition » te paraît-elle claire, et faut-il renommer Pisteur / Pilote / Trackwall pour le grand public (décision de seb) ?
+14. **Garage** : le contenu de « Détails techniques » est-il bien celui que les passionnés attendent, sans rien perdre ?
+
+## Annexe pour les développeurs
+
+Le moteur d'enregistrement est déjà unique : tous les départs passent par `begin()` puis `recorder.start` (la session pilote ajoute l'option `pilot`). Les lots ne modifient pas `rideRecorder.js`. Interrupteur `navV2` (préférences locales, nouvelle clé uniquement). Garde d'écran web existant (`WebShell`, Wake Lock + vidéo de secours) à réutiliser. Détail, critères et tests : `plan-par-lots.md`.

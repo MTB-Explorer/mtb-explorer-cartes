@@ -54,7 +54,7 @@ table.cmp{border-collapse:collapse;width:100%;font-size:12.5px;margin:8px 0}tabl
 .tag{display:inline-block;background:#23272D;border-radius:6px;padding:1px 7px;font-size:11px;margin:1px}
 .pill{display:inline-block;border-radius:10px;padding:2px 8px;font-size:11px;font-weight:700}
 .nav3{display:flex;gap:8px;flex-wrap:wrap}
-a{color:#FF6A00}.calg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;font-size:12px;margin-top:4px}.calg b{font-weight:600;min-height:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:8px;position:relative}.calg b.ev{background:#FF6A0030}.calg b.td{outline:2px solid #FF6A00}.calg u{width:5px;height:5px;border-radius:3px;background:#FF6A00;position:absolute;bottom:3px}
+a{color:#FF6A00}.gp .sm{font-size:13.5px}.gp .mu{font-size:13px}.gp .list .t{font-size:16px}.gp .list .d{font-size:13px}.gp .chip{font-size:14px;min-height:42px}.gp .seg div{font-size:14px;min-height:44px}.gp .card{font-size:15px}.gp .nav div{font-size:12px}.gp .btn{font-size:16px;min-height:52px}.gp .tile{font-size:13.5px}.gp .help{font-size:13.5px;color:#9AA1AA;display:flex;gap:6px;align-items:flex-start;margin:6px 2px}.gp .step{display:flex;gap:10px;align-items:center;padding:6px 0;font-size:15px}.gp .step i{width:26px;height:26px;border-radius:13px;background:#FF6A00;color:#121212;font-style:normal;font-weight:800;display:flex;align-items:center;justify-content:center}.gp .lvl{display:inline-block;border-radius:10px;padding:2px 9px;font-size:13px;font-weight:700;color:#fff}.calg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;font-size:12px;margin-top:4px}.calg b{font-weight:600;min-height:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:8px;position:relative}.calg b.ev{background:#FF6A0030}.calg b.td{outline:2px solid #FF6A00}.calg u{width:5px;height:5px;border-radius:3px;background:#FF6A00;position:absolute;bottom:3px}
 """
 
 P = {
@@ -107,8 +107,8 @@ def phone(body, nav='', cls=''):
     return (f'<div class="ph {cls}"><div class="sb"><span>9:41</span><span>◔ ▮▮▮ 82 %</span></div>'
             f'<div class="bd">{body}</div>{nav}<div class="gest"><i></i></div></div>')
 
-def phone_nonav(body):
-    return f'<div class="ph"><div class="sb"><span>9:41</span><span>◔ ▮▮▮ 82 %</span></div><div class="bd">{body}</div><div class="gest"><i></i></div></div>'
+def phone_nonav(body, cls=''):
+    return f'<div class="ph {cls}"><div class="sb"><span>9:41</span><span>◔ ▮▮▮ 82 %</span></div><div class="bd">{body}</div><div class="gest"><i></i></div></div>'
 
 def nav(items, active, raised=None):
     out = '<div class="nav">'

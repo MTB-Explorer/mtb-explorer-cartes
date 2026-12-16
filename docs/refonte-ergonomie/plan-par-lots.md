@@ -33,7 +33,7 @@ Chaque lot : une branche, un thread, tests ciblés, une revue, une mise à jour 
 - **Estimation** : 8 à 11 jours-développement (le gros du coût : reprise des tailles, par script puis relecture écran par écran).
 
 ### Lot 1 : Nouvelle navigation
-- **Contenu** : barre Carte · Calendrier · **Rouler** · Équipe · Moi ; Moi = Progrès (coach, bien-être, trophées) · Garage · Parcours (sorties passées, mes parcours, import et montres) · Réglages ; Équipe = Team · Amis · Fil, avec carte « Créer ou rejoindre une team » pour un compte sans team ; bouton central surélevé qui, dans ce lot, lance le départ actuel et affiche l'état « En cours » ; onglet toujours surligné ; anciens raccourcis, notifications et résultats de recherche redirigés (`routeDestination`) ; bulle « où est passé X ? » au premier lancement et recherche d'aide.
+- **Contenu** : barre Carte · Calendrier · **Rouler** · Équipe · Moi ; Moi = Coach (séance du jour, bien-être, trophées) · Garage · Sorties (sorties passées, mes itinéraires, import et montres) · Réglages ; Équipe = Team · Amis · Fil, avec carte « Créer ou rejoindre une team » pour un compte sans team ; bouton central surélevé qui, dans ce lot, lance le départ actuel et affiche l'état « En cours » ; onglet toujours surligné ; anciens raccourcis, notifications et résultats de recherche redirigés (`routeDestination`) ; bulle « où est passé X ? » au premier lancement et recherche d'aide.
 - **Ne touche pas** : l'intérieur des écrans Team, Coach, Garage, Calendrier.
 - **Critères** : aucun écran orphelin, tous les points d'entrée actuels atteignables, appuis du tableau (total ≤ 25), onglet central « En cours » ramène au cockpit.
 - **Tests** : `navigationHub`, `teamHome` et `piste` adaptés, test de couverture des destinations, 20 bascules d'onglet en sortie, bascule `navV2` dans les deux sens (refusée en sortie).
@@ -41,7 +41,7 @@ Chaque lot : une branche, un thread, tests ciblés, une revue, une mise à jour 
 - **Estimation** : 7 à 10 jours.
 
 ### Lot 2 : Enregistrement unifié et cockpits
-- **Contenu** : feuille « Rouler » (Démarrer en tête, mode de cockpit, suivre un itinéraire, session pilote, préparation repliée, jamais bloquante) ; réglage « Démarrage direct » ; cockpits **Carte** (existant), **Statistiques** (nouveau, chiffres ≥ 44 px) et **Minimal** (`RideMinimal` existant), changeables en cours de sortie, dernier choix mémorisé ; raccourcis conservés (Enregistrer sur la carte, onglet Sortie, Session pilote préremplie).
+- **Contenu** : feuille « Rouler » (Démarrer en tête, mode de cockpit, suivre un itinéraire, session pilote, préparation repliée, jamais bloquante) ; réglage « Démarrage direct » ; affichages « Pendant la sortie » **Carte** (existant), **Chiffres** (nouveau, chiffres ≥ 44 px) et **Écran noir** (`RideMinimal` existant), changeables en cours de sortie, dernier choix mémorisé ; raccourcis conservés (Enregistrer sur la carte, onglet Sortie, Session pilote préremplie).
 - **Ne touche pas** : `rideRecorder.js`, les règles batterie (`rideLoad`, `power`), le garde d'écran du web (`WebShell`, à réutiliser et non à dupliquer).
 - **Critères** : tous les chemins passent par `begin()` (la session pilote ajoute seulement son option) ; changer de cockpit ne coupe rien ; Statistiques et Minimal ne créent aucune animation en boucle.
 - **Tests** : `recorder` et `arretSortieWeb` étendus, test d'équivalence des chemins vers `begin()`, rendu des 3 cockpits, parcours de sortie complet (Android) et protocole iPhone.
@@ -50,12 +50,12 @@ Chaque lot : une branche, un thread, tests ciblés, une revue, une mise à jour 
 
 ### Lot 3 : Bandeau contextuel et finitions
 - **Contenu** : bandeau Prêt · Coach · Garage bâti sur le carrousel (déplié = carrousel actuel), règles « seulement si utile », repli dès que la carte bouge, contenu contextuel (avant sortie, après sortie « Dernière sortie », nouveau compte), compte gratuit : « Étirements du jour » à la place de la séance ; réglage Auto / Replié / Masqué ; mise à jour de l'aide, de la FAQ et des tutoriels (textes seulement ; **aucune vidéo régénérée**) ; décision finale sur « Itinéraire » en bouton flottant.
-- **Critères** : budget de surface de la carte respecté, une seule couche à la fois (bandeau, feuille, menu), aucune tuile cadenassée.
+- **Critères** : budget de surface de la carte respecté, une seule couche à la fois (bandeau, feuille, menu), aucune tuile cadenassée. **Grand public** : glossaire de `proposition-finale.md` appliqué partout ; bouton « Pistes pour mon niveau » (réutilise `levelLoops.js` et `LoopPicker`, aucune donnée nouvelle) ; garage avec « Détails techniques » replié ; Team séparée en « Rouler entre amis » et « Compétition et performance » ; **test avec 5 personnes non expertes** (seuil 80 % de réussite, démarrage d'une sortie en moins de 20 s).
 - **Tests** : règles d'affichage, mesure de surface, `dashboardPrefs`, captures.
 - **Retour arrière** : réglage Masqué + `navV2`.
-- **Estimation** : 5 à 7 jours.
+- **Estimation** : 6 à 8 jours (glossaire, « Pistes pour mon niveau », test utilisateurs inclus).
 
-**Total : 27 à 38 jours-développement** (estimation de conception ; l'estimation du 16/12 « 20 à 28 jours » ne comptait ni l'échelle de texte appliquée à toute l'appli ni les tests iPhone). Ordre conseillé : 0, 1, 2, 3. Les lots 1 à 3 sont publiés éteints ; seb les allume, les essaie sur son téléphone, puis décide du défaut.
+**Total : 28 à 39 jours-développement** (estimation de conception ; l'estimation du 16/12 « 20 à 28 jours » ne comptait ni l'échelle de texte appliquée à toute l'appli ni les tests iPhone). Ordre conseillé : 0, 1, 2, 3. Les lots 1 à 3 sont publiés éteints ; seb les allume, les essaie sur son téléphone, puis décide du défaut.
 
 ## 3. Maîtrise du quota et de la qualité
 Un thread par lot, Sonnet effort moyen (effort élevé seulement pour un bug difficile), tests ciblés pendant le lot puis contrôles complets avant publication, scripts déterministes (audit, mesure de surface) plutôt que des relectures, une fiche `docs/modules/refonte-ui.md` mise à jour à chaque lot, aucune vidéo, voix ou 3D régénérée.

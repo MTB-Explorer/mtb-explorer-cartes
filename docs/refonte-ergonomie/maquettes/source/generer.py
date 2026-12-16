@@ -4,8 +4,8 @@ import os, sys, json
 sys.path.insert(0, os.path.dirname(__file__))
 from lib import page, ic
 from screens import SCREENS, OPT, CAPS
-import screens4
-from screens4 import BONUS4
+import screens4gp
+from screens4gp import BONUS4
 
 OUT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 KEY = {'sub': 'sub_'}
@@ -29,9 +29,9 @@ SUMMARY = {
  3: dict(pro=['Un seul chemin pour rouler, partout', 'Page « Aujourd’hui » utile (préparation, séance, semaine)', 'Équipe regroupe Team, Amis et Fil', 'Cockpit noir : économie OLED, gros boutons'],
          con=['Remplace le carrousel et contredit « ne pas recréer de page d’accueil »', 'Rouler = 2 appuis avec une préparation affichée', 'Calendrier n’est plus un onglet (week-end : 1 → 2 appuis)', 'Le plus long à construire'],
          cx='Élevée : ~25 à 35 jours (par lots)', perf='Lancement sur une page légère sans carte (gain possible).', bat='Positive : cockpit noir, aucune nouvelle animation.', ios='Faisable ; la ligne « batterie » n’existe pas sur Safari.'),
- 4: dict(pro=['Carte immersive conservée comme accueil (décisions du 12/12 respectées)', 'Calendrier conservé en onglet : fidélisation', 'Garage et coach à 1 appui depuis la carte (bandeau)', 'Rouler = bouton central + raccourci « Enregistrer » conservé', 'Cockpit au choix : Carte, Statistiques, Minimal', 'Aucun outil Team perdu (Pisteur, Pilote, Trackwall, Vidéo, Direct, Alertes)'],
-         con=['Deux manières de démarrer (volontaire) : à expliquer dans l’aide', 'Le bandeau ajoute une couche sur la carte : une seule couche à la fois, à tenir', 'Pas de page « préparation » : elle reste repliée', 'Sorties passées et Garmin à 3-4 appuis (Moi › Parcours)'],
-         cx='Moyenne à élevée : ~20 à 28 jours (par lots)', perf='Neutre au lancement (la carte reste la page de départ) ; bandeau sans animation.', bat='Positive en sortie (cockpits Statistiques et Minimal) ; neutre ailleurs.', ios='Faisable ; pas de vibration ni de batterie sur Safari : cibles plus grandes plutôt que retour haptique.'),
+ 4: dict(pro=['Carte immersive conservée comme accueil (décisions du 12/12 respectées)', 'Calendrier conservé en onglet : fidélisation', 'Garage et coach à 1 appui depuis la carte (bandeau)', 'Rouler = bouton central + raccourci « Enregistrer » conservé', 'Affichage de la sortie au choix : Carte, Chiffres, Écran noir', 'Aucun outil Team perdu (Pisteur, Pilote, Trackwall, Vidéo, Direct, Alertes) ; outils d’amis et de compétition séparés', 'Pensée grand public : mots courants, icône + mot, une action principale par écran, « Pistes pour mon niveau »'],
+         con=['Deux manières de démarrer (volontaire) : à expliquer en une ligne dans l’écran Rouler', 'Le bandeau ajoute une couche sur la carte : une seule couche à la fois, à tenir', 'Pas de page « préparation » : elle reste repliée', 'Sorties passées et Garmin à 3-4 appuis (Moi › Parcours)'],
+         cx='Moyenne à élevée : ~20 à 28 jours (par lots)', perf='Neutre au lancement (la carte reste la page de départ) ; bandeau sans animation.', bat='Positive en sortie (affichages Chiffres et Écran noir) ; neutre ailleurs.', ios='Faisable ; pas de vibration ni de batterie sur Safari : cibles plus grandes plutôt que retour haptique.'),
 }
 
 TAPS = [
@@ -124,7 +124,7 @@ select{background:#181B1F;color:#F4F5F6;border:1px solid #2F343B;border-radius:1
 .row-scr{margin-bottom:8px}
 '''
 
-BONUS_CAPS = ['Chiffres très gros, sans carte : lisible au soleil et avec des gants.', 'Écran noir (économie OLED) : chrono, distance, D+, tracé ; boutons toujours à portée.', 'Signalements près de moi (gratuit) et alertes de team (Premium) ; signaler en 2 appuis.']
+BONUS_CAPS = ['Une personne qui découvre le VTT : un seul geste est proposé (« Trouver une piste pour mon niveau »), le reste attend.', 'Boucles prêtes par niveau (fonction existante « Prépare un itinéraire ») : Facile, Moyen, Difficile, Très difficile, avec distance en kilomètres.', 'Chiffres très gros, sans carte : lisible au soleil et avec des gants.', 'Écran noir (économie OLED) : chrono, distance, D+, tracé ; boutons toujours à portée.', 'Signalements près de moi (gratuit) et alertes de team (Premium) ; signaler en 2 appuis.']
 
 def bonus_cells():
     return ''.join(f'<div class="cell"><h3>{t}</h3>{fn()}<div class="cap"><b>Cap Terrain —</b> {c}</div></div>' for (k, t, fn), c in zip(BONUS4, BONUS_CAPS))
@@ -134,7 +134,7 @@ def build():
     rows = ''
     for k, t in SCREENS:
         rows += f'<div class="row-scr" data-screen="{k}"><h2>{t}</h2><div class="grid">' + ''.join(cell(o, k, t) for o in (1, 2, 3, 4)) + '</div></div>'
-    bonus = '<div class="bonus"><h2>Compléments de Cap Terrain (cockpits au choix, terrain et alertes)</h2><div class="grid">' + bonus_cells() + '</div></div>'
+    bonus = '<div class="bonus"><h2>Compléments de Cap Terrain (affichages de sortie, terrain et alertes)</h2><div class="grid">' + bonus_cells() + '</div></div>'
     scr_json = json.dumps([[k, t] for k, t in SCREENS], ensure_ascii=False)
     body = (INTRO + CONTROLS + '<h2>Aujourd’hui</h2>' + CURRENT + '<h2>Les 4 organisations</h2><div class="nav3">' + ''.join(summary_block(o) for o in (1, 2, 3, 4)) + '</div>'
             '<h2>Parcours : nombre d’appuis</h2>' + taps_table() + '<h2>Écrans côte à côte</h2><p class="lead">Choisissez les organisations et l’écran dans la barre du haut. Options : main gauche (miroir des boutons flottants), zones sûres en rouge, texte +15 %, contraste plein soleil. Faites défiler chaque rangée vers la droite.</p>'

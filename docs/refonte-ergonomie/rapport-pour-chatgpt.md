@@ -1,5 +1,7 @@
 # MTB Explorer : étude de refonte ergonomique (analyse de Claude)
 
+> **Vocabulaire grand public (16/12, exigence de seb)** : dans l'appli, « cockpit » devient « Pendant la sortie » (Carte, **Chiffres**, **Écran noir** à la place de Statistiques et Minimal), « bandeau » devient « Aujourd'hui », « feuille de départ » devient « Rouler », et dans Moi « Progrès » et « Parcours » deviennent « Coach » et « Sorties ». Les maquettes de Cap Terrain utilisent déjà ces mots ; voir `proposition-finale.md` pour la version à soumettre.
+
 Rapport autonome, à transmettre à ChatGPT pour une contre-analyse. Date : 15/12/2026, mis à jour le 16/12 (ajout de l'organisation 4 Cap Terrain, proposée par seb, et correction des appuis). Auteur : Claude (thread « refonte ergonomique »). Aucun code de l'appli n'a été modifié, rien n'est déployé.
 
 Documents liés (même dossier) : `etat-des-lieux.md` (défauts avec preuves), `decisions.md` (validé / à ré-arbitrer), `maquettes/comparatif.html` (comparatif interactif, 4 organisations × 11 écrans + 3 compléments, mêmes données fictives et mêmes dimensions 360 × 740 ; sources et générateur dans `maquettes/source/`).
