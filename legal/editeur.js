@@ -4,7 +4,7 @@
 // Doit rester identique à EDITOR dans src/legal.js de l'appli.
 window.EDITEUR = {
   nom: 'Sébastien de Barberin', // prénom et nom
-  email: '',  // adresse de contact publique (questions, demandes RGPD, suppression)
+  email: 'MTBExplorer13@gmail.com',  // adresse de contact publique (questions, demandes RGPD, suppression)
   ville: '',  // facultatif
 };
 (function () {
