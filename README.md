@@ -27,3 +27,6 @@ Sources : pages produit des fabricants (pièces, poids, prix, géométrie quand 
 `index.html` (accueil public de MTB Explorer), `site/` (style et images) et `mentions-legales/` forment le site
 de présentation de l'appli. À garder lors d'une republication des cartes. Les captures de `site/img/` sont tirées
 des tutoriels vidéo (écran du téléphone recadré).
+
+## Droits
+Voir `NOTICE-DONNEES.md` : OpenStreetMap = ODbL ; contenus originaux MTB Explorer = tous droits réservés. À garder lors d'une republication des cartes (comme `catalogue/`, `site/`, `preuves/`).
