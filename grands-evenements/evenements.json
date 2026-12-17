@@ -7638,6 +7638,47 @@
     "https://www.helloasso.com/associations/oranges-mecaniques-team/evenements/l-orange-forest-2027",
     "https://www.jonzac-haute-saintonge.com/agenda/rando-lorange-forest-6008729/"
    ]
+  },
+  {
+   "id": "rando-vtt-des-givres-2027",
+   "nom": "Randonnée VTT des Givrés",
+   "edition": 2027,
+   "debut": "2027-01-09",
+   "fin": "2027-01-09",
+   "mois": "2027-01",
+   "datesConfirmees": true,
+   "lieu": "Vallières-sur-Fier",
+   "dep": "74",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.9,
+   "lon": 5.939,
+   "cat": "rando",
+   "disciplines": [
+    "rando",
+    "vtt"
+   ],
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "pays": "FR",
+   "importance": 1,
+   "site": "https://www.helloasso.com/associations/csc-cyclos-albannais-chautagne/evenements/randonnee-vtt-des-givres-2027",
+   "source": "https://www.helloasso.com/associations/csc-cyclos-albannais-chautagne/evenements/randonnee-vtt-des-givres-2027",
+   "aussi": [
+    "https://www.haute-savoie-tourisme.org/8096656-rando-vtt-des-givres"
+   ],
+   "organisateur": "Les Barj'Hauts / CSC Cyclos Albannais-Chautagne",
+   "depart": "Place de l’église, départ 16h30",
+   "precisionGPS": "Localité de Vallières, pas le départ exact",
+   "sourceGPS": "https://www.geonames.org/2970911/vallieres.html",
+   "statutFederal": "Non vérifié",
+   "verifieLe": "2026-12-17",
+   "accroche": "Randonnée hivernale guidée, départ groupé à 16h30",
+   "accrocheEn": "Guided winter mountain bike ride, 4:30 pm start",
+   "credit": "Visuel MTB Explorer · infos : helloasso.com",
+   "origine": "veille-locale-2026-12-17-givres",
+   "affiche": false,
+   "coupe": false
   }
  ]
 }
