@@ -7598,6 +7598,46 @@
    "aussi": [
     "https://veloenfrance.fr/club/069"
    ]
+  },
+  {
+   "id": "orange-forest-montendre-2027",
+   "nom": "L’Orange Forest – Montendre",
+   "edition": 2027,
+   "debut": "2027-02-28",
+   "fin": "2027-02-28",
+   "mois": "2027-02",
+   "datesConfirmees": true,
+   "lieu": "Montendre",
+   "dep": "17",
+   "region": "Nouvelle-Aquitaine",
+   "lat": 45.270044,
+   "lon": -0.394434,
+   "cat": "rando",
+   "disciplines": [
+    "rando",
+    "vtt",
+    "gravel"
+   ],
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "site": "https://www.helloasso.com/associations/oranges-mecaniques-team/evenements/l-orange-forest-2027",
+   "source": "https://www.ville-montendre.fr/agenda-evenements/rando-orange-forest-vtt-marche-04-12-2026.html",
+   "accroche": "Randos VTT 25 à 50 km, raid 69 km, gravel 90 km",
+   "accrocheEn": "MTB rides 25–50 km, 69 km raid, 90 km gravel",
+   "credit": "Visuel MTB Explorer · infos : ville-montendre.fr",
+   "pays": "FR",
+   "importance": 1,
+   "origine": "veille-locale-2026-12-17-montendre",
+   "verifieLe": "2026-12-17",
+   "precisionCoordonnees": "base de loisirs du lac, départ exact non confirmé",
+   "sourceCoordonnees": "https://www.cirkwi.com/fr/point-interet/2632549-base-de-loisirs-du-lac-baron-desqueyroux",
+   "organisateur": "Oranges Mécaniques Team",
+   "statutFederation": "non vérifié",
+   "aussi": [
+    "https://www.helloasso.com/associations/oranges-mecaniques-team/evenements/l-orange-forest-2027",
+    "https://www.jonzac-haute-saintonge.com/agenda/rando-lorange-forest-6008729/"
+   ]
   }
  ]
 }
