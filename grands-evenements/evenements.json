@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16",
+ "maj": "2026-12-17",
  "note": "Grands événements et événements de stations/clubs, France et Europe. importance 5 = mythique … 1 = local. Dates vides = pas encore annoncées (mois probable, « derniere » = édition précédente). Ajouter : un fichier dans sources/ puis scripts/grands-evenements/fusionner.py ; source = page qui donne les dates.",
  "evenements": [
   {
@@ -7522,6 +7522,82 @@
    "verifieLe": "2026-12-16",
    "affiche": false,
    "coupe": false
+  },
+  {
+   "id": "premieres-pedalees-manche-1-le-perreon-2027",
+   "nom": "Premières Pédalées – manche 1",
+   "edition": 2027,
+   "debut": "2027-02-06",
+   "fin": "2027-02-06",
+   "mois": "2027-02",
+   "datesConfirmees": true,
+   "lieu": "Le Perréon",
+   "dep": "69",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 46.062781,
+   "lon": 4.600616,
+   "cat": "rando",
+   "disciplines": [
+    "rando",
+    "vtt"
+   ],
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "site": "https://veloenfrance.fr/club/069",
+   "source": "https://veloenfrance.fr/randonnee/premiere-manche-premieres-pedalees-fevrier-2027",
+   "accroche": "16 et 24 km VTT, salle des fêtes",
+   "accrocheEn": "Public MTB ride, Rhône cycling committee",
+   "credit": "Visuel MTB Explorer · infos : veloenfrance.fr",
+   "pays": "FR",
+   "importance": 1,
+   "origine": "veille-ffvelo-2027-12-17",
+   "verifieLe": "2026-12-17",
+   "precisionCoordonnees": "depart exact declare par FFVelo",
+   "sourceCoordonnees": "https://veloenfrance.fr/randonnee/premiere-manche-premieres-pedalees-fevrier-2027",
+   "organisateur": "CODEP Rhône",
+   "statutFederation": "FFVélo",
+   "aussi": [
+    "https://veloenfrance.fr/club/069"
+   ]
+  },
+  {
+   "id": "premieres-pedalees-manche-2-chabaniere-2027",
+   "nom": "Premières Pédalées – manche 2",
+   "edition": 2027,
+   "debut": "2027-02-13",
+   "fin": "2027-02-13",
+   "mois": "2027-02",
+   "datesConfirmees": true,
+   "lieu": "Chabanière",
+   "dep": "69",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.582212,
+   "lon": 4.634612,
+   "cat": "rando",
+   "disciplines": [
+    "rando",
+    "vtt"
+   ],
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "site": "https://veloenfrance.fr/club/069",
+   "source": "https://veloenfrance.fr/randonnee/130261-seconde-manche-des-premieres-pedalees",
+   "accroche": "15 et 25 km VTT, salle Villette",
+   "accrocheEn": "Public MTB ride, Rhône cycling committee",
+   "credit": "Visuel MTB Explorer · infos : veloenfrance.fr",
+   "pays": "FR",
+   "importance": 1,
+   "origine": "veille-ffvelo-2027-12-17",
+   "verifieLe": "2026-12-17",
+   "precisionCoordonnees": "depart exact declare par FFVelo",
+   "sourceCoordonnees": "https://veloenfrance.fr/randonnee/130261-seconde-manche-des-premieres-pedalees",
+   "organisateur": "CODEP Rhône",
+   "statutFederation": "FFVélo",
+   "aussi": [
+    "https://veloenfrance.fr/club/069"
+   ]
   }
  ]
 }
