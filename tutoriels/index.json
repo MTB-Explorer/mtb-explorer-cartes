@@ -176,43 +176,13 @@
  "exercises": {
   "Squats et fentes": {
    "title": "Squat",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/squat-f.mp4",
-   "sec": 287,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/squat.jpg?v=5",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/squat-h.mp4",
-   "mb": 10.3,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     28,
-     "Série 1 / 3"
-    ],
-    [
-     72,
-     "Récupération"
-    ],
-    [
-     132,
-     "Série 2 / 3"
-    ],
-    [
-     176,
-     "Récupération"
-    ],
-    [
-     237,
-     "Série 3 / 3"
-    ],
-    [
-     281,
-     "Bilan"
-    ]
-   ]
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/1a11f1e7fc0b585e9b8ff3a0e3c9f4251e2e74b2/tutoriels/coach/squat-leo.mp4",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/1a11f1e7fc0b585e9b8ff3a0e3c9f4251e2e74b2/tutoriels/coach/squat-leo.mp4",
+   "sec": 5,
+   "loop": true,
+   "desc": "Léo, ton coach, montre le squat : dos droit, genoux dans l’axe, descente contrôlée.",
+   "poster": "coach/squat.jpg?v=6",
+   "mb": 1.5
   },
   "breath": {
    "title": "Cohérence cardiaque",
@@ -236,43 +206,13 @@
   },
   "squat": {
    "title": "Squat",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/squat-f.mp4",
-   "sec": 287,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/squat.jpg?v=5",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/squat-h.mp4",
-   "mb": 10.3,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     28,
-     "Série 1 / 3"
-    ],
-    [
-     72,
-     "Récupération"
-    ],
-    [
-     132,
-     "Série 2 / 3"
-    ],
-    [
-     176,
-     "Récupération"
-    ],
-    [
-     237,
-     "Série 3 / 3"
-    ],
-    [
-     281,
-     "Bilan"
-    ]
-   ]
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/1a11f1e7fc0b585e9b8ff3a0e3c9f4251e2e74b2/tutoriels/coach/squat-leo.mp4",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/1a11f1e7fc0b585e9b8ff3a0e3c9f4251e2e74b2/tutoriels/coach/squat-leo.mp4",
+   "sec": 5,
+   "loop": true,
+   "desc": "Léo, ton coach, montre le squat : dos droit, genoux dans l’axe, descente contrôlée.",
+   "poster": "coach/squat.jpg?v=6",
+   "mb": 1.5
   },
   "respiration": {
    "title": "Cohérence cardiaque",
