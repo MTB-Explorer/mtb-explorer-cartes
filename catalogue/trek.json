@@ -4666,12 +4666,17 @@
        1272
       ]
      },
-     "frame": {},
+     "frame": {
+      "travelF": 200
+     },
      "sources": [
       "https://bikes.fan/trek-session-c-27-5-frameset-2023/",
       "Cadre : valeurs relevées dans l’équipement d’origine (unanimes sur les versions de ce cadre)"
      ],
-     "note": "Géométrie publiée en position HIGH du flip chip (la source donne aussi : Low)"
+     "note": "Géométrie publiée en position HIGH du flip chip (la source donne aussi : Low)",
+     "derived": [
+      "travelF"
+     ]
     },
     {
      "id": "vp-trek-session-158a80",
@@ -4735,12 +4740,17 @@
        1284
       ]
      },
-     "frame": {},
+     "frame": {
+      "travelF": 200
+     },
      "sources": [
       "https://bikes.fan/trek-session-c-29-frameset-2023/",
       "Cadre : valeurs relevées dans l’équipement d’origine (unanimes sur les versions de ce cadre)"
      ],
-     "note": "Géométrie publiée en position HIGH du flip chip (la source donne aussi : Low)"
+     "note": "Géométrie publiée en position HIGH du flip chip (la source donne aussi : Low)",
+     "derived": [
+      "travelF"
+     ]
     }
    ],
    "builds": [

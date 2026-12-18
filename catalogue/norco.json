@@ -2716,13 +2716,17 @@
      },
      "frame": {
       "wheel": "27,5\"",
-      "offset": 44
+      "offset": 44,
+      "travelF": 200
      },
      "sources": [
       "Bike Insights — 6085176f1de948002293c11a-norco-bicycles-shore 2023",
       "https://www.norco.com/bikes/mountain/freeride/shore/2024-shore-park-Zeb/"
      ],
-     "id": "cat-norco-shore-2023"
+     "id": "cat-norco-shore-2023",
+     "derived": [
+      "travelF"
+     ]
     }
    ],
    "builds": [
@@ -3856,13 +3860,17 @@
       ]
      },
      "frame": {
-      "frame": "Aluminium"
+      "frame": "Aluminium",
+      "travelF": 100
      },
      "sources": [
       "Bike Insights — 5ecdeba4e2ace300176c87e3-norco-bicycles-storm 2020",
       "https://www.norco.com/bikes/2020/youth/youth-cross-country/storm-aluminum/storm-43/"
      ],
-     "id": "cat-norco-storm-2020"
+     "id": "cat-norco-storm-2020",
+     "derived": [
+      "travelF"
+     ]
     },
     {
      "years": [
