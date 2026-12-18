@@ -584,7 +584,8 @@
       "travelR": 135,
       "shockSize": "210 × 55 mm",
       "rearAxle": "148 × 12 mm",
-      "bb": "BSA fileté, ISCG 05"
+      "bb": "BSA fileté, ISCG 05",
+      "offset": 44
      },
      "sources": [
       "Bike Insights — 5f5d4f0f7fbbda001719204b-polygon-bikes-siskiu 2024",
@@ -593,7 +594,10 @@
       "https://www.polysbikes.com/product/polygon-siskiu-t7-29-size-l/"
      ],
      "id": "cat-polygon-siskiu-2024",
-     "note": "Fiche Siskiu T7 : 135 mm en 29\", 140 mm en 27,5\". Fourche de 140 mm (29\")."
+     "note": "Fiche Siskiu T7 : 135 mm en 29\", 140 mm en 27,5\". Fourche de 140 mm (29\").",
+     "derived": [
+      "offset"
+     ]
     },
     {
      "years": [
