@@ -16,3 +16,6 @@ Règle : original ou CC0 d'abord. Chaque ressource réellement utilisée sera aj
 | Vélo 3D | GLB de l'appli (Sketchfab, CC-BY, crédités) | CC-BY | Oui avec crédit | Pour les vidéos sur vélo, plus tard |
 
 À ajouter en même temps que les personnages : mention des licences dans « Créations et crédits » de l'appli (Blender, MPFB, Poly Haven/ambientCG si utilisés) — une petite OTA texte.
+
+## Voix off du coach Léo (squat, 18/12/2026)
+Synthèse Piper (MIT) avec la voix « Pierre » du modèle fr_FR-upmc-medium, jeu de données UPMC, licence CC BY-SA 4.0 : https://huggingface.co/rhasspy/piper-voices/tree/main/fr/fr_FR/upmc/medium . Crédit à afficher dans « Créations et crédits » de l'appli (à ajouter lors de la prochaine mise à jour de l'appli).
