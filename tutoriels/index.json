@@ -176,8 +176,8 @@
  "exercises": {
   "Squats et fentes": {
    "title": "Squat",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/1a11f1e7fc0b585e9b8ff3a0e3c9f4251e2e74b2/tutoriels/coach/squat-leo.mp4",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/1a11f1e7fc0b585e9b8ff3a0e3c9f4251e2e74b2/tutoriels/coach/squat-leo.mp4",
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a84df06944744c99901349a33324cf7b9c4a3dc2/tutoriels/coach/squat-leo-voix.mp4",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a84df06944744c99901349a33324cf7b9c4a3dc2/tutoriels/coach/squat-leo-voix.mp4",
    "sec": 5,
    "loop": true,
    "desc": "Léo, ton coach, montre le squat : dos droit, genoux dans l’axe, descente contrôlée.",
@@ -206,8 +206,8 @@
   },
   "squat": {
    "title": "Squat",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/1a11f1e7fc0b585e9b8ff3a0e3c9f4251e2e74b2/tutoriels/coach/squat-leo.mp4",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/1a11f1e7fc0b585e9b8ff3a0e3c9f4251e2e74b2/tutoriels/coach/squat-leo.mp4",
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a84df06944744c99901349a33324cf7b9c4a3dc2/tutoriels/coach/squat-leo-voix.mp4",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a84df06944744c99901349a33324cf7b9c4a3dc2/tutoriels/coach/squat-leo-voix.mp4",
    "sec": 5,
    "loop": true,
    "desc": "Léo, ton coach, montre le squat : dos droit, genoux dans l’axe, descente contrôlée.",
