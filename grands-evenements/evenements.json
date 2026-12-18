@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17",
+ "maj": "2026-12-18",
  "note": "Grands événements et événements de stations/clubs, France et Europe. importance 5 = mythique … 1 = local. Dates vides = pas encore annoncées (mois probable, « derniere » = édition précédente). Ajouter : un fichier dans sources/ puis scripts/grands-evenements/fusionner.py ; source = page qui donne les dates.",
  "evenements": [
   {
@@ -7722,6 +7722,91 @@
    "origine": "veille-locale-2026-12-17-ultra-causse",
    "affiche": false,
    "coupe": false
+  },
+  {
+   "edition": 2027,
+   "datesConfirmees": true,
+   "region": "Pays de la Loire",
+   "cat": "rando",
+   "disciplines": [
+    "rando",
+    "vtt",
+    "gravel"
+   ],
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "pays": "FR",
+   "importance": 1,
+   "origine": "veille-sorties-locales-2027-12-18",
+   "verifieLe": "2026-12-18",
+   "affiche": false,
+   "coupe": false,
+   "id": "rando-mogette-chauche-2027",
+   "nom": "Randonnée de la Mogette",
+   "debut": "2027-02-28",
+   "fin": "2027-02-28",
+   "mois": "2027-02",
+   "lieu": "Chauché",
+   "dep": "85",
+   "lat": 46.829,
+   "lon": -1.273,
+   "site": "https://www.helloasso.com/associations/chauche-vtt/evenements/rando-mogette-2027-chauche-vtt",
+   "source": "https://www.helloasso.com/associations/chauche-vtt/evenements/rando-mogette-2027-chauche-vtt",
+   "aussi": [
+    "https://www.nafix.fr/sortie/fiche-randonnee-de-la-mogette-95625-1.html",
+    "https://www.vttrando.fr/evenement/randonnee-de-la-mogette/"
+   ],
+   "organisateur": "Chauché VTT",
+   "depart": "Salle omnisports, chemin de Fruchet",
+   "statutOrganisation": "associatif, affiliation fédérale non vérifiée",
+   "precisionCoordonnees": "commune",
+   "sourceCoordonnees": "https://www.geonames.org/3026005",
+   "accroche": "Randonnée VTT et gravel, départ salle omnisports",
+   "accrocheEn": "MTB and gravel ride from the sports hall",
+   "credit": "Visuel MTB Explorer · infos : helloasso.com"
+  },
+  {
+   "edition": 2027,
+   "datesConfirmees": true,
+   "region": "Pays de la Loire",
+   "cat": "rando",
+   "disciplines": [
+    "rando",
+    "vtt",
+    "gravel"
+   ],
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "pays": "FR",
+   "importance": 1,
+   "origine": "veille-sorties-locales-2027-12-18",
+   "verifieLe": "2026-12-18",
+   "affiche": false,
+   "coupe": false,
+   "id": "sillon-lac-savenay-2027",
+   "nom": "Sillon-Lac",
+   "debut": "2027-01-24",
+   "fin": "2027-01-24",
+   "mois": "2027-01",
+   "lieu": "Savenay",
+   "dep": "44",
+   "lat": 47.367,
+   "lon": -1.938,
+   "site": "http://www.cyclo-vtt-savenay.fr",
+   "source": "https://veloenfrance.fr/randonnee/129969-sillon-lac",
+   "aussi": [
+    "https://www.vttfrance.com/evenements/sillon-lac-savenay-2027"
+   ],
+   "organisateur": "Cyclo VTT Savenay",
+   "depart": "Hippodrome, rond-point du Golfeur",
+   "statutOrganisation": "fédéral FFVélo",
+   "precisionCoordonnees": "depart",
+   "sourceCoordonnees": "https://veloenfrance.fr/randonnee/129969-sillon-lac",
+   "accroche": "Randonnée hivernale VTT et gravel, ouverte à tous",
+   "accrocheEn": "Winter MTB and gravel ride open to all",
+   "credit": "Visuel MTB Explorer · infos : veloenfrance.fr"
   }
  ]
 }
