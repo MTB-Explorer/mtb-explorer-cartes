@@ -7807,6 +7807,40 @@
    "accroche": "Randonnée hivernale VTT et gravel, ouverte à tous",
    "accrocheEn": "Winter MTB and gravel ride open to all",
    "credit": "Visuel MTB Explorer · infos : veloenfrance.fr"
+  },
+  {
+   "id": "randos-parkinson-le-folgoet-2027",
+   "nom": "Randos Parkinson",
+   "edition": 2027,
+   "debut": "2027-02-14",
+   "fin": "2027-02-14",
+   "mois": "2027-02",
+   "datesConfirmees": true,
+   "lieu": "Le Folgoët",
+   "dep": "29",
+   "region": "Bretagne",
+   "lat": 48.559,
+   "lon": -4.335,
+   "cat": "rando",
+   "disciplines": [
+    "rando",
+    "gravel"
+   ],
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "site": "https://lefolgoet-veloclub.jimdofree.com/",
+   "source": "https://veloenfrance.fr/randonnee/randos-parkinson-2027-fevrier-2027",
+   "accroche": "Randonnée VTT solidaire de 23, 33 ou 45 km",
+   "accrocheEn": "Charity MTB ride of 23, 33 or 45 km",
+   "credit": "Visuel MTB Explorer · infos : veloenfrance.fr",
+   "pays": "FR",
+   "importance": 1,
+   "origine": "veille-sorties-locales-2027-12-18-13h",
+   "verifieLe": "2026-12-18",
+   "organisateur": "Vélo Club du Folgoët",
+   "precisionGps": "départ fédéral, arrondi à 3 décimales",
+   "statutFederation": "FFVélo"
   }
  ]
 }
