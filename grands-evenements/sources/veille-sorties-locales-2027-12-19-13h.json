@@ -1,0 +1,55 @@
+{
+ "verifieLe": "2026-12-19",
+ "recherches": [
+  "site:instagram.com/p/ VTT randonnée enduro 2027 France inscription décembre",
+  "randonnée VTT 2027 calendrier décembre 2026 club France inscriptions"
+ ],
+ "instagram": [],
+ "coordonneesOriginales": {
+  "rando-telethon-feurs-2027": [
+   45.743593,
+   4.221286
+  ]
+ },
+ "evenements": [
+  {
+   "id": "rando-telethon-feurs-2027",
+   "nom": "Randonnée VTT Gravel Téléthon",
+   "edition": 2027,
+   "debut": "2027-12-04",
+   "fin": "2027-12-04",
+   "mois": "2027-12",
+   "datesConfirmees": true,
+   "lieu": "Feurs",
+   "dep": "42",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.744,
+   "lon": 4.221,
+   "cat": "rando",
+   "disciplines": [
+    "rando",
+    "vtt",
+    "gravel"
+   ],
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "site": "https://www.squadraforezienne.com",
+   "source": "https://veloenfrance.fr/randonnee/vtt-gravel-telethon-decembre-2027",
+   "accroche": "Randonnée solidaire accompagnée de 35 km",
+   "accrocheEn": "Guided 35 km charity ride",
+   "credit": "Visuel MTB Explorer · infos : veloenfrance.fr",
+   "pays": "FR",
+   "importance": 1,
+   "origine": "veille-sorties-locales-2027-12-19-13h",
+   "verifieLe": "2026-12-19",
+   "affiche": false,
+   "coupe": false,
+   "organisateur": "Squadra Feurs",
+   "statutOrganisation": "fédéral FFVélo",
+   "depart": "Place de la mairie, 11 place Antoine Drivet",
+   "precisionCoordonnees": "départ publié par la fédération, arrondi à 3 décimales",
+   "sourceCoordonnees": "https://veloenfrance.fr/randonnee/vtt-gravel-telethon-decembre-2027"
+  }
+ ]
+}
