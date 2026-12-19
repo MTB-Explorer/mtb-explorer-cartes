@@ -296,31 +296,13 @@
   },
   "mollets": {
    "title": "Mollets",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/mollets-f.mp4",
-   "sec": 112,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/mollets.jpg?v=5",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/mollets-h.mp4",
-   "mb": 3.3,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     30,
-     "1re jambe"
-    ],
-    [
-     73,
-     "2e jambe"
-    ],
-    [
-     107,
-     "Bilan"
-    ]
-   ]
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/194d7d43909f4d77156d71549f67638e31270bda/tutoriels/coach/mollets-leo-unreal-v3.mp4",
+   "sec": 5,
+   "loop": true,
+   "desc": "Léo, ton coach, montre l’étirement des mollets : jambe tendue derrière, talon au sol.",
+   "poster": "coach/mollets.jpg?v=10",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/194d7d43909f4d77156d71549f67638e31270bda/tutoriels/coach/mollets-leo-unreal-v3.mp4",
+   "mb": 1.2
   },
   "quadriceps": {
    "title": "Quadriceps",
