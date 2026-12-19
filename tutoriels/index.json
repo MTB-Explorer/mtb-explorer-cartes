@@ -296,13 +296,31 @@
   },
   "mollets": {
    "title": "Mollets",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/285822d29483bc3f47e2be649ba6e53339575cf2/tutoriels/coach/mollets-leo-unreal.mp4",
-   "sec": 5,
-   "loop": true,
-   "desc": "Léo, ton coach, montre l’étirement des mollets : jambe tendue derrière, talon au sol.",
-   "poster": "coach/mollets.jpg?v=9",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/285822d29483bc3f47e2be649ba6e53339575cf2/tutoriels/coach/mollets-leo-unreal.mp4",
-   "mb": 1.2
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/mollets-f.mp4",
+   "sec": 112,
+   "loop": false,
+   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
+   "poster": "coach/mollets.jpg?v=5",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/mollets-h.mp4",
+   "mb": 3.3,
+   "chapters": [
+    [
+     0,
+     "Démonstration expliquée"
+    ],
+    [
+     30,
+     "1re jambe"
+    ],
+    [
+     73,
+     "2e jambe"
+    ],
+    [
+     107,
+     "Bilan"
+    ]
+   ]
   },
   "quadriceps": {
    "title": "Quadriceps",
