@@ -236,175 +236,43 @@
   },
   "planche": {
    "title": "Planche",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/planche-f.mp4",
-   "sec": 308,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/planche.jpg?v=5",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/planche-h.mp4",
-   "mb": 7.9,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     27,
-     "Série 1 / 3"
-    ],
-    [
-     78,
-     "Récupération"
-    ],
-    [
-     139,
-     "Série 2 / 3"
-    ],
-    [
-     190,
-     "Récupération"
-    ],
-    [
-     252,
-     "Série 3 / 3"
-    ],
-    [
-     302,
-     "Bilan"
-    ]
-   ]
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/07906965e36d558d93f54e63ce2474124c1a471b/tutoriels/coach/planche-leo-unreal.mp4",
+   "sec": 5,
+   "loop": true,
+   "desc": "Léo, ton coach, montre la planche : coudes sous les épaules, corps aligné, ventre serré.",
+   "poster": "coach/planche.jpg?v=7",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/07906965e36d558d93f54e63ce2474124c1a471b/tutoriels/coach/planche-leo-unreal.mp4",
+   "mb": 1.2
   },
   "gainage-lateral": {
    "title": "Gainage latéral",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/gainage-lateral-f.mp4",
-   "sec": 335,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/gainage-lateral.jpg?v=5",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/gainage-lateral-h.mp4",
-   "mb": 9.4,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     28,
-     "Série 1 / 3 · 1er côté"
-    ],
-    [
-     70,
-     "Série 1 / 3 · 2e côté"
-    ],
-    [
-     107,
-     "Récupération"
-    ],
-    [
-     139,
-     "Série 2 / 3 · 1er côté"
-    ],
-    [
-     181,
-     "Série 2 / 3 · 2e côté"
-    ],
-    [
-     218,
-     "Récupération"
-    ],
-    [
-     251,
-     "Série 3 / 3 · 1er côté"
-    ],
-    [
-     293,
-     "Série 3 / 3 · 2e côté"
-    ],
-    [
-     329,
-     "Bilan"
-    ]
-   ]
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/07906965e36d558d93f54e63ce2474124c1a471b/tutoriels/coach/gainage-lateral-leo-unreal.mp4",
+   "sec": 5,
+   "loop": true,
+   "desc": "Léo, ton coach, montre le gainage latéral : appui sur l’avant-bras, hanches hautes.",
+   "poster": "coach/gainage-lateral.jpg?v=7",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/07906965e36d558d93f54e63ce2474124c1a471b/tutoriels/coach/gainage-lateral-leo-unreal.mp4",
+   "mb": 1.2
   },
   "pompes": {
    "title": "Pompes",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pompes-f.mp4",
-   "sec": 244,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/pompes.jpg?v=5",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pompes-h.mp4",
-   "mb": 6.9,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     23,
-     "Série 1 / 3"
-    ],
-    [
-     55,
-     "Récupération"
-    ],
-    [
-     115,
-     "Série 2 / 3"
-    ],
-    [
-     146,
-     "Récupération"
-    ],
-    [
-     207,
-     "Série 3 / 3"
-    ],
-    [
-     238,
-     "Bilan"
-    ]
-   ]
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/07906965e36d558d93f54e63ce2474124c1a471b/tutoriels/coach/pompes-leo-unreal.mp4",
+   "sec": 5,
+   "loop": true,
+   "desc": "Léo, ton coach, montre les pompes : corps gainé, poitrine vers le sol, poussée contrôlée.",
+   "poster": "coach/pompes.jpg?v=7",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/07906965e36d558d93f54e63ce2474124c1a471b/tutoriels/coach/pompes-leo-unreal.mp4",
+   "mb": 1.2
   },
   "Gainage (planche, latéral)": {
    "title": "Planche",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/planche-f.mp4",
-   "sec": 308,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/planche.jpg?v=5",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/planche-h.mp4",
-   "mb": 7.9,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     27,
-     "Série 1 / 3"
-    ],
-    [
-     78,
-     "Récupération"
-    ],
-    [
-     139,
-     "Série 2 / 3"
-    ],
-    [
-     190,
-     "Récupération"
-    ],
-    [
-     252,
-     "Série 3 / 3"
-    ],
-    [
-     302,
-     "Bilan"
-    ]
-   ]
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/07906965e36d558d93f54e63ce2474124c1a471b/tutoriels/coach/planche-leo-unreal.mp4",
+   "sec": 5,
+   "loop": true,
+   "desc": "Léo, ton coach, montre la planche : coudes sous les épaules, corps aligné, ventre serré.",
+   "poster": "coach/planche.jpg?v=7",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/07906965e36d558d93f54e63ce2474124c1a471b/tutoriels/coach/planche-leo-unreal.mp4",
+   "mb": 1.2
   },
   "Renforcement spécifique VTT": {
    "title": "Pompes",
@@ -940,43 +808,13 @@
   },
   "pont-fessier": {
    "title": "Pont fessier",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pont-fessier-f.mp4",
-   "sec": 322,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/pont-fessier.jpg?v=5",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/pont-fessier-h.mp4",
-   "mb": 9.3,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     27,
-     "Série 1 / 3"
-    ],
-    [
-     84,
-     "Récupération"
-    ],
-    [
-     143,
-     "Série 2 / 3"
-    ],
-    [
-     199,
-     "Récupération"
-    ],
-    [
-     260,
-     "Série 3 / 3"
-    ],
-    [
-     316,
-     "Bilan"
-    ]
-   ]
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/07906965e36d558d93f54e63ce2474124c1a471b/tutoriels/coach/pont-fessier-leo-unreal.mp4",
+   "sec": 5,
+   "loop": true,
+   "desc": "Léo, ton coach, montre le pont fessier : genoux pliés, hanches poussées vers le haut.",
+   "poster": "coach/pont-fessier.jpg?v=7",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/07906965e36d558d93f54e63ce2474124c1a471b/tutoriels/coach/pont-fessier-leo-unreal.mp4",
+   "mb": 1.2
   },
   "fentes": {
    "title": "Fentes",
