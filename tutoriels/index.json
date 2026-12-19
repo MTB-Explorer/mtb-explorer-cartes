@@ -726,12 +726,12 @@
   },
   "fente-basse": {
    "title": "Fente basse (psoas)",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/2a64973b3add961a483f0aabfa79cf44addbde1c/tutoriels/coach/fente-basse-leo-unreal-v3.mp4",
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/dac0fee2fbb95abb22387033494abc8c9f009171/tutoriels/coach/fente-basse-leo-unreal-v2.mp4",
    "sec": 5,
    "loop": true,
    "desc": "Léo, ton coach, montre la fente basse (psoas) : genou au sol, bassin vers l’avant.",
-   "poster": "coach/fente-basse.jpg?v=11",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/2a64973b3add961a483f0aabfa79cf44addbde1c/tutoriels/coach/fente-basse-leo-unreal-v3.mp4",
+   "poster": "coach/fente-basse.jpg?v=8",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/dac0fee2fbb95abb22387033494abc8c9f009171/tutoriels/coach/fente-basse-leo-unreal-v2.mp4",
    "mb": 1.3
   },
   "back": {
