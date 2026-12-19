@@ -176,13 +176,13 @@
  "exercises": {
   "Squats et fentes": {
    "title": "Squat",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a84df06944744c99901349a33324cf7b9c4a3dc2/tutoriels/coach/squat-leo-voix.mp4",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a84df06944744c99901349a33324cf7b9c4a3dc2/tutoriels/coach/squat-leo-voix.mp4",
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/938f6b4866eb9a10faa2e791dde39cd3f678f0dd/tutoriels/coach/squat-leo-unreal.mp4",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/938f6b4866eb9a10faa2e791dde39cd3f678f0dd/tutoriels/coach/squat-leo-unreal.mp4",
    "sec": 5,
    "loop": true,
    "desc": "Léo, ton coach, montre le squat : dos droit, genoux dans l’axe, descente contrôlée.",
-   "poster": "coach/squat.jpg?v=6",
-   "mb": 1.5
+   "poster": "coach/squat.jpg?v=7",
+   "mb": 1.7
   },
   "breath": {
    "title": "Cohérence cardiaque",
@@ -206,13 +206,13 @@
   },
   "squat": {
    "title": "Squat",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a84df06944744c99901349a33324cf7b9c4a3dc2/tutoriels/coach/squat-leo-voix.mp4",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a84df06944744c99901349a33324cf7b9c4a3dc2/tutoriels/coach/squat-leo-voix.mp4",
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/938f6b4866eb9a10faa2e791dde39cd3f678f0dd/tutoriels/coach/squat-leo-unreal.mp4",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/938f6b4866eb9a10faa2e791dde39cd3f678f0dd/tutoriels/coach/squat-leo-unreal.mp4",
    "sec": 5,
    "loop": true,
    "desc": "Léo, ton coach, montre le squat : dos droit, genoux dans l’axe, descente contrôlée.",
-   "poster": "coach/squat.jpg?v=6",
-   "mb": 1.5
+   "poster": "coach/squat.jpg?v=7",
+   "mb": 1.7
   },
   "respiration": {
    "title": "Cohérence cardiaque",
@@ -980,55 +980,13 @@
   },
   "fentes": {
    "title": "Fentes",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/fentes-f.mp4",
-   "sec": 395,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/fentes.jpg?v=5",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/fentes-h.mp4",
-   "mb": 13.4,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     27,
-     "Série 1 / 3 · 1re jambe"
-    ],
-    [
-     69,
-     "Série 1 / 3 · 2e jambe"
-    ],
-    [
-     108,
-     "Récupération"
-    ],
-    [
-     167,
-     "Série 2 / 3 · 1re jambe"
-    ],
-    [
-     209,
-     "Série 2 / 3 · 2e jambe"
-    ],
-    [
-     248,
-     "Récupération"
-    ],
-    [
-     309,
-     "Série 3 / 3 · 1re jambe"
-    ],
-    [
-     350,
-     "Série 3 / 3 · 2e jambe"
-    ],
-    [
-     389,
-     "Bilan"
-    ]
-   ]
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/938f6b4866eb9a10faa2e791dde39cd3f678f0dd/tutoriels/coach/fentes-leo-unreal.mp4",
+   "sec": 5,
+   "loop": true,
+   "desc": "Léo, ton coach, montre la fente : buste droit, genou dans l’axe, descente contrôlée.",
+   "poster": "coach/fentes.jpg?v=7",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/938f6b4866eb9a10faa2e791dde39cd3f678f0dd/tutoriels/coach/fentes-leo-unreal.mp4",
+   "mb": 1.7
   },
   "fente-basse": {
    "title": "Fente basse (psoas)",
