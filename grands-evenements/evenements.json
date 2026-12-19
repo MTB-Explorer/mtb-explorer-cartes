@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "note": "Grands événements et événements de stations/clubs, France et Europe. importance 5 = mythique … 1 = local. Dates vides = pas encore annoncées (mois probable, « derniere » = édition précédente). Ajouter : un fichier dans sources/ puis scripts/grands-evenements/fusionner.py ; source = page qui donne les dates.",
  "evenements": [
   {
@@ -7927,6 +7927,45 @@
    "accroche": "Randonnée VTT solidaire de 40 km contre le cancer",
    "accrocheEn": "40 km charity MTB ride supporting cancer research",
    "sourceCoordonnees": "https://veloenfrance.fr/randonnee/tous-pour-vie-octobre-2027-1"
+  },
+  {
+   "id": "rando-telethon-feurs-2027",
+   "nom": "Randonnée VTT Gravel Téléthon",
+   "edition": 2027,
+   "debut": "2027-12-04",
+   "fin": "2027-12-04",
+   "mois": "2027-12",
+   "datesConfirmees": true,
+   "lieu": "Feurs",
+   "dep": "42",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.744,
+   "lon": 4.221,
+   "cat": "rando",
+   "disciplines": [
+    "rando",
+    "vtt",
+    "gravel"
+   ],
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "site": "https://www.squadraforezienne.com",
+   "source": "https://veloenfrance.fr/randonnee/vtt-gravel-telethon-decembre-2027",
+   "accroche": "Randonnée solidaire accompagnée de 35 km",
+   "accrocheEn": "Guided 35 km charity ride",
+   "credit": "Visuel MTB Explorer · infos : veloenfrance.fr",
+   "pays": "FR",
+   "importance": 1,
+   "origine": "veille-sorties-locales-2027-12-19-13h",
+   "verifieLe": "2026-12-19",
+   "affiche": false,
+   "coupe": false,
+   "organisateur": "Squadra Feurs",
+   "statutOrganisation": "fédéral FFVélo",
+   "depart": "Place de la mairie, 11 place Antoine Drivet",
+   "precisionCoordonnees": "départ publié par la fédération, arrondi à 3 décimales",
+   "sourceCoordonnees": "https://veloenfrance.fr/randonnee/vtt-gravel-telethon-decembre-2027"
   }
  ]
 }
