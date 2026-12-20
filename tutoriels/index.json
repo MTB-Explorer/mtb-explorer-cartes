@@ -1673,6 +1673,16 @@
    "mb": 7.4,
    "loop": false,
    "desc": "Expliqué par le coach, de la mise en place au geste complet."
+  },
+  "squat-elastique": {
+   "title": "Squat avec élastique",
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/3c690f43749ec9b2833675d11486aaa3b79d3626/tutoriels/coach/squat-elastique-leo-unreal.mp4",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/3c690f43749ec9b2833675d11486aaa3b79d3626/tutoriels/coach/squat-elastique-leo-unreal.mp4",
+   "sec": 3,
+   "loop": true,
+   "desc": "Léo, ton coach, montre le squat avec élastique autour des cuisses : genoux poussés vers l’extérieur, dos droit, descente contrôlée.",
+   "poster": "coach/squat-elastique.jpg?v=1",
+   "mb": 1.0
   }
  }
 }
