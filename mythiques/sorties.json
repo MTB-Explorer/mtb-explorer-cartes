@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-10",
+ "maj": "2026-12-20",
  "licence": "Sélection MTB Explorer. Chiffres et dates d'ouverture : sources officielles citées (FFC, départements, offices de tourisme).",
  "sorties": [
   {
@@ -1151,7 +1151,7 @@
    "accrocheEn": "Uchaux, Mont Ventoux, Dentelles de Montmirail, Vaucluse hills and Luberon: physical and technical, for seasoned riders.",
    "ouverture": "Toute l'année, selon l'enneigement du Ventoux ; accès aux massifs réglementé en été",
    "ouvertureEn": "All year, depending on snow on the Ventoux; summer access to forests is regulated",
-   "site": "https://www.provence-a-velo.fr",
+   "site": "https://www.vtopo.com/pages/itinerance/grande-traversee-de-vaucluse-a-vtt",
    "sources": [
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
    ]
