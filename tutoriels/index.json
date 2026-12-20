@@ -1,127 +1,141 @@
 {
- "version": 1,
- "updated": "2026-12-12",
+ "version": 2,
+ "updated": "2026-12-20",
  "tutorials": [
   {
    "id": "premiers-pas",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/premiers-pas-voix-f.mp4",
-   "poster": "premiers-pas.jpg?v=6",
-   "sec": 49,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/premiers-pas-voix-h.mp4"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/premiers-pas-voix-f.mp4",
+   "poster": "premiers-pas.jpg?v=59345",
+   "sec": 53,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/premiers-pas-voix-h.mp4",
+   "title": "Premiers pas",
+   "desc": "Choisir sa pratique, sa voix, découvrir la barre à cinq boutons : Carte, Calendrier, Rouler, Équipe, Moi."
   },
   {
    "id": "carte",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/carte-voix-f.mp4",
-   "poster": "carte.jpg?v=6",
-   "sec": 45,
-   "title": "La carte : fonds, lieux, couleurs et relief",
-   "desc": "Vue large et lieux, menu Fond et Couleurs, infos qui défilent, loupe, fiche d'un bike park, relief 3D et fiche d'une piste.",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/carte-voix-h.mp4"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/carte-voix-f.mp4",
+   "poster": "carte.jpg?v=59345",
+   "sec": 47,
+   "title": "La carte et ses fonds",
+   "desc": "La carte : tous les sentiers, colorés par difficulté. Le bouton Fond ouvre le menu de la carte. Plan sombre, topo, satellite, VTT ou IGN.",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/carte-voix-h.mp4"
   },
   {
    "id": "carte-terrain",
    "title": "Sur le terrain : eau, refuges, hors ligne",
-   "desc": "Points d'eau, refuges et toilettes, eau la plus proche en sortie, carte de chaleur, signalements de terrain et cartes hors ligne.",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/carte-terrain-voix-f.mp4",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/carte-terrain-voix-h.mp4",
-   "poster": "carte-terrain.jpg?v=1",
-   "sec": 32
+   "desc": "Eau, refuges, abris et toilettes sur la carte. Hors ligne : ta zone sans réseau.",
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/carte-terrain-voix-f.mp4",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/carte-terrain-voix-h.mp4",
+   "poster": "carte-terrain.jpg?v=59345",
+   "sec": 14
   },
   {
    "id": "sortie",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/sortie-voix-f.mp4",
-   "poster": "sortie.jpg?v=6",
-   "sec": 36,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/sortie-voix-h.mp4"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/sortie-voix-f.mp4",
+   "poster": "sortie.jpg?v=59345",
+   "sec": 34,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/sortie-voix-h.mp4",
+   "title": "Rouler : démarrer une sortie",
+   "desc": "Le gros bouton Rouler ouvre la feuille de départ. Choisis ce que tu veux voir : la carte… …les chiffres, ou l'écran noir pour économiser la batterie."
   },
   {
    "id": "securite",
    "title": "Sécurité en sortie",
-   "desc": "Suis-moi pour un proche, alerte d'immobilité avec SMS, fiche urgence, détection de chute et dépannage hors réseau.",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/securite-voix-f.mp4",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/securite-voix-h.mp4",
-   "poster": "securite.jpg?v=1",
-   "sec": 31
+   "desc": "Alerte d'immobilité et fiche d'urgence. Fiche d'urgence et annonces vocales.",
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/securite-voix-f.mp4",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/securite-voix-h.mp4",
+   "poster": "securite.jpg?v=59345",
+   "sec": 16
   },
   {
    "id": "itineraires",
    "title": "Créer et suivre un itinéraire",
-   "desc": "Poser ses points, distance et pentes en direct, boucles proposées, sorties en famille, sorties mythiques, puis Mes itinéraires.",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/itineraires-voix-f.mp4",
-   "poster": "itineraires.jpg?v=3",
-   "sec": 36,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/itineraires-voix-h.mp4"
+   "desc": "Itinéraire : pose tes points sur la carte. La distance et les pentes s'affichent en direct. Retrouve-les dans Mes itinéraires.",
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/itineraires-voix-f.mp4",
+   "poster": "itineraires.jpg?v=59345",
+   "sec": 20,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/itineraires-voix-h.mp4"
   },
   {
    "id": "import",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/import-voix-f.mp4",
-   "poster": "import.jpg?v=8",
-   "sec": 26,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/import-voix-h.mp4"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/import-voix-f.mp4",
+   "poster": "import.jpg?v=59345",
+   "sec": 16,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/import-voix-h.mp4",
+   "title": "Importer ses sorties",
+   "desc": "Connexions et import : Strava, Komoot, GPX. Garmin et montres : synchro automatique."
   },
   {
    "id": "pisteur",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/pisteur-voix-f.mp4",
-   "poster": "pisteur.jpg?v=5",
-   "sec": 35,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/pisteur-voix-h.mp4",
-   "desc": "Team Manager, pisteur et analyse vidéo, session pilote, suivi en direct et compétitions officielles.",
-   "title": "Team : pisteur, pilote, direct et compétitions"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/pisteur-voix-f.mp4",
+   "poster": "pisteur.jpg?v=59345",
+   "sec": 14,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/pisteur-voix-h.mp4",
+   "desc": "Team Manager : membres et rôles. Session pilote : chronos par secteur.",
+   "title": "Team : pisteur, pilote et direct"
   },
   {
    "id": "garage",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/garage-voix-f.mp4",
-   "poster": "garage.jpg?v=5",
-   "sec": 30,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/garage-voix-h.mp4",
-   "desc": "Vélo en 3D, ajout d'un vélo, fiche antivol, jauges d'usure, carnet d'entretien et dépannage au bord du sentier."
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/garage-voix-f.mp4",
+   "poster": "garage.jpg?v=59345",
+   "sec": 18,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/garage-voix-h.mp4",
+   "desc": "Ton vélo en 3D, touche pour le tourner. Entretien : jauges d'usure et rappels. Réglages : suspensions selon ton poids.",
+   "title": "Garage : ton vélo et l'entretien"
   },
   {
    "id": "coach",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach-voix-f.mp4",
-   "poster": "coach.jpg?v=5",
-   "sec": 34,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach-voix-h.mp4"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/coach-voix-f.mp4",
+   "poster": "coach.jpg?v=59345",
+   "sec": 18,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/coach-voix-h.mp4",
+   "title": "Coach et bien-être",
+   "desc": "Coach : choisis ta discipline. Âge du rider : des conseils adaptés. Bien-être : récupération, sommeil, alimentation."
   },
   {
    "id": "amis",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/amis-voix-f.mp4",
-   "poster": "amis.jpg?v=7",
-   "sec": 31,
-   "title": "Amis et profil",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/amis-voix-h.mp4"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/amis-voix-f.mp4",
+   "poster": "amis.jpg?v=59345",
+   "sec": 25,
+   "title": "Équipe : team, fil et amis",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/amis-voix-h.mp4",
+   "desc": "Équipe : ta team, le fil et tes amis. Le fil : les sorties de tes amis. Amis : ajoute-les par pseudo ou e-mail."
   },
   {
    "id": "reglages",
    "title": "Réglages des suspensions",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/reglages-voix-f.mp4",
-   "poster": "reglages.jpg?v=6",
-   "sec": 27,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/reglages-voix-h.mp4"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/reglages-voix-f.mp4",
+   "poster": "reglages.jpg?v=59345",
+   "sec": 14,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/reglages-voix-h.mp4",
+   "desc": "Réglages : la base du fabricant selon ton poids. L'assistant en étapes pour affiner."
   },
   {
    "id": "calendrier",
-   "title": "Le calendrier des courses et des sorties",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/calendrier-voix-f.mp4",
-   "poster": "calendrier.jpg?v=6",
-   "sec": 31,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/calendrier-voix-h.mp4"
+   "title": "Le calendrier",
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/calendrier-voix-f.mp4",
+   "poster": "calendrier.jpg?v=59345",
+   "sec": 18,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/calendrier-voix-h.mp4",
+   "desc": "Calendrier : courses, sorties et défis. Filtre par discipline et par région. Les défis de la semaine et du mois."
   },
   {
    "id": "defis",
    "title": "Défis, classements et coupes",
-   "desc": "Défis de la semaine et du mois, jauge, classement complet, vitrine de coupes, coupes des grands événements et bilan du dimanche.",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/defis-voix-f.mp4",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/defis-voix-h.mp4",
-   "poster": "defis.jpg?v=1",
-   "sec": 30
+   "desc": "Défi de la semaine et défi du mois. Le classement complet. Les coupes se gagnent aux grands événements.",
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/defis-voix-f.mp4",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/defis-voix-h.mp4",
+   "poster": "defis.jpg?v=59345",
+   "sec": 17
   },
   {
    "id": "param-aide",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-aide-voix-f.mp4",
-   "poster": "param-aide.jpg?v=2",
-   "sec": 17,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-aide-voix-h.mp4"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-aide-voix-f.mp4",
+   "poster": "param-aide.jpg?v=59345",
+   "sec": 9,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-aide-voix-h.mp4",
+   "title": "Paramètres : aide et informations",
+   "desc": "Tutoriels, questions fréquentes, mentions légales."
   },
   {
    "id": "param-apparence",
@@ -132,10 +146,12 @@
   },
   {
    "id": "param-appli",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-appli-voix-f.mp4",
-   "poster": "param-appli.jpg?v=3",
-   "sec": 36,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-appli-voix-h.mp4"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-appli-voix-f.mp4",
+   "poster": "param-appli.jpg?v=59345",
+   "sec": 14,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-appli-voix-h.mp4",
+   "title": "Paramètres : préférences de l’appli",
+   "desc": "Préférences : langue, notifications, apparence, carte. Voix du coach, mises à jour et modes de test."
   },
   {
    "id": "param-carte",
@@ -146,31 +162,57 @@
   },
   {
    "id": "param-compte",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-compte-voix-f.mp4",
-   "poster": "param-compte.jpg?v=2",
-   "sec": 18,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-compte-voix-h.mp4"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-compte-voix-f.mp4",
+   "poster": "param-compte.jpg?v=59345",
+   "sec": 9,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-compte-voix-h.mp4",
+   "title": "Paramètres : compte et connexion",
+   "desc": "Ton compte, ton mot de passe, l'empreinte."
   },
   {
    "id": "param-confidentialite",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-confidentialite-voix-f.mp4",
-   "poster": "param-confidentialite.jpg?v=2",
-   "sec": 19,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-confidentialite-voix-h.mp4"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-confidentialite-voix-f.mp4",
+   "poster": "param-confidentialite.jpg?v=59345",
+   "sec": 10,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-confidentialite-voix-h.mp4",
+   "title": "Paramètres : confidentialité et amis",
+   "desc": "Qui voit tes sorties, et ton point de départ."
   },
   {
    "id": "param-donnees",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-donnees-voix-f.mp4",
-   "poster": "param-donnees.jpg?v=2",
-   "sec": 18,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-donnees-voix-h.mp4"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-donnees-voix-f.mp4",
+   "poster": "param-donnees.jpg?v=59345",
+   "sec": 9,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-donnees-voix-h.mp4",
+   "title": "Paramètres : mes données",
+   "desc": "Exporte ou efface tes données."
   },
   {
    "id": "param-parcours",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-parcours-voix-f.mp4",
-   "poster": "param-parcours.jpg?v=2",
-   "sec": 20,
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/param-parcours-voix-h.mp4"
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-parcours-voix-f.mp4",
+   "poster": "param-parcours.jpg?v=59345",
+   "sec": 10,
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-parcours-voix-h.mp4",
+   "title": "Paramètres : mes parcours",
+   "desc": "Tes parcours enregistrés."
+  },
+  {
+   "id": "moi",
+   "title": "Moi : coach, garage, sorties et profil",
+   "desc": "Moi : tout ce qui te concerne. Coach : séances et conseils adaptés à ta pratique. Garage : ton vélo en 3D, l'entretien, les réglages.",
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/moi-voix-f.mp4",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/moi-voix-h.mp4",
+   "poster": "moi.jpg?v=59345",
+   "sec": 33
+  },
+  {
+   "id": "param-carrousel",
+   "title": "Paramètres : widget d’accueil",
+   "desc": "Le widget d'accueil : tes fenêtres sur la carte.",
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-carrousel-voix-f.mp4",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/eb82101a7a0a3ba63ec3470382b42193891a67a3/tutoriels/param-carrousel-voix-h.mp4",
+   "poster": "param-carrousel.jpg?v=59345",
+   "sec": 11
   }
  ],
  "exercises": {
