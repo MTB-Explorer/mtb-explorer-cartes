@@ -3,7 +3,7 @@
 // À COMPLÉTER par seb : tant qu'un champ est vide, les pages affichent « [à compléter] ».
 // Doit rester identique à EDITOR dans src/legal.js de l'appli.
 window.EDITEUR = {
-  nom: 'Sébastien de Barberin', // prénom et nom
+  nom: 'MTB Explorer (pseudo de l\'éditeur)', // pseudo public, choisi par seb le 20/12 ; nom légal à ajouter après création de la micro-entreprise
   email: 'MTBExplorer13@gmail.com',  // adresse de contact publique (questions, demandes RGPD, suppression)
   ville: '',  // facultatif
 };
