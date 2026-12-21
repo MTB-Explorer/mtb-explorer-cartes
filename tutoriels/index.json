@@ -338,13 +338,13 @@
   },
   "mollets": {
    "title": "Mollets",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/194d7d43909f4d77156d71549f67638e31270bda/tutoriels/coach/mollets-leo-unreal-v3.mp4",
-   "sec": 5,
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a483d31ae59a64df6d181382234b9283d15f2fd7/tutoriels/coach/mollets-leo-unreal-v8.mp4",
+   "sec": 6,
    "loop": true,
-   "desc": "Léo, ton coach, montre l’étirement des mollets : jambe tendue derrière, talon au sol.",
-   "poster": "coach/mollets.jpg?v=10",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/194d7d43909f4d77156d71549f67638e31270bda/tutoriels/coach/mollets-leo-unreal-v3.mp4",
-   "mb": 1.2
+   "desc": "Léo, ton coach, montre l’étirement des mollets : jambe arrière tendue, talon au sol, mains sur la cuisse avant.",
+   "poster": "coach/mollets.jpg?v=11",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a483d31ae59a64df6d181382234b9283d15f2fd7/tutoriels/coach/mollets-leo-unreal-v8.mp4",
+   "mb": 1.4
   },
   "quadriceps": {
    "title": "Quadriceps",
@@ -416,31 +416,13 @@
   },
   "rotations-thoraciques": {
    "title": "Rotations thoraciques",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/rotations-thoraciques-f.mp4",
-   "sec": 158,
-   "loop": false,
-   "desc": "Le coach fait l’exercice avec toi : séries comptées, repos chronométrés, muscles travaillés en orange.",
-   "poster": "coach/rotations-thoraciques.jpg?v=5",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/bc1c6d5b0c6a0127f855a4abe94ac68f062de81f/tutoriels/coach/rotations-thoraciques-h.mp4",
-   "mb": 5.6,
-   "chapters": [
-    [
-     0,
-     "Démonstration expliquée"
-    ],
-    [
-     26,
-     "1er côté"
-    ],
-    [
-     91,
-     "2e côté"
-    ],
-    [
-     152,
-     "Bilan"
-    ]
-   ]
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a483d31ae59a64df6d181382234b9283d15f2fd7/tutoriels/coach/rotations-thoraciques-leo-unreal.mp4",
+   "sec": 5,
+   "loop": true,
+   "desc": "Léo, ton coach, montre les rotations thoraciques : à quatre pattes, main derrière la tête, coude ouvert vers le ciel.",
+   "poster": "coach/rotations-thoraciques.jpg?v=6",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a483d31ae59a64df6d181382234b9283d15f2fd7/tutoriels/coach/rotations-thoraciques-leo-unreal.mp4",
+   "mb": 1.1
   },
   "pigeon": {
    "title": "Pigeon",
@@ -768,13 +750,13 @@
   },
   "fente-basse": {
    "title": "Fente basse (psoas)",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/dac0fee2fbb95abb22387033494abc8c9f009171/tutoriels/coach/fente-basse-leo-unreal-v2.mp4",
-   "sec": 5,
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a483d31ae59a64df6d181382234b9283d15f2fd7/tutoriels/coach/fente-basse-leo-unreal-v5.mp4",
+   "sec": 10,
    "loop": true,
-   "desc": "Léo, ton coach, montre la fente basse (psoas) : genou au sol, bassin vers l’avant.",
-   "poster": "coach/fente-basse.jpg?v=8",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/dac0fee2fbb95abb22387033494abc8c9f009171/tutoriels/coach/fente-basse-leo-unreal-v2.mp4",
-   "mb": 1.3
+   "desc": "Léo, ton coach, montre la fente basse (psoas) : genou au sol, bassin vers l’avant, dos droit.",
+   "poster": "coach/fente-basse.jpg?v=9",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/a483d31ae59a64df6d181382234b9283d15f2fd7/tutoriels/coach/fente-basse-leo-unreal-v5.mp4",
+   "mb": 2.2
   },
   "back": {
    "title": "Pont fessier",
