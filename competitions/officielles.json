@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14",
+ "maj": "2026-12-21",
  "note": "Compétitions officielles (FFC, UCI, UEC). Régional/France : calendrier FFC relu chaque lundi. Europe/monde : scripts/competitions/internationales.json (sourcé). Généré par scripts/competitions/build_competitions.py, ne pas modifier à la main.",
  "niveaux": [
   {
@@ -55,30 +55,6 @@
  ],
  "competitions": [
   {
-   "id": "ffc-C6397038012",
-   "nom": "GRAND PRIX VCL 228",
-   "niveau": "region",
-   "type": "course",
-   "disciplines": [
-    "xc"
-   ],
-   "debut": "2026-12-19",
-   "fin": "2026-12-19",
-   "datesConfirmees": true,
-   "lieu": "Martinique",
-   "pays": "France",
-   "region": "Outre-mer",
-   "dep": "972",
-   "site": "https://competitions.ffc.fr/calendrier/competition/2026/C6397038012/grand-prix-vcl-228/",
-   "inscription": "https://competitions.ffc.fr/calendrier/competition/2026/C6397038012/grand-prix-vcl-228/",
-   "source": "FFC",
-   "origine": "ffc",
-   "organisateur": "VÉLO CLUB LUCEEN 228",
-   "lat": 14.48554,
-   "lon": -60.94512,
-   "mois": "2026-12"
-  },
-  {
    "id": "ffc-C5244007091",
    "nom": "NANTES (Ecole de vélo BMX)",
    "niveau": "region",
@@ -125,6 +101,56 @@
    "organisateur": "BMX 37 EVÉNEMENTS",
    "lat": 47.39864,
    "lon": 0.6965263,
+   "mois": "2027-01",
+   "grandId": "indoor-de-tours-bmx-2027"
+  },
+  {
+   "id": "ffc-C5130030018",
+   "nom": "RANDO VTT/Gravel : 14ème VT'Truffes d'Uzès",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-01-24",
+   "fin": "2027-01-24",
+   "datesConfirmees": true,
+   "lieu": "Gard",
+   "pays": "France",
+   "region": "Occitanie",
+   "dep": "30",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C5130030018/rando-vttgravel-14eme-vttruffes-duzes/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C5130030018/rando-vttgravel-14eme-vttruffes-duzes/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "UZES VELO CLUB",
+   "lat": 44.01366,
+   "lon": 4.416,
+   "mois": "2027-01",
+   "grandId": "la-vttruffes-2027"
+  },
+  {
+   "id": "ffc-C6297025007",
+   "nom": "les 4h de VTT du CCSL",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-01-24",
+   "fin": "2027-01-24",
+   "datesConfirmees": true,
+   "lieu": "La Réunion",
+   "pays": "France",
+   "region": "Outre-mer",
+   "dep": "974",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C6297025007/les-4h-de-vtt-du-ccsl/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C6297025007/les-4h-de-vtt-du-ccsl/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "CLUB CYCLISTE ST-LOUISIEN",
+   "lat": -21.14417,
+   "lon": 55.4586,
    "mois": "2027-01"
   },
   {
@@ -149,6 +175,31 @@
    "organisateur": "OC RAPHAELOIS",
    "lat": 43.45746,
    "lon": 6.847342,
+   "mois": "2027-01",
+   "grandId": "6-heures-du-creps-saint-raphael-2027"
+  },
+  {
+   "id": "ffc-C6297006005",
+   "nom": "4 HEURES VTT DE SAINT JOSEPH",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-01-31",
+   "fin": "2027-01-31",
+   "datesConfirmees": true,
+   "lieu": "La Réunion",
+   "pays": "France",
+   "region": "Outre-mer",
+   "dep": "974",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C6297006005/4-heures-vtt-de-saint-joseph/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C6297006005/4-heures-vtt-de-saint-joseph/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "VELO CLUB DE SAINT-JOSEPH",
+   "lat": -21.30635,
+   "lon": 55.64207,
    "mois": "2027-01"
   },
   {
@@ -197,7 +248,8 @@
    "organisateur": "BMX MOURS-ROMANS",
    "lat": 45.07101,
    "lon": 5.059239,
-   "mois": "2027-02"
+   "mois": "2027-02",
+   "grandId": "trophee-de-la-raviole-bmx-mours-2027"
   },
   {
    "id": "ffc-C5383051004",
@@ -221,7 +273,8 @@
    "organisateur": "AC GASSINOIS",
    "lat": 43.23921,
    "lon": 6.586175,
-   "mois": "2027-02"
+   "mois": "2027-02",
+   "grandId": "enduro-des-3-caps-gassin-2027"
   },
   {
    "id": "ffc-4914300002",
@@ -250,6 +303,30 @@
    "grandId": "caen-bmx-indoor-2027"
   },
   {
+   "id": "ffc-C4976352055",
+   "nom": "TRJV - ENDURO LILLEBONNE",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "enduro"
+   ],
+   "debut": "2027-02-21",
+   "fin": "2027-02-21",
+   "datesConfirmees": true,
+   "lieu": "Seine-Maritime",
+   "pays": "France",
+   "region": "Normandie",
+   "dep": "76",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4976352055/trjv-enduro-lillebonne/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4976352055/trjv-enduro-lillebonne/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "OBJECTIF VTT LILLEBONNE",
+   "lat": 49.50873,
+   "lon": 0.5340418,
+   "mois": "2027-02"
+  },
+  {
    "id": "ffc-5384236007",
    "nom": "UCI C1 - SARRIANS",
    "niveau": "france",
@@ -272,7 +349,8 @@
    "organisateur": "BMX CLUB SARRIANS",
    "lat": 44.09932,
    "lon": 4.95727,
-   "mois": "2027-02"
+   "mois": "2027-02",
+   "grandId": "uci-c1-bmx-sarrians-2027"
   },
   {
    "id": "ffc-C4169063003",
@@ -378,7 +456,7 @@
    "niveau": "region",
    "type": "course",
    "disciplines": [
-    "enduro"
+    "xc"
    ],
    "debut": "2027-03-06",
    "fin": "2027-03-06",
@@ -711,6 +789,30 @@
    "mois": "2027-04"
   },
   {
+   "id": "ffc-C4103005008",
+   "nom": "Montluçon BMX",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-04-03",
+   "fin": "2027-04-03",
+   "datesConfirmees": true,
+   "lieu": "Allier",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "03",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4103005008/montlucon-bmx/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4103005008/montlucon-bmx/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "MONTLUCON BMX",
+   "lat": 46.33859,
+   "lon": 2.603905,
+   "mois": "2027-04"
+  },
+  {
    "id": "ffc-C4270082008",
    "nom": "Randuro H2R",
    "niveau": "region",
@@ -967,6 +1069,30 @@
    "organisateur": "GOLENE EVASION.",
    "lat": 45.24704,
    "lon": 4.228516,
+   "mois": "2027-04"
+  },
+  {
+   "id": "ffc-C4169111001",
+   "nom": "STE CONSORCE- COUPE AIN RHONE METROPOLE LYON - MANCHE 1 - 20 POUCES",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-04-24",
+   "fin": "2027-04-24",
+   "datesConfirmees": true,
+   "lieu": "Rhône",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "69",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4169111001/ste-consorce-coupe-ain-rhone-metropole-lyon-manche-1-20-pouces/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4169111001/ste-consorce-coupe-ain-rhone-metropole-lyon-manche-1-20-pouces/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "SAINTE CONSORCE BMX TEAM",
+   "lat": 45.77444,
+   "lon": 4.693527,
    "mois": "2027-04"
   },
   {
@@ -1469,8 +1595,8 @@
    "mois": "2027-05"
   },
   {
-   "id": "ffc-C4142043053",
-   "nom": "TDJV SAVIGNEUX TRIAL ET XCE",
+   "id": "ffc-C5148101065",
+   "nom": "XC DE MENDE -U7 à U17",
    "niveau": "region",
    "type": "course",
    "disciplines": [
@@ -1479,17 +1605,17 @@
    "debut": "2027-05-29",
    "fin": "2027-05-29",
    "datesConfirmees": true,
-   "lieu": "Loire",
+   "lieu": "Lozère",
    "pays": "France",
-   "region": "Auvergne-Rhône-Alpes",
-   "dep": "42",
-   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4142043053/tdjv-savigneux-trial-et-xce/",
-   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4142043053/tdjv-savigneux-trial-et-xce/",
+   "region": "Occitanie",
+   "dep": "48",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C5148101065/xc-de-mende-u7-a-u17/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C5148101065/xc-de-mende-u7-a-u17/",
    "source": "FFC",
    "origine": "ffc",
-   "organisateur": "V.V. SAVIGNOLAIS",
-   "lat": 45.62239,
-   "lon": 4.100396,
+   "organisateur": "VELO CLUB MENDE LOZERE",
+   "lat": 44.52945,
+   "lon": 3.480869,
    "mois": "2027-05"
   },
   {
@@ -1841,6 +1967,30 @@
    "mois": "2027-06"
   },
   {
+   "id": "ffc-C4142043053",
+   "nom": "TDJV SAVIGNEUX TRIAL ET XCE",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-06-19",
+   "fin": "2027-06-19",
+   "datesConfirmees": true,
+   "lieu": "Loire",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "42",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4142043053/tdjv-savigneux-trial-et-xce/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4142043053/tdjv-savigneux-trial-et-xce/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "V.V. SAVIGNOLAIS",
+   "lat": 45.62239,
+   "lon": 4.100396,
+   "mois": "2027-06"
+  },
+  {
    "id": "ffc-C4174177007",
    "nom": "TDJV des moises",
    "niveau": "region",
@@ -1910,6 +2060,30 @@
    "organisateur": "UNITEAM CYCLING",
    "lat": 45.49033,
    "lon": 4.250265,
+   "mois": "2027-06"
+  },
+  {
+   "id": "ffc-C4169116013",
+   "nom": "LIMONEST - 3ème MANCHE COUPE AIN RHONE BMX - 20'",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-06-26",
+   "fin": "2027-06-26",
+   "datesConfirmees": true,
+   "lieu": "Rhône",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "69",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4169116013/limonest-3eme-manche-coupe-ain-rhone-bmx-20/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4169116013/limonest-3eme-manche-coupe-ain-rhone-bmx-20/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "BMX VTT LIMONEST",
+   "lat": 45.83033,
+   "lon": 4.771682,
    "mois": "2027-06"
   },
   {
@@ -2670,6 +2844,30 @@
    "mois": "2027-09"
   },
   {
+   "id": "ffc-C4163147001",
+   "nom": "TDJV DES BOIS NOIRS",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-09-25",
+   "fin": "2027-09-25",
+   "datesConfirmees": true,
+   "lieu": "Loire",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "42",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4163147001/tdjv-des-bois-noirs/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4163147001/tdjv-des-bois-noirs/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "VTT CLUB DES BOIS NOIRS",
+   "lat": 45.85242,
+   "lon": 3.753758,
+   "mois": "2027-09"
+  },
+  {
    "id": "ffc-C4138072039",
    "nom": "SEYSSINS - TDJV DE SEYSSINS EC",
    "niveau": "region",
@@ -2799,6 +2997,54 @@
    "organisateur": "BMX CLUB PIERRELATTE",
    "lat": 44.36069,
    "lon": 4.687151,
+   "mois": "2027-10"
+  },
+  {
+   "id": "ffc-C4101101009",
+   "nom": "AIN PULSION - COUPE AIN RHONE BMX OPEN",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-10-23",
+   "fin": "2027-10-23",
+   "datesConfirmees": true,
+   "lieu": "Ain",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "01",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4101101009/ain-pulsion-coupe-ain-rhone-bmx-open/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4101101009/ain-pulsion-coupe-ain-rhone-bmx-open/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "AIN'PULSION COTIERE BMX",
+   "lat": 45.84462,
+   "lon": 5.027832,
+   "mois": "2027-10"
+  },
+  {
+   "id": "ffc-C4101101011",
+   "nom": "AIN'PULSION- Coupe des lacs - Manche 3",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-10-24",
+   "fin": "2027-10-24",
+   "datesConfirmees": true,
+   "lieu": "Ain",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "01",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4101101011/ainpulsion-coupe-des-lacs-manche-3/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4101101011/ainpulsion-coupe-des-lacs-manche-3/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "AIN'PULSION COTIERE BMX",
+   "lat": 45.84462,
+   "lon": 5.027832,
    "mois": "2027-10"
   },
   {
