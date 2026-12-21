@@ -286,6 +286,32 @@
    "maxzoom": 14,
    "mo": 77,
    "date": "2026-12-05"
+  },
+  {
+   "id": "belgium",
+   "url": "sentiers-belgium.pmtiles",
+   "bbox": [
+    2.3407,
+    49.4949,
+    6.4103,
+    51.5984
+   ],
+   "maxzoom": 14,
+   "mo": 62,
+   "date": "2026-12-21"
+  },
+  {
+   "id": "luxembourg",
+   "url": "sentiers-luxembourg.pmtiles",
+   "bbox": [
+    5.733,
+    49.4455,
+    6.5322,
+    50.185
+   ],
+   "maxzoom": 14,
+   "mo": 8,
+   "date": "2026-12-21"
   }
  ]
 }
