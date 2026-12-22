@@ -469,13 +469,13 @@
   },
   "chat-vache": {
    "title": "Chat-vache",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/93bd51bb105f51fcbe389724a951088d658d6d1f/tutoriels/coach/chat-vache-leo-unreal.mp4",
-   "sec": 5,
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/d362df37878b534650060fa8823eaebb6dd50efe/tutoriels/coach/chat-vache-leo-unreal-v2.mp4",
+   "sec": 12,
    "loop": true,
-   "desc": "Léo, ton coach, montre le chat-vache : dos creusé puis arrondi, mouvement lent et respiré.",
-   "poster": "coach/chat-vache.jpg?v=7",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/93bd51bb105f51fcbe389724a951088d658d6d1f/tutoriels/coach/chat-vache-leo-unreal.mp4",
-   "mb": 1.2
+   "desc": "Léo, ton coach, montre le chat-vache : à quatre pattes, genoux au sol, dos creusé puis arrondi, mouvement lent et respiré.",
+   "poster": "coach/chat-vache.jpg?v=8",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/d362df37878b534650060fa8823eaebb6dd50efe/tutoriels/coach/chat-vache-leo-unreal-v2.mp4",
+   "mb": 2.0
   },
   "rotations-thoraciques": {
    "title": "Rotations thoraciques",
