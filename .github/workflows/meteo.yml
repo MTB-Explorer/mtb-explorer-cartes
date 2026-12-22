@@ -1,0 +1,55 @@
+name: Météo - relais AROME (Météo-France)
+# Toutes les 3 h : lit la dernière prévision AROME (Météo-France, Licence Ouverte Etalab 2.0) avec la clé du secret
+# METEOFRANCE_API_KEY, écrit de petites tuiles JSON (une par carré de 0,25°) et les publie sur la branche « meteo-data »
+# (un seul commit, réécrit à chaque fois : le dépôt ne grossit pas). L'appli lit
+# https://raw.githubusercontent.com/mtb-explorer/mtb-explorer-cartes/meteo-data/t/<i>_<j>.json
+# Sans le secret : ce workflow ne fait rien et réussit (l'appli utilise alors son secours).
+# Lancement manuel : onglet Actions > « Météo - relais AROME » > Run workflow ; cocher « probe » pour un simple diagnostic.
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: 'Diagnostic seulement (noms de couvertures, run, une grille) : rien n''est publié'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: meteo
+  cancel-in-progress: false
+jobs:
+  meteo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      METEOFRANCE_API_KEY: ${{ secrets.METEOFRANCE_API_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          lfs: false
+          sparse-checkout: scripts/meteo
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Dépendances (décodage GRIB)
+        run: pip install --quiet eccodes numpy pytest
+      - name: Tests du relais
+        run: python3 -m pytest -q scripts/meteo
+      - name: Diagnostic
+        if: ${{ inputs.probe }}
+        run: python3 scripts/meteo/build_meteo.py --probe
+      - name: Générer les tuiles
+        if: ${{ !inputs.probe }}
+        run: python3 scripts/meteo/build_meteo.py --out meteo-sortie
+      - name: Publier sur la branche meteo-data
+        if: ${{ !inputs.probe && hashFiles('meteo-sortie/meta.json') != '' }}
+        run: |
+          cd meteo-sortie
+          git init -q -b meteo-data
+          git config user.name "mtb-explorer-bot"
+          git config user.email "mtb-explorer-bot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Météo AROME $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" meteo-data
