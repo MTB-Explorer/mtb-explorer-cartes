@@ -1,6 +1,6 @@
 # Mentions et droits sur les données de ce dépôt (17/12/2026)
 
-## 1. Données OpenStreetMap (`sentiers-*.pmtiles`, `regions.json`)
+## 1. Données OpenStreetMap (`sentiers-*.pmtiles`, `regions.json`, `falaises/*.json`)
 © les contributeurs d'OpenStreetMap (https://www.openstreetmap.org/copyright), base de données dérivée diffusée sous
 Open Database License (ODbL) 1.0 : https://opendatacommons.org/licenses/odbl/1-0/
 Réutilisation permise à ces conditions (mention, partage à l'identique, ouverture de la base dérivée).
