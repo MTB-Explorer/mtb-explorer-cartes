@@ -411,23 +411,23 @@
   },
   "quadriceps": {
    "title": "Quadriceps",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-coach-2/quadriceps-leo-unreal-v2.mp4",
-   "sec": 5,
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/d7253243b30bd4d523fda5f6f9c0f6aa91cd1d08/tutoriels/coach/quadriceps-leo-unreal-v3.mp4",
+   "sec": 12,
    "loop": true,
-   "desc": "Léo, ton coach, montre l’étirement des quadriceps : cheville attrapée, genou vers le bas, respiration calme.",
-   "poster": "coach/quadriceps.jpg?v=8",
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-coach-2/quadriceps-leo-unreal-v2.mp4",
-   "mb": 1.3
+   "desc": "Léo, ton coach, montre l’étirement des quadriceps : main sur le pied derrière toi, genou vers le sol, respiration calme.",
+   "poster": "coach/quadriceps.jpg?v=9",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/d7253243b30bd4d523fda5f6f9c0f6aa91cd1d08/tutoriels/coach/quadriceps-leo-unreal-v3.mp4",
+   "mb": 2.9
   },
   "ischios": {
    "title": "Ischio-jambiers",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-coach-1/ischios-leo-unreal-v2.mp4",
-   "sec": 5,
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/d7253243b30bd4d523fda5f6f9c0f6aa91cd1d08/tutoriels/coach/ischios-leo-unreal-v3.mp4",
+   "sec": 12,
    "loop": true,
-   "desc": "Léo, ton coach, montre l’étirement des ischio-jambiers : jambe tendue, buste qui penche doucement.",
-   "poster": "coach/ischios.jpg?v=8",
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-coach-1/ischios-leo-unreal-v2.mp4",
-   "mb": 1.3
+   "desc": "Léo, ton coach, montre l’étirement des ischio-jambiers : jambe tendue devant, talon au sol, buste qui penche depuis les hanches, dos plat.",
+   "poster": "coach/ischios.jpg?v=9",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/d7253243b30bd4d523fda5f6f9c0f6aa91cd1d08/tutoriels/coach/ischios-leo-unreal-v3.mp4",
+   "mb": 2.9
   },
   "fessiers": {
    "title": "Fessiers",
