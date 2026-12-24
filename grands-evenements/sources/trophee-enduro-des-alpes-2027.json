@@ -1,0 +1,189 @@
+{
+ "evenements": [
+  {
+   "nom": "Enduro de Montclar Vallée de la Blanche",
+   "pays": "FR",
+   "lieu": "Montclar",
+   "dep": "04",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.43,
+   "lon": 6.35,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-05-06",
+   "fin": "2027-05-08",
+   "datesConfirmees": true,
+   "mois": "2027-05",
+   "site": "https://endurodesalpes.com/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Étape 1 du Trophée Enduro des Alpes",
+   "accrocheEn": "Stage 1 of the Trophée Enduro des Alpes"
+  },
+  {
+   "nom": "Enduro Oz – Espace Alpe d'Huez",
+   "pays": "FR",
+   "lieu": "Oz-en-Oisans",
+   "dep": "38",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.13,
+   "lon": 6.04,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-06-24",
+   "fin": "2027-06-27",
+   "datesConfirmees": true,
+   "mois": "2027-06",
+   "site": "https://endurodesalpes.com/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Étape du Trophée Enduro des Alpes, hors classement général",
+   "accrocheEn": "Trophée Enduro des Alpes stage, outside the overall ranking"
+  },
+  {
+   "nom": "Enduro de la Forêt Verte",
+   "pays": "FR",
+   "lieu": "Risoul",
+   "dep": "05",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.63,
+   "lon": 6.65,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-07-03",
+   "fin": "2027-07-04",
+   "datesConfirmees": true,
+   "mois": "2027-07",
+   "site": "https://endurodesalpes.com/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Étape 3 du Trophée Enduro des Alpes, Risoul/Vars",
+   "accrocheEn": "Stage 3 of the Trophée Enduro des Alpes, Risoul/Vars"
+  },
+  {
+   "nom": "Enduro des Belleville",
+   "pays": "FR",
+   "lieu": "Les Belleville",
+   "dep": "73",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.38,
+   "lon": 6.5,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-07-17",
+   "fin": "2027-07-18",
+   "datesConfirmees": true,
+   "mois": "2027-07",
+   "site": "https://endurodesalpes.com/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Étape 4 du Trophée Enduro des Alpes",
+   "accrocheEn": "Stage 4 of the Trophée Enduro des Alpes"
+  },
+  {
+   "nom": "Enduro d'Aussois",
+   "pays": "FR",
+   "lieu": "Aussois",
+   "dep": "73",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.22,
+   "lon": 6.74,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-08-28",
+   "fin": "2027-08-29",
+   "datesConfirmees": true,
+   "mois": "2027-08",
+   "site": "https://endurodesalpes.com/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Étape 5 du Trophée Enduro des Alpes",
+   "accrocheEn": "Stage 5 of the Trophée Enduro des Alpes"
+  },
+  {
+   "nom": "Enduro de Réallon Serre-Ponçon",
+   "pays": "FR",
+   "lieu": "Réallon",
+   "dep": "05",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.55,
+   "lon": 6.38,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-09-04",
+   "fin": "2027-09-05",
+   "datesConfirmees": true,
+   "mois": "2027-09",
+   "site": "https://endurodesalpes.com/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Étape 6 du Trophée Enduro des Alpes",
+   "accrocheEn": "Stage 6 of the Trophée Enduro des Alpes"
+  },
+  {
+   "nom": "Derby de Chamrousse",
+   "pays": "FR",
+   "lieu": "Chamrousse",
+   "dep": "38",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.11,
+   "lon": 5.88,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-09-18",
+   "fin": "2027-09-19",
+   "datesConfirmees": true,
+   "mois": "2027-09",
+   "site": "https://endurodesalpes.com/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Étape 7 du Trophée Enduro des Alpes",
+   "accrocheEn": "Stage 7 of the Trophée Enduro des Alpes"
+  },
+  {
+   "nom": "Stand'Up Enduro Auron",
+   "pays": "FR",
+   "lieu": "Auron",
+   "dep": "06",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.24,
+   "lon": 6.93,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 2,
+   "debut": "2027-10-16",
+   "fin": "2027-10-17",
+   "datesConfirmees": true,
+   "mois": "2027-10",
+   "site": "https://endurodesalpes.com/standupenduro-auron/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "5e édition, enduro caritatif, hors classement général",
+   "accrocheEn": "5th edition, charity enduro, outside the overall ranking"
+  }
+ ],
+ "ecartes": []
+}
