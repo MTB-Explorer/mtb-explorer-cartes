@@ -431,13 +431,13 @@
   },
   "fessiers": {
    "title": "Fessiers",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-coach-1/fessiers-leo-unreal.mp4",
-   "sec": 5,
+   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/8c50a64e6b5464966f704f45ee3949be951d95bb/tutoriels/coach/fessiers-leo-unreal-v4.mp4",
+   "sec": 12,
    "loop": true,
-   "desc": "Léo, ton coach, montre l’étirement des fessiers : genou ramené vers toi, buste droit.",
-   "poster": "coach/fessiers.jpg?v=9",
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-coach-1/fessiers-leo-unreal.mp4",
-   "mb": 1.2
+   "desc": "Léo, ton coach, montre l’étirement des fessiers « figure 4 » : cheville posée sur le genou opposé, assis vers l’arrière, dos droit.",
+   "poster": "coach/fessiers.jpg?v=10",
+   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/8c50a64e6b5464966f704f45ee3949be951d95bb/tutoriels/coach/fessiers-leo-unreal-v4.mp4",
+   "mb": 2.9
   },
   "stretch": {
    "title": "Quadriceps",
