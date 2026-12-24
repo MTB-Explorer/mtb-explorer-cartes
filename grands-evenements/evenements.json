@@ -2239,6 +2239,35 @@
    "origine": "stations-europe"
   },
   {
+   "nom": "Enduro de Montclar Vallée de la Blanche",
+   "pays": "FR",
+   "lieu": "Montclar",
+   "dep": "04",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.397,
+   "lon": 6.35,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-05-06",
+   "fin": "2027-05-08",
+   "datesConfirmees": true,
+   "mois": "2027-05",
+   "site": "https://provence-alpes-cotedazur.com/en/things-to-do/events/all-events/2eme-etape-du-trophee-enduro-des-alpes-a-montclar-montclar-en-5462587",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Étape du Trophée Enduro des Alpes",
+   "accrocheEn": "Trophée Enduro des Alpes round",
+   "edition": 2027,
+   "id": "enduro-de-montclar-vallee-de-la-blanche-2027",
+   "picto": "mountain",
+   "rayonKm": 15,
+   "credit": "Visuel MTB Explorer · infos : provence-alpes-cotedazur.com",
+   "origine": "stations-france"
+  },
+  {
    "nom": "Raid VTT Les Chemins du Soleil",
    "pays": "FR",
    "lieu": "Saillans",
@@ -2660,6 +2689,35 @@
    "origine": "randos-france"
   },
   {
+   "nom": "Enduro Oz – Espace Alpe d'Huez",
+   "pays": "FR",
+   "lieu": "Oz-en-Oisans",
+   "dep": "38",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.13,
+   "lon": 6.04,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-06-24",
+   "fin": "2027-06-27",
+   "datesConfirmees": true,
+   "mois": "2027-06",
+   "site": "https://endurodesalpes.com/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Étape du Trophée Enduro des Alpes, hors classement général",
+   "accrocheEn": "Trophée Enduro des Alpes stage, outside the overall ranking",
+   "edition": 2027,
+   "id": "enduro-oz-espace-alpe-d-huez-2027",
+   "picto": "mountain",
+   "rayonKm": 15,
+   "credit": "Visuel MTB Explorer · infos : endurodesalpes.com",
+   "origine": "trophee-enduro-des-alpes-2027"
+  },
+  {
    "nom": "Titan Mountain Andorra",
    "pays": "AD",
    "lieu": "Andorre",
@@ -2885,6 +2943,35 @@
    "origine": "stations-europe"
   },
   {
+   "nom": "Enduro de la Forêt Verte",
+   "pays": "FR",
+   "lieu": "Risoul",
+   "dep": "05",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.63,
+   "lon": 6.65,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-07-03",
+   "fin": "2027-07-04",
+   "datesConfirmees": true,
+   "mois": "2027-07",
+   "site": "https://endurodesalpes.com/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Étape 3 du Trophée Enduro des Alpes, Risoul/Vars",
+   "accrocheEn": "Stage 3 of the Trophée Enduro des Alpes, Risoul/Vars",
+   "edition": 2027,
+   "id": "enduro-de-la-foret-verte-2027",
+   "picto": "mountain",
+   "rayonKm": 15,
+   "credit": "Visuel MTB Explorer · infos : endurodesalpes.com",
+   "origine": "trophee-enduro-des-alpes-2027"
+  },
+  {
    "nom": "Enduro2 Verbier",
    "pays": "CH",
    "lieu": "Verbier (Suisse)",
@@ -2970,6 +3057,35 @@
    "rayonKm": 15,
    "credit": "Visuel MTB Explorer · infos : kronplatzevents.com",
    "origine": "stations-europe"
+  },
+  {
+   "nom": "Enduro des Belleville",
+   "pays": "FR",
+   "lieu": "Les Belleville",
+   "dep": "73",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.353,
+   "lon": 6.505,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-07-17",
+   "fin": "2027-07-18",
+   "datesConfirmees": true,
+   "mois": "2027-07",
+   "site": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Enduro des Belleville, Trophée Enduro des Alpes",
+   "accrocheEn": "Belleville valley enduro, Alps trophy round",
+   "edition": 2027,
+   "id": "enduro-des-belleville-2027",
+   "picto": "mountain",
+   "rayonKm": 15,
+   "credit": "Visuel MTB Explorer · infos : vojomag.com",
+   "origine": "stations-france"
   },
   {
    "nom": "Coupe de France DHI Les Orres",
@@ -3515,6 +3631,35 @@
    "origine": "stations-europe"
   },
   {
+   "nom": "Enduro d'Aussois",
+   "pays": "FR",
+   "lieu": "Aussois",
+   "dep": "73",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.22,
+   "lon": 6.74,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-08-28",
+   "fin": "2027-08-29",
+   "datesConfirmees": true,
+   "mois": "2027-08",
+   "site": "https://endurodesalpes.com/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Étape 5 du Trophée Enduro des Alpes",
+   "accrocheEn": "Stage 5 of the Trophée Enduro des Alpes",
+   "edition": 2027,
+   "id": "enduro-d-aussois-2027",
+   "picto": "mountain",
+   "rayonKm": 15,
+   "credit": "Visuel MTB Explorer · infos : endurodesalpes.com",
+   "origine": "trophee-enduro-des-alpes-2027"
+  },
+  {
    "nom": "FISE Le Havre",
    "pays": "FR",
    "lieu": "Le Havre",
@@ -3714,6 +3859,35 @@
    "rayonKm": 15,
    "credit": "Visuel MTB Explorer · infos : 3-laenderendurotrails.com",
    "origine": "stations-europe"
+  },
+  {
+   "nom": "Enduro de Réallon Serre-Ponçon",
+   "pays": "FR",
+   "lieu": "Réallon",
+   "dep": "05",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.59,
+   "lon": 6.375,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-09-04",
+   "fin": "2027-09-05",
+   "datesConfirmees": true,
+   "mois": "2027-09",
+   "site": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Nouvelle étape du Trophée Enduro des Alpes",
+   "accrocheEn": "New stop of the Trophée Enduro des Alpes",
+   "edition": 2027,
+   "id": "enduro-de-reallon-serre-poncon-2027",
+   "picto": "mountain",
+   "rayonKm": 15,
+   "credit": "Visuel MTB Explorer · infos : vojomag.com",
+   "origine": "stations-france"
   },
   {
    "nom": "Grand Raid Godefroy",
@@ -3953,6 +4127,35 @@
    "rayonKm": 15,
    "credit": "Visuel MTB Explorer · infos : swissbikecup.ch",
    "origine": "courses-europe"
+  },
+  {
+   "nom": "Derby de Chamrousse",
+   "pays": "FR",
+   "lieu": "Chamrousse",
+   "dep": "38",
+   "region": "Auvergne-Rhône-Alpes",
+   "lat": 45.11,
+   "lon": 5.88,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 3,
+   "debut": "2027-09-18",
+   "fin": "2027-09-19",
+   "datesConfirmees": true,
+   "mois": "2027-09",
+   "site": "https://endurodesalpes.com/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "Étape 7 du Trophée Enduro des Alpes",
+   "accrocheEn": "Stage 7 of the Trophée Enduro des Alpes",
+   "edition": 2027,
+   "id": "derby-de-chamrousse-2027",
+   "picto": "mountain",
+   "rayonKm": 15,
+   "credit": "Visuel MTB Explorer · infos : endurodesalpes.com",
+   "origine": "trophee-enduro-des-alpes-2027"
   },
   {
    "id": "transvolcanique-2027",
@@ -4955,39 +5158,6 @@
    "origine": "stations-europe"
   },
   {
-   "nom": "Enduro de Montclar Vallée de la Blanche",
-   "pays": "FR",
-   "lieu": "Montclar",
-   "dep": "04",
-   "region": "Provence-Alpes-Côte d'Azur",
-   "lat": 44.397,
-   "lon": 6.35,
-   "type": "course",
-   "cat": "enduro",
-   "disciplines": [
-    "enduro"
-   ],
-   "importance": 2,
-   "debut": "",
-   "fin": "",
-   "datesConfirmees": false,
-   "mois": "2027-05",
-   "derniere": {
-    "debut": "2026-05-08",
-    "fin": "2026-05-09"
-   },
-   "site": "https://provence-alpes-cotedazur.com/en/things-to-do/events/all-events/2eme-etape-du-trophee-enduro-des-alpes-a-montclar-montclar-en-5462587",
-   "source": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
-   "accroche": "Étape du Trophée Enduro des Alpes",
-   "accrocheEn": "Trophée Enduro des Alpes round",
-   "edition": 2027,
-   "id": "enduro-de-montclar-vallee-de-la-blanche-2027",
-   "picto": "mountain",
-   "rayonKm": 15,
-   "credit": "Visuel MTB Explorer · infos : provence-alpes-cotedazur.com",
-   "origine": "stations-france"
-  },
-  {
    "nom": "Gothenburg MTB Race",
    "pays": "SE",
    "lieu": "Göteborg, Skatås (Suède)",
@@ -5821,39 +5991,6 @@
    "origine": "stations-france"
   },
   {
-   "nom": "Enduro des Belleville",
-   "pays": "FR",
-   "lieu": "Les Belleville",
-   "dep": "73",
-   "region": "Auvergne-Rhône-Alpes",
-   "lat": 45.353,
-   "lon": 6.505,
-   "type": "course",
-   "cat": "enduro",
-   "disciplines": [
-    "enduro"
-   ],
-   "importance": 2,
-   "debut": "",
-   "fin": "",
-   "datesConfirmees": false,
-   "mois": "2027-08",
-   "derniere": {
-    "debut": "2026-08-01",
-    "fin": "2026-08-02"
-   },
-   "site": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
-   "source": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
-   "accroche": "Enduro des Belleville, Trophée Enduro des Alpes",
-   "accrocheEn": "Belleville valley enduro, Alps trophy round",
-   "edition": 2027,
-   "id": "enduro-des-belleville-2027",
-   "picto": "mountain",
-   "rayonKm": 15,
-   "credit": "Visuel MTB Explorer · infos : vojomag.com",
-   "origine": "stations-france"
-  },
-  {
    "nom": "Pump Track Worlds – qualif. Slovaquie",
    "pays": "SK",
    "lieu": "Košice (Slovaquie)",
@@ -6044,39 +6181,6 @@
    "origine": "randos-france"
   },
   {
-   "nom": "Enduro de Réallon Serre-Ponçon",
-   "pays": "FR",
-   "lieu": "Réallon",
-   "dep": "05",
-   "region": "Provence-Alpes-Côte d'Azur",
-   "lat": 44.59,
-   "lon": 6.375,
-   "type": "course",
-   "cat": "enduro",
-   "disciplines": [
-    "enduro"
-   ],
-   "importance": 2,
-   "debut": "",
-   "fin": "",
-   "datesConfirmees": false,
-   "mois": "2027-09",
-   "derniere": {
-    "debut": "2026-09-05",
-    "fin": "2026-09-06"
-   },
-   "site": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
-   "source": "https://www.vojomag.com/news/trophee-enduro-des-alpes-2026-ouverture-des-inscriptions/",
-   "accroche": "Nouvelle étape du Trophée Enduro des Alpes",
-   "accrocheEn": "New stop of the Trophée Enduro des Alpes",
-   "edition": 2027,
-   "id": "enduro-de-reallon-serre-poncon-2027",
-   "picto": "mountain",
-   "rayonKm": 15,
-   "credit": "Visuel MTB Explorer · infos : vojomag.com",
-   "origine": "stations-france"
-  },
-  {
    "nom": "Pump Track Worlds – qualif. Italie",
    "pays": "IT",
    "lieu": "Gambettola (Italie)",
@@ -6206,6 +6310,35 @@
    "rayonKm": 30,
    "credit": "Visuel MTB Explorer · infos : clubcrp.com",
    "origine": "randos-france"
+  },
+  {
+   "nom": "Stand'Up Enduro Auron",
+   "pays": "FR",
+   "lieu": "Auron",
+   "dep": "06",
+   "region": "Provence-Alpes-Côte d'Azur",
+   "lat": 44.24,
+   "lon": 6.93,
+   "type": "course",
+   "cat": "enduro",
+   "disciplines": [
+    "enduro"
+   ],
+   "importance": 2,
+   "debut": "2027-10-16",
+   "fin": "2027-10-17",
+   "datesConfirmees": true,
+   "mois": "2027-10",
+   "site": "https://endurodesalpes.com/standupenduro-auron/",
+   "source": "https://endurodesalpes.com/",
+   "accroche": "5e édition, enduro caritatif, hors classement général",
+   "accrocheEn": "5th edition, charity enduro, outside the overall ranking",
+   "edition": 2027,
+   "id": "stand-up-enduro-auron-2027",
+   "picto": "mountain",
+   "rayonKm": 15,
+   "credit": "Visuel MTB Explorer · infos : endurodesalpes.com",
+   "origine": "trophee-enduro-des-alpes-2027"
   },
   {
    "nom": "Austrian Gravity Series – finale Leogang",
