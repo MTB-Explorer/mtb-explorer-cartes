@@ -1,0 +1,52 @@
+{
+ "verifieLe": "2026-12-16",
+ "recherches": [
+  "site:instagram.com/p/ VTT randonnée 2027 France calendrier décembre 2026",
+  "raid VTT Avy Grabels 23 mai 2027 vetete château"
+ ],
+ "instagram": [],
+ "note": "Coordonnées du château reprises de la vérification précédente; inscription via annonce Vetete, clôture 21 mai 2027. Randonnée associative, statut fédéral non confirmé.",
+ "evenements": [
+  {
+   "id": "raid-vtt-avy-grabels-2027",
+   "nom": "Raid VTT de l’Avy",
+   "edition": 2027,
+   "debut": "2027-05-23",
+   "fin": "2027-05-23",
+   "mois": "2027-05",
+   "datesConfirmees": true,
+   "lieu": "Grabels",
+   "dep": "34",
+   "region": "Occitanie",
+   "lat": 43.649,
+   "lon": 3.791,
+   "cat": "rando",
+   "disciplines": [
+    "rando",
+    "vtt",
+    "vttae",
+    "gravel"
+   ],
+   "type": "rando",
+   "picto": "compass",
+   "rayonKm": 30,
+   "site": "https://vetete.com/raid-vtt-l-avy-12eme-edition-a-grabels-le-dimanche-23-mai-2027",
+   "source": "https://vetete.com/raid-vtt-l-avy-12eme-edition-a-grabels-le-dimanche-23-mai-2027",
+   "accroche": "12e édition : cinq parcours VTT et un parcours gravel",
+   "accrocheEn": "12th edition: five MTB routes and one gravel route",
+   "credit": "Visuel MTB Explorer · infos : vetete.com",
+   "pays": "FR",
+   "importance": 1,
+   "origine": "veille-grabels-2027",
+   "verifieLe": "2026-12-16",
+   "organisateur": "VTT Club L’Avy",
+   "precisionCoordonnees": "Château de Grabels, lieu de rassemblement, pas ligne de départ exacte",
+   "sourceCoordonnees": "https://mapcarta.com/N500334629",
+   "aussi": [
+    "https://bikecompanion.app/cyclos/fr/raid-vtt-l-avy-12eme-edition/",
+    "https://www.helloasso.com/associations/clubvttlavy"
+   ],
+   "statutFederal": "non confirmé"
+  }
+ ]
+}
