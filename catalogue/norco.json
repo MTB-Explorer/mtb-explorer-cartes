@@ -1290,7 +1290,7 @@
   },
   {
    "model": "Optic",
-   "type": "Semi-rigide",
+   "type": "Trail",
    "geo": [
     {
      "years": [
@@ -1944,8 +1944,7 @@
     2021,
     2023,
     2025
-   ],
-   "rearSuspension": false
+   ]
   },
   {
    "model": "Range",
