@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21",
+ "maj": "2026-12-26",
  "note": "Compétitions officielles (FFC, UCI, UEC). Régional/France : calendrier FFC relu chaque lundi. Europe/monde : scripts/competitions/internationales.json (sourcé). Généré par scripts/competitions/build_competitions.py, ne pas modifier à la main.",
  "niveaux": [
   {
@@ -427,6 +427,25 @@
    "grandId": "chabrieres-vtt-2027"
   },
   {
+   "id": "coupe-europe-bmx-verona-2027",
+   "nom": "Coupe d'Europe UEC BMX Racing · manches 1 et 2 · Verona",
+   "niveau": "europe",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-03-04",
+   "fin": "2027-03-07",
+   "datesConfirmees": true,
+   "periode": "Programme provisoire UEC 2027 (horaires finaux publiés après les inscriptions)",
+   "lieu": "Verona",
+   "pays": "Italie",
+   "site": "https://www.uec.ch/en/bmx-european-cup",
+   "source": "https://www.uec.ch/resources/2027%20events/BMX%20Cup/2027%20Event%20programmes%20UEC%20BMX%20European%20Cup.pdf",
+   "origine": "liste",
+   "mois": "2027-03"
+  },
+  {
    "id": "ffc-C4169112006",
    "nom": "DARDILLY CHAMPIONNAT AIN RHONE BMX 20 POUCES",
    "niveau": "region",
@@ -690,6 +709,25 @@
    "organisateur": "C.R.4 CHEMINS/ROANNE",
    "lat": 46.09306,
    "lon": 4.124026,
+   "mois": "2027-03"
+  },
+  {
+   "id": "coupe-europe-bmx-zolder-2027",
+   "nom": "Coupe d'Europe UEC BMX Racing · manches 3 et 4 · Heusden-Zolder",
+   "niveau": "europe",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-03-26",
+   "fin": "2027-03-29",
+   "datesConfirmees": true,
+   "periode": "Programme provisoire UEC 2027 (horaires finaux publiés après les inscriptions)",
+   "lieu": "Heusden-Zolder",
+   "pays": "Belgique",
+   "site": "https://www.uec.ch/en/bmx-european-cup",
+   "source": "https://www.uec.ch/resources/2027%20events/BMX%20Cup/2027%20Event%20programmes%20UEC%20BMX%20European%20Cup.pdf",
+   "origine": "liste",
    "mois": "2027-03"
   },
   {
@@ -1005,6 +1043,25 @@
    "mois": "2027-04"
   },
   {
+   "id": "coupe-europe-bmx-esselbach-2027",
+   "nom": "Coupe d'Europe UEC BMX Racing · manches 5 et 6 · Esselbach",
+   "niveau": "europe",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-04-16",
+   "fin": "2027-04-18",
+   "datesConfirmees": true,
+   "periode": "Programme provisoire UEC 2027 (horaires finaux publiés après les inscriptions)",
+   "lieu": "Esselbach",
+   "pays": "Allemagne",
+   "site": "https://www.uec.ch/en/bmx-european-cup",
+   "source": "https://www.uec.ch/resources/2027%20events/BMX%20Cup/2027%20Event%20programmes%20UEC%20BMX%20European%20Cup.pdf",
+   "origine": "liste",
+   "mois": "2027-04"
+  },
+  {
    "id": "ffc-5023029015",
    "nom": "COUPE DE FRANCE MTB / CONTINENTAL SERIES - LES MONTS DE GUÉRET (23) XCO/XCC (UCI Hors Classe & JS) + U15",
    "niveau": "france",
@@ -1165,6 +1222,25 @@
    "organisateur": "V.C. RUMILLIEN",
    "lat": 45.82043,
    "lon": 5.949779,
+   "mois": "2027-05"
+  },
+  {
+   "id": "coupe-europe-bmx-tiel-2027",
+   "nom": "Coupe d'Europe UEC BMX Racing · manches 7 et 8 · Tiel",
+   "niveau": "europe",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-05-06",
+   "fin": "2027-05-09",
+   "datesConfirmees": true,
+   "periode": "Programme provisoire UEC 2027 (horaires finaux publiés après les inscriptions)",
+   "lieu": "Tiel",
+   "pays": "Pays-Bas",
+   "site": "https://www.uec.ch/en/bmx-european-cup",
+   "source": "https://www.uec.ch/resources/2027%20events/BMX%20Cup/2027%20Event%20programmes%20UEC%20BMX%20European%20Cup.pdf",
+   "origine": "liste",
    "mois": "2027-05"
   },
   {
@@ -2015,6 +2091,25 @@
    "mois": "2027-06"
   },
   {
+   "id": "coupe-europe-bmx-valmiera-2027",
+   "nom": "Coupe d'Europe UEC BMX Racing · manches 11 et 12 · Valmiera",
+   "niveau": "europe",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-06-25",
+   "fin": "2027-06-27",
+   "datesConfirmees": true,
+   "periode": "Programme provisoire UEC 2027 (horaires finaux publiés après les inscriptions)",
+   "lieu": "Valmiera",
+   "pays": "Lettonie",
+   "site": "https://www.uec.ch/en/bmx-european-cup",
+   "source": "https://www.uec.ch/resources/2027%20events/BMX%20Cup/2027%20Event%20programmes%20UEC%20BMX%20European%20Cup.pdf",
+   "origine": "liste",
+   "mois": "2027-06"
+  },
+  {
    "id": "ffc-C4126303010",
    "nom": "PORTES LES VALENCE - TROPHEE DES FAMILLES - 20 POUCES",
    "niveau": "france",
@@ -2444,7 +2539,8 @@
    "organisateur": "AMSL VTT LEVENS",
    "lat": 44.81443,
    "lon": 6.464747,
-   "mois": "2027-08"
+   "mois": "2027-08",
+   "grandId": "championnat-de-france-dh-2027"
   },
   {
    "id": "cdm-vtt-lenzerheide-2027",
@@ -2487,7 +2583,8 @@
    "organisateur": "S. V. P.",
    "lat": 45.33443,
    "lon": 6.51687,
-   "mois": "2027-08"
+   "mois": "2027-08",
+   "grandId": "coupe-de-france-dhi-les-menuires-2027"
   },
   {
    "id": "mondiaux-bmx-flatland-2027",
