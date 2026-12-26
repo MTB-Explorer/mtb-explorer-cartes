@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25",
+ "maj": "2026-12-26",
  "note": "Grands événements et événements de stations/clubs, France et Europe. importance 5 = mythique … 1 = local. Dates vides = pas encore annoncées (mois probable, « derniere » = édition précédente). Ajouter : un fichier dans sources/ puis scripts/grands-evenements/fusionner.py ; source = page qui donne les dates.",
  "evenements": [
   {
@@ -195,9 +195,9 @@
    "fin": "2027-07-02",
    "mois": "2027-06",
    "datesConfirmees": true,
-   "lieu": "Francfort (Allemagne)",
+   "lieu": "Francfort-sur-le-Main (Allemagne)",
    "dep": "",
-   "region": "Europe",
+   "region": "Allemagne",
    "lat": 50.112,
    "lon": 8.651,
    "cat": "vtt",
@@ -212,7 +212,7 @@
    "accroche": "Le plus grand salon du vélo d'Europe",
    "accrocheEn": "Europe's biggest bike show",
    "credit": "Visuel MTB Explorer · infos : eurobike.com",
-   "pays": "FR",
+   "pays": "DE",
    "importance": 5,
    "origine": "liste",
    "aussi": [
@@ -444,10 +444,10 @@
    "id": "transvesubienne-2027",
    "nom": "Transvésubienne",
    "edition": 2027,
-   "debut": "2027-10-03",
-   "fin": "2027-10-03",
-   "mois": "2027-10",
-   "datesConfirmees": true,
+   "debut": "",
+   "fin": "",
+   "mois": "2027-09",
+   "datesConfirmees": false,
    "lieu": "Arrière-pays niçois",
    "dep": "06",
    "region": "Provence-Alpes-Côte d'Azur",
