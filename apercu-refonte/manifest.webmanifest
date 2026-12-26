@@ -5,8 +5,8 @@
  "start_url": "/mtb-explorer-cartes/apercu-refonte/",
  "scope": "/mtb-explorer-cartes/apercu-refonte/",
  "display": "standalone",
- "background_color": "#111416",
- "theme_color": "#111416",
+ "background_color": "#111517",
+ "theme_color": "#111517",
  "orientation": "portrait",
  "icons": [
   {
