@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "licence": "Sélection MTB Explorer. Chiffres et dates d'ouverture : sources officielles citées (FFC, départements, offices de tourisme).",
  "sorties": [
   {
@@ -240,8 +240,10 @@
    "sources": [
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
    ],
-   "gpx": "https://www.tourisme-creuse.com/app/uploads/tourisme-creuse/2021/04/gps-gt-vtt-23-vdef2-2.gpx",
-   "gpxSource": "Tourisme Creuse (site officiel)"
+   "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/mythiques/traces/gt-creuse.gpx",
+   "gpxSource": "Tourisme Creuse (site officiel)",
+   "gpxOrigine": "https://www.tourisme-creuse.com/app/uploads/tourisme-creuse/2021/04/gps-gt-vtt-23-vdef2-2.gpx",
+   "gpxCopie": "2026-12-28"
   },
   {
    "id": "gt-pays-basque",
@@ -672,8 +674,10 @@
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf",
     "https://www.cevennes-ardeche.com/en/?p=7050"
    ],
-   "gpx": "https://www.francevelotourisme.com/itineraire/gpx/75",
-   "gpxSource": "France Vélo Tourisme"
+   "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/mythiques/traces/gt-ardeche.gpx",
+   "gpxSource": "France Vélo Tourisme",
+   "gpxOrigine": "https://www.francevelotourisme.com/itineraire/gpx/75",
+   "gpxCopie": "2026-12-28"
   },
   {
    "id": "gt-vercors",
@@ -1041,8 +1045,10 @@
    "sources": [
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
    ],
-   "gpx": "https://www.francevelotourisme.com/itineraire/gpx/86",
-   "gpxSource": "France Vélo Tourisme"
+   "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/mythiques/traces/gt-alpes-provence.gpx",
+   "gpxSource": "France Vélo Tourisme",
+   "gpxOrigine": "https://www.francevelotourisme.com/itineraire/gpx/86",
+   "gpxCopie": "2026-12-28"
   },
   {
    "id": "gt-transverdon",
@@ -1108,8 +1114,10 @@
    "sources": [
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
    ],
-   "gpx": "https://www.francevelotourisme.com/itineraire/gpx/87",
-   "gpxSource": "France Vélo Tourisme"
+   "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/mythiques/traces/gt-transverdon.gpx",
+   "gpxSource": "France Vélo Tourisme",
+   "gpxOrigine": "https://www.francevelotourisme.com/itineraire/gpx/87",
+   "gpxCopie": "2026-12-28"
   },
   {
    "id": "gt-vaucluse",
@@ -1374,8 +1382,10 @@
    "sources": [
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
    ],
-   "gpx": "https://www.ariegepyrenees.com/app/uploads/2026/12/trace-gpx-vtt.gpx",
-   "gpxSource": "Ariège Pyrénées (site officiel, version 12/2026)"
+   "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/mythiques/traces/gt-ariege.gpx",
+   "gpxSource": "Ariège Pyrénées (site officiel, version 12/2026)",
+   "gpxOrigine": "https://www.ariegepyrenees.com/app/uploads/2026/12/trace-gpx-vtt.gpx",
+   "gpxCopie": "2026-12-28"
   },
   {
    "id": "ffc-3133",
