@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "note": "Grands événements et événements de stations/clubs, France et Europe. importance 5 = mythique … 1 = local. Dates vides = pas encore annoncées (mois probable, « derniere » = édition précédente). Ajouter : un fichier dans sources/ puis scripts/grands-evenements/fusionner.py ; source = page qui donne les dates.",
  "evenements": [
   {
@@ -6605,7 +6605,17 @@
    "picto": "mountain",
    "rayonKm": 15,
    "credit": "Visuel MTB Explorer · infos : azurcupenduro.com",
-   "origine": "instagram-captures-2027-12-25"
+   "origine": "instagram-captures-2027-12-25",
+   "traces": [
+    {
+     "nom": "Boucle VTT du Garlaban, 28 km",
+     "km": 28,
+     "propose": true,
+     "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/grands-evenements/traces/garlaban-proposition-mtbe.gpx",
+     "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
+     "origine": "https://www.openstreetmap.org/copyright"
+    }
+   ]
   },
   {
    "nom": "Austrian Gravity Series – finale Leogang",
