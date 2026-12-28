@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26",
+ "maj": "2026-12-28",
  "note": "Compétitions officielles (FFC, UCI, UEC). Régional/France : calendrier FFC relu chaque lundi. Europe/monde : scripts/competitions/internationales.json (sourcé). Généré par scripts/competitions/build_competitions.py, ne pas modifier à la main.",
  "niveaux": [
   {
@@ -105,6 +105,54 @@
    "grandId": "indoor-de-tours-bmx-2027"
   },
   {
+   "id": "ffc-C4441247081",
+   "nom": "THEILLAY COUPE DU CENTRE VAL DE LOIRE - U7 à U13",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-01-23",
+   "fin": "2027-01-23",
+   "datesConfirmees": true,
+   "lieu": "Loir-et-Cher",
+   "pays": "France",
+   "region": "Centre-Val de Loire",
+   "dep": "41",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4441247081/theillay-coupe-du-centre-val-de-loire-u7-a-u13/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4441247081/theillay-coupe-du-centre-val-de-loire-u7-a-u13/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "THEILLAY BMX CLUB",
+   "lat": 47.31897,
+   "lon": 2.039559,
+   "mois": "2027-01"
+  },
+  {
+   "id": "ffc-C5272231001",
+   "nom": "ARNAGE (Tour du Mans) - Randonnée VTT",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-01-24",
+   "fin": "2027-01-24",
+   "datesConfirmees": true,
+   "lieu": "Sarthe",
+   "pays": "France",
+   "region": "Pays de la Loire",
+   "dep": "72",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C5272231001/arnage-tour-du-mans-randonnee-vtt/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C5272231001/arnage-tour-du-mans-randonnee-vtt/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "TOURISME ET AVENTURE",
+   "lat": 47.92922,
+   "lon": 0.1913442,
+   "mois": "2027-01"
+  },
+  {
    "id": "ffc-C5130030018",
    "nom": "RANDO VTT/Gravel : 14ème VT'Truffes d'Uzès",
    "niveau": "region",
@@ -204,7 +252,7 @@
   },
   {
    "id": "ffc-C4107005029",
-   "nom": "randonee du bas vivarais",
+   "nom": "randonnée VTT du bas vivarais",
    "niveau": "region",
    "type": "course",
    "disciplines": [
@@ -217,8 +265,8 @@
    "pays": "France",
    "region": "Auvergne-Rhône-Alpes",
    "dep": "07",
-   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/randonee-du-bas-vivarais/",
-   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/randonee-du-bas-vivarais/",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/randonnee-vtt-du-bas-vivarais/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4107005029/randonnee-vtt-du-bas-vivarais/",
    "source": "FFC",
    "origine": "ffc",
    "organisateur": "U.C. ALBENASSIENNE",
@@ -250,6 +298,30 @@
    "lon": 5.059239,
    "mois": "2027-02",
    "grandId": "trophee-de-la-raviole-bmx-mours-2027"
+  },
+  {
+   "id": "ffc-C5285604013",
+   "nom": "LA ROCHE SUR YON (Ecole de vélo)",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-02-13",
+   "fin": "2027-02-13",
+   "datesConfirmees": true,
+   "lieu": "Vendée",
+   "pays": "France",
+   "region": "Pays de la Loire",
+   "dep": "85",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C5285604013/la-roche-sur-yon-ecole-de-velo/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C5285604013/la-roche-sur-yon-ecole-de-velo/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "BMX CLUB LA ROCHE SUR YON",
+   "lat": 46.66753,
+   "lon": -1.407795,
+   "mois": "2027-02"
   },
   {
    "id": "ffc-C5383051004",
@@ -427,6 +499,31 @@
    "grandId": "chabrieres-vtt-2027"
   },
   {
+   "id": "ffc-C5285293015",
+   "nom": "CHAUCHE - Randonnée de la mogette",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-02-28",
+   "fin": "2027-02-28",
+   "datesConfirmees": true,
+   "lieu": "Vendée",
+   "pays": "France",
+   "region": "Pays de la Loire",
+   "dep": "85",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C5285293015/chauche-randonnee-de-la-mogette/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C5285293015/chauche-randonnee-de-la-mogette/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "CHAUCHE VTT",
+   "lat": 46.82828,
+   "lon": -1.270909,
+   "mois": "2027-02",
+   "grandId": "rando-mogette-chauche-2027"
+  },
+  {
    "id": "coupe-europe-bmx-verona-2027",
    "nom": "Coupe d'Europe UEC BMX Racing · manches 1 et 2 · Verona",
    "niveau": "europe",
@@ -516,6 +613,30 @@
    "organisateur": "BMX CLUB COURNON D'AUVERGNE",
    "lat": 45.74297,
    "lon": 3.186876,
+   "mois": "2027-03"
+  },
+  {
+   "id": "ffc-C5253124052",
+   "nom": "HAMBERS 53 (Site Montaigu)",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "descente"
+   ],
+   "debut": "2027-03-14",
+   "fin": "2027-03-15",
+   "datesConfirmees": true,
+   "lieu": "Mayenne",
+   "pays": "France",
+   "region": "Pays de la Loire",
+   "dep": "53",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C5253124052/hambers-53-site-montaigu-/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C5253124052/hambers-53-site-montaigu-/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "CA EVRON",
+   "lat": 48.25435,
+   "lon": -0.4258478,
    "mois": "2027-03"
   },
   {
@@ -2206,6 +2327,30 @@
    "mois": "2027-06"
   },
   {
+   "id": "ffc-C4142110005",
+   "nom": "ST MARCELLIN EN FOREZ COUPE DE LA LOIRE BMX 20 pouces",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-06-27",
+   "fin": "2027-06-27",
+   "datesConfirmees": true,
+   "lieu": "Loire",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "42",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4142110005/st-marcellin-en-forez-coupe-de-la-loire-bmx-20-pouces/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4142110005/st-marcellin-en-forez-coupe-de-la-loire-bmx-20-pouces/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "BMX MARCELLINOIS",
+   "lat": 45.48928,
+   "lon": 4.168176,
+   "mois": "2027-06"
+  },
+  {
    "id": "ffc-C4173048001",
    "nom": "TDJV Saint François Longchamp",
    "niveau": "region",
@@ -2808,6 +2953,30 @@
    "mois": "2027-09"
   },
   {
+   "id": "ffc-C4174009041",
+   "nom": "TDJV Annecy",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-09-11",
+   "fin": "2027-09-11",
+   "datesConfirmees": true,
+   "lieu": "Haute-Savoie",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "74",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4174009041/tdjv-annecy/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4174009041/tdjv-annecy/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "ANNECY CYCLISME COMPETITION",
+   "lat": 45.89064,
+   "lon": 6.125518,
+   "mois": "2027-09"
+  },
+  {
    "id": "ffc-C4142027004",
    "nom": "TDJV St Just St Rambert / XCE - XCO",
    "niveau": "region",
@@ -2829,6 +2998,30 @@
    "organisateur": "UNITEAM CYCLING",
    "lat": 45.49033,
    "lon": 4.250265,
+   "mois": "2027-09"
+  },
+  {
+   "id": "ffc-C4174009042",
+   "nom": "Coupe AURA XCO Annecy",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-09-12",
+   "fin": "2027-09-12",
+   "datesConfirmees": true,
+   "lieu": "Haute-Savoie",
+   "pays": "France",
+   "region": "Auvergne-Rhône-Alpes",
+   "dep": "74",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4174009042/coupe-aura-xco-annecy/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4174009042/coupe-aura-xco-annecy/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "ANNECY CYCLISME COMPETITION",
+   "lat": 45.89064,
+   "lon": 6.125518,
    "mois": "2027-09"
   },
   {
