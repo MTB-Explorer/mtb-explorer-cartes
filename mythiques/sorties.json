@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-20",
+ "maj": "2026-12-28",
  "licence": "Sélection MTB Explorer. Chiffres et dates d'ouverture : sources officielles citées (FFC, départements, offices de tourisme).",
  "sorties": [
   {
@@ -171,7 +171,8 @@
    "site": "https://parcours-velo.ffc.fr/trek/342",
    "sources": [
     "https://parcours-velo.ffc.fr/trek/342"
-   ]
+   ],
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   },
   {
    "id": "gt-creuse",
@@ -598,7 +599,8 @@
    "site": "https://parcours-velo.ffc.fr/trek/858",
    "sources": [
     "https://parcours-velo.ffc.fr/trek/858"
-   ]
+   ],
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   },
   {
    "id": "gt-ardeche",
@@ -660,7 +662,9 @@
    "sources": [
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf",
     "https://www.cevennes-ardeche.com/en/?p=7050"
-   ]
+   ],
+   "gpx": "https://www.francevelotourisme.com/itineraire/gpx/75",
+   "gpxSource": "France Vélo Tourisme"
   },
   {
    "id": "gt-vercors",
@@ -793,7 +797,8 @@
    "dplus": 22108,
    "altMax": 2487,
    "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/5598/grand-tour-des-ecrins-vtt-grande-traversee-vtt-ffc.gpx",
-   "siteVttae": "https://parcours-velo.ffc.fr/trek/5597"
+   "siteVttae": "https://parcours-velo.ffc.fr/trek/5597",
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   },
   {
    "id": "gtha",
@@ -898,7 +903,8 @@
    "site": "https://parcours-velo.ffc.fr/trek/2535",
    "sources": [
     "https://parcours-velo.ffc.fr/trek/2535"
-   ]
+   ],
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   },
   {
    "id": "ffc-5665",
@@ -954,7 +960,8 @@
    "sources": [
     "https://parcours-velo.ffc.fr/trek/5665"
    ],
-   "siteVttae": "https://parcours-velo.ffc.fr/trek/5664"
+   "siteVttae": "https://parcours-velo.ffc.fr/trek/5664",
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   },
   {
    "id": "gt-alpes-provence",
@@ -1020,7 +1027,9 @@
    "site": "https://www.francevelotourisme.com/itineraire/grande-traversee-vtt-l-alpes-provence",
    "sources": [
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
-   ]
+   ],
+   "gpx": "https://www.francevelotourisme.com/itineraire/gpx/86",
+   "gpxSource": "France Vélo Tourisme"
   },
   {
    "id": "gt-transverdon",
@@ -1085,7 +1094,9 @@
    "site": "https://www.francevelotourisme.com/itineraire/grande-traversee-vtt-transverdon",
    "sources": [
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
-   ]
+   ],
+   "gpx": "https://www.francevelotourisme.com/itineraire/gpx/87",
+   "gpxSource": "France Vélo Tourisme"
   },
   {
    "id": "gt-vaucluse",
@@ -1211,7 +1222,8 @@
    "site": "https://parcours-velo.ffc.fr/trek/560",
    "sources": [
     "https://parcours-velo.ffc.fr/trek/560"
-   ]
+   ],
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   },
   {
    "id": "ffc-7284",
@@ -1285,7 +1297,8 @@
    "gpx": "https://prod-geotrek-ffc-admin.makina-corpus.net/api/en/treks/7284/grande-traversee-vtt-de-lherault-sur-passa-meridia-integrale-nord-de-lunel-a-la-salvetat.gpx",
    "alerte": "(information octobre 2026): pour cause de travaux forestiers, l'itinéraire sera dévié sur l'étape 3 du mois de novembre 2026 au mois d'avril 2027. Fiez-vous au balisage temporaire sur le terrain (déviation par la RD122, route de la Font du Griffe aux Lavagnes).",
    "alerteMaj": "2026-12-10",
-   "siteVttae": "https://parcours-velo.ffc.fr/trek/7492"
+   "siteVttae": "https://parcours-velo.ffc.fr/trek/7492",
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   },
   {
    "id": "gt-ariege",
@@ -1397,7 +1410,8 @@
    "site": "https://parcours-velo.ffc.fr/trek/3133",
    "sources": [
     "https://parcours-velo.ffc.fr/trek/3133"
-   ]
+   ],
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   },
   {
    "id": "tmv-vosges",
@@ -1520,7 +1534,8 @@
    "site": "https://parcours-velo.ffc.fr/trek/2851",
    "sources": [
     "https://parcours-velo.ffc.fr/trek/2851"
-   ]
+   ],
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   },
   {
    "id": "ffc-1047",
@@ -1576,7 +1591,8 @@
    "site": "https://parcours-velo.ffc.fr/trek/1047",
    "sources": [
     "https://parcours-velo.ffc.fr/trek/1047"
-   ]
+   ],
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   },
   {
    "id": "ffc-3937",
@@ -1632,7 +1648,8 @@
    "site": "https://parcours-velo.ffc.fr/trek/3937",
    "sources": [
     "https://parcours-velo.ffc.fr/trek/3937"
-   ]
+   ],
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   },
   {
    "id": "ffc-3803",
@@ -1688,7 +1705,8 @@
    "site": "https://parcours-velo.ffc.fr/trek/3803",
    "sources": [
     "https://parcours-velo.ffc.fr/trek/3803"
-   ]
+   ],
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   },
   {
    "id": "ffc-1564",
@@ -1743,7 +1761,8 @@
    "site": "https://parcours-velo.ffc.fr/trek/1564",
    "sources": [
     "https://parcours-velo.ffc.fr/trek/1564"
-   ]
+   ],
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   },
   {
    "id": "ffc-3401",
@@ -1799,7 +1818,8 @@
    "site": "https://parcours-velo.ffc.fr/trek/3401",
    "sources": [
     "https://parcours-velo.ffc.fr/trek/3401"
-   ]
+   ],
+   "gpxSource": "FFC (parcours-velo.ffc.fr)"
   }
  ]
 }
