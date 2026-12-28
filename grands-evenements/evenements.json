@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26",
+ "maj": "2026-12-29",
  "note": "Grands événements et événements de stations/clubs, France et Europe. importance 5 = mythique … 1 = local. Dates vides = pas encore annoncées (mois probable, « derniere » = édition précédente). Ajouter : un fichier dans sources/ puis scripts/grands-evenements/fusionner.py ; source = page qui donne les dates.",
  "evenements": [
   {
@@ -814,7 +814,33 @@
    "picto": "peaks",
    "rayonKm": 15,
    "credit": "Visuel MTB Explorer · infos : herodolomites.com",
-   "origine": "courses-europe"
+   "origine": "courses-europe",
+   "traces": [
+    {
+     "nom": "Hero 60 km",
+     "km": 61,
+     "annee": 2026,
+     "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/grands-evenements/traces/hero-dolomites-60km-2026.gpx",
+     "source": "Sellaronda HERO (site officiel)",
+     "origine": "https://www.herodolomites.com/it/risorse/file/hero-dolomites-60km.gpx"
+    },
+    {
+     "nom": "Hero 71 km",
+     "km": 74,
+     "annee": 2026,
+     "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/grands-evenements/traces/hero-dolomites-74km-2026.gpx",
+     "source": "Sellaronda HERO (site officiel)",
+     "origine": "https://www.herodolomites.com/it/risorse/file/hero-dolomites-71km.gpx"
+    },
+    {
+     "nom": "Hero 86 km",
+     "km": 86,
+     "annee": 2026,
+     "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/grands-evenements/traces/hero-dolomites-86km-2026.gpx",
+     "source": "Sellaronda HERO (site officiel)",
+     "origine": "https://www.herodolomites.com/it/risorse/file/hero-dolomites-86-km.gpx"
+    }
+   ]
   },
   {
    "id": "pass-portes-du-soleil-2027",
