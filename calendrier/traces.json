@@ -1,0 +1,107 @@
+{
+ "maj": "2026-12-28",
+ "traces": {
+  "vef-nocty-saintry-octobre-2027": [
+   {
+    "annee": 2026,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-nocty-saintry-octobre-2027-3d9b563a.gpx",
+    "km": 19,
+    "nom": "19 km",
+    "origine": "https://velosaintry.sitew.fr/Nocty-Saintry",
+    "source": "Organisateur (site officiel)"
+   },
+   {
+    "annee": 2026,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-nocty-saintry-octobre-2027-80e3f4f5.gpx",
+    "km": 35,
+    "nom": "35 km",
+    "origine": "https://velosaintry.sitew.fr/Nocty-Saintry",
+    "source": "Organisateur (site officiel)"
+   }
+  ],
+  "vef-transbeaujolaise-octobre-2027": [
+   {
+    "annee": 2025,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-transbeaujolaise-octobre-2027-5ccc7d8e.gpx",
+    "km": 24,
+    "nom": "24 km",
+    "origine": "https://www.becaneclubperreonnaise.com/",
+    "source": "Organisateur (site officiel)"
+   },
+   {
+    "annee": 2025,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-transbeaujolaise-octobre-2027-96edd032.gpx",
+    "km": 39,
+    "nom": "39 km",
+    "origine": "https://www.becaneclubperreonnaise.com/",
+    "source": "Organisateur (site officiel)"
+   },
+   {
+    "annee": 2026,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-transbeaujolaise-octobre-2027-256f096b.gpx",
+    "km": 46,
+    "nom": "46 km",
+    "origine": "https://www.becaneclubperreonnaise.com/",
+    "source": "Organisateur (site officiel)"
+   },
+   {
+    "annee": 2026,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-transbeaujolaise-octobre-2027-a7b45214.gpx",
+    "km": 65,
+    "nom": "65 km",
+    "origine": "https://www.becaneclubperreonnaise.com/",
+    "source": "Organisateur (site officiel)"
+   }
+  ],
+  "vef-val-saire-juin-2027": [
+   {
+    "annee": 2026,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-val-saire-juin-2027-22c6be53.gpx",
+    "km": 36,
+    "nom": "36 km",
+    "origine": "https://valdesairecyclo.fr",
+    "source": "Organisateur (site officiel)"
+   },
+   {
+    "annee": 2026,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-val-saire-juin-2027-4284dd39.gpx",
+    "km": 45,
+    "nom": "45 km",
+    "origine": "https://valdesairecyclo.fr",
+    "source": "Organisateur (site officiel)"
+   },
+   {
+    "annee": 2026,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-val-saire-juin-2027-5fa2d1d0.gpx",
+    "km": 48,
+    "nom": "48 km",
+    "origine": "https://valdesairecyclo.fr",
+    "source": "Organisateur (site officiel)"
+   },
+   {
+    "annee": 2026,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-val-saire-juin-2027-dcdda62a.gpx",
+    "km": 74,
+    "nom": "74 km",
+    "origine": "https://valdesairecyclo.fr",
+    "source": "Organisateur (site officiel)"
+   },
+   {
+    "annee": 2026,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-val-saire-juin-2027-0f90f31a.gpx",
+    "km": 75,
+    "nom": "75 km",
+    "origine": "https://valdesairecyclo.fr",
+    "source": "Organisateur (site officiel)"
+   },
+   {
+    "annee": 2026,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-val-saire-juin-2027-46f846ca.gpx",
+    "km": 93,
+    "nom": "93 km",
+    "origine": "https://valdesairecyclo.fr",
+    "source": "Organisateur (site officiel)"
+   }
+  ]
+ }
+}
