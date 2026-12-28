@@ -1,6 +1,6 @@
 {
  "version": 1,
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "licence": "Sélection MTB Explorer. Chiffres et dates d'ouverture : sources officielles citées (FFC, départements, offices de tourisme).",
  "sorties": [
   {
@@ -116,7 +116,11 @@
    "sources": [
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf",
     "https://www.francevelotourisme.com/itineraire/grande-traversee-du-jura-a-vtt"
-   ]
+   ],
+   "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/mythiques/traces/gtj.gpx",
+   "gpxSource": "OpenStreetMap (reconstruit)",
+   "gpxApprox": true,
+   "gpxKm": 338
   },
   {
    "id": "ffc-342",
@@ -235,7 +239,9 @@
    "site": "https://www.tourisme-creuse.com/r/leaflet/grande-traversee-vtt/",
    "sources": [
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
-   ]
+   ],
+   "gpx": "https://www.tourisme-creuse.com/app/uploads/tourisme-creuse/2021/04/gps-gt-vtt-23-vdef2-2.gpx",
+   "gpxSource": "Tourisme Creuse (site officiel)"
   },
   {
    "id": "gt-pays-basque",
@@ -486,7 +492,10 @@
    "site": "https://www.myhauteloire.fr",
    "sources": [
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
-   ]
+   ],
+   "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/mythiques/traces/gt-haute-loire.gpx",
+   "gpxSource": "Haute-Loire Tourisme (Geotrek officiel), allégé par MTB Explorer",
+   "gpxKm": 591
   },
   {
    "id": "gt-rhone",
@@ -728,7 +737,11 @@
    "site": "https://montourenvercors.com",
    "sources": [
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
-   ]
+   ],
+   "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/mythiques/traces/gt-vercors.gpx",
+   "gpxSource": "OpenStreetMap (reconstruit)",
+   "gpxApprox": true,
+   "gpxKm": 210
   },
   {
    "id": "ffc-5598",
@@ -1360,7 +1373,9 @@
    "site": "https://www.ariegepyrenees.com/preparer/faire-du-velo/vtt/grande-traversee-vtt/",
    "sources": [
     "https://vtt.tourisme-alpes-haute-provence.com/wp-content/uploads/2023/04/GTVTT_2023_V2.pdf"
-   ]
+   ],
+   "gpx": "https://www.ariegepyrenees.com/app/uploads/2026/12/trace-gpx-vtt.gpx",
+   "gpxSource": "Ariège Pyrénées (site officiel, version 12/2026)"
   },
   {
    "id": "ffc-3133",
@@ -1473,7 +1488,11 @@
    "site": "https://www.cyclinginalsace.com/mountain-biking/tmv-crossing-the-vosges-mountains-by-mountain-bike/",
    "sources": [
     "https://www.cyclinginalsace.com/mountain-biking/tmv-crossing-the-vosges-mountains-by-mountain-bike/"
-   ]
+   ],
+   "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/mythiques/traces/tmv-vosges.gpx",
+   "gpxSource": "OpenStreetMap (reconstruit)",
+   "gpxApprox": true,
+   "gpxKm": 414
   },
   {
    "id": "ffc-2851",
