@@ -7,3 +7,6 @@ Trace de l'édition la plus récente publiée par l'organisateur ; l'année est 
 
 ## garlaban-proposition-mtbe.gpx
 Boucle VTT de 28 km proposée par MTB Explorer (pas le parcours de la course) : calculée avec BRouter (profil VTT) sur les données OpenStreetMap © contributeurs OpenStreetMap, licence ODbL. Départ Aubagne, sommet du Garlaban (717 m selon IGN RGE ALTI), retour par le sud.
+
+## *-proposition-mtbe.gpx (Azur Cup Enduro)
+Boucles VTT proposées par MTB Explorer (pas les parcours des courses, non publiés) : BRouter (profil VTT) sur OpenStreetMap © contributeurs, ODbL. Point haut choisi avec le relief IGN RGE ALTI.

@@ -4868,7 +4868,17 @@
    "picto": "mountain",
    "rayonKm": 15,
    "credit": "Visuel MTB Explorer · infos : azurcupenduro.com",
-   "origine": "instagram-captures-2027-12-25"
+   "origine": "instagram-captures-2027-12-25",
+   "traces": [
+    {
+     "nom": "Boucle VTT autour de La Trinité, 26 km, 1153 m D+",
+     "km": 26,
+     "propose": true,
+     "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/grands-evenements/traces/ride-for-yann-proposition-mtbe.gpx",
+     "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
+     "origine": "https://www.openstreetmap.org/copyright"
+    }
+   ]
   },
   {
    "nom": "Pump Track Worlds – qualif. Autriche",
@@ -5157,7 +5167,17 @@
    "picto": "mountain",
    "rayonKm": 15,
    "credit": "Visuel MTB Explorer · infos : azurcupenduro.com",
-   "origine": "instagram-captures-2027-12-25"
+   "origine": "instagram-captures-2027-12-25",
+   "traces": [
+    {
+     "nom": "Boucle VTT autour de Ajaccio, 36 km, 847 m D+",
+     "km": 36,
+     "propose": true,
+     "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/grands-evenements/traces/enduro-des-cretes-proposition-mtbe.gpx",
+     "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
+     "origine": "https://www.openstreetmap.org/copyright"
+    }
+   ]
   },
   {
    "nom": "Val de Seine Tout Terrain",
@@ -5439,7 +5459,17 @@
    "picto": "mountain",
    "rayonKm": 15,
    "credit": "Visuel MTB Explorer · infos : azurcupenduro.com",
-   "origine": "instagram-captures-2027-12-25"
+   "origine": "instagram-captures-2027-12-25",
+   "traces": [
+    {
+     "nom": "Boucle VTT autour de La Palud-sur-Verdon, 34 km, 1643 m D+",
+     "km": 34,
+     "propose": true,
+     "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/grands-evenements/traces/l-enduro-des-gorges-proposition-mtbe.gpx",
+     "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
+     "origine": "https://www.openstreetmap.org/copyright"
+    }
+   ]
   },
   {
    "nom": "Mazar'yVeTTe",
@@ -5526,7 +5556,17 @@
    "picto": "mountain",
    "rayonKm": 15,
    "credit": "Visuel MTB Explorer · infos : azurcupenduro.com",
-   "origine": "instagram-captures-2027-12-25"
+   "origine": "instagram-captures-2027-12-25",
+   "traces": [
+    {
+     "nom": "Boucle VTT autour de Breil-sur-Roya, 37 km, 2171 m D+",
+     "km": 37,
+     "propose": true,
+     "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/grands-evenements/traces/enduro-du-loup-du-bois-noir-proposition-mtbe.gpx",
+     "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
+     "origine": "https://www.openstreetmap.org/copyright"
+    }
+   ]
   },
   {
    "nom": "Coupe Auvergne-Rhône-Alpes DH Le Lioran",
@@ -6298,7 +6338,17 @@
    "picto": "mountain",
    "rayonKm": 15,
    "credit": "Visuel MTB Explorer · infos : azurcupenduro.com",
-   "origine": "instagram-captures-2027-12-25"
+   "origine": "instagram-captures-2027-12-25",
+   "traces": [
+    {
+     "nom": "Boucle VTT autour de Turini-Moulinet, 42 km, 2600 m D+",
+     "km": 42,
+     "propose": true,
+     "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/grands-evenements/traces/beverally-proposition-mtbe.gpx",
+     "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
+     "origine": "https://www.openstreetmap.org/copyright"
+    }
+   ]
   },
   {
    "nom": "Enduro Series Valberg (VTTAE)",
@@ -6518,7 +6568,17 @@
    "picto": "mountain",
    "rayonKm": 15,
    "credit": "Visuel MTB Explorer · infos : azurcupenduro.com",
-   "origine": "instagram-captures-2027-12-25"
+   "origine": "instagram-captures-2027-12-25",
+   "traces": [
+    {
+     "nom": "Boucle VTT autour de La Brigue, 22 km, 1123 m D+",
+     "km": 22,
+     "propose": true,
+     "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/grands-evenements/traces/enduro-de-la-roya-proposition-mtbe.gpx",
+     "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
+     "origine": "https://www.openstreetmap.org/copyright"
+    }
+   ]
   },
   {
    "nom": "Randonnée du Vivarais",
@@ -6710,7 +6770,17 @@
    "picto": "mountain",
    "rayonKm": 15,
    "credit": "Visuel MTB Explorer · infos : azurcupenduro.com",
-   "origine": "instagram-captures-2027-12-25"
+   "origine": "instagram-captures-2027-12-25",
+   "traces": [
+    {
+     "nom": "Boucle VTT autour de Le Tignet, 29 km, 986 m D+",
+     "km": 29,
+     "propose": true,
+     "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/grands-evenements/traces/enduro-des-terres-de-siagne-proposition-mtbe.gpx",
+     "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
+     "origine": "https://www.openstreetmap.org/copyright"
+    }
+   ]
   },
   {
    "id": "rando-vtt-des-givres-2027",
