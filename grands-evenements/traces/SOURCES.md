@@ -6,7 +6,7 @@ Trace de l'édition la plus récente publiée par l'organisateur ; l'année est 
 | hero-dolomites-60km-2026, -74km-2026 (fichier « 71km » du site), -86km-2026 | Sellaronda HERO, fichiers GPX officiels de la page parcours (herodolomites.com/it/risorse/file/…), édition 2026 |
 
 ## garlaban-proposition-mtbe.gpx
-Boucle VTT de 27 km proposée par MTB Explorer (pas le parcours de la course), refaite le 30/12 pour rester en colline (départ Font de Mai, Garlaban, Butte des Pinsots, Bec Cornu, sans traverser Aubagne) : calculée avec BRouter (profil VTT) sur les données OpenStreetMap © contributeurs OpenStreetMap, licence ODbL. Sommet du Garlaban 720 m environ (IGN RGE ALTI).
+Parcours 2026 de l'Enduro du Garlaban reconstitué par MTB Explorer (30 km) d'après la carte publiée par l'organisateur (Instagram, édition du 19/04/2026), puis recalé sur les sentiers avec BRouter (profil VTT) et les données OpenStreetMap © contributeurs, licence ODbL. Approximatif (± 150 m), ce n'est pas le fichier officiel ; retrait sur demande.
 
 ## *-proposition-mtbe.gpx (Azur Cup Enduro)
 Boucles VTT proposées par MTB Explorer (pas les parcours des courses, non publiés) : BRouter (profil VTT) sur OpenStreetMap © contributeurs, ODbL. Point haut choisi avec le relief IGN RGE ALTI.
