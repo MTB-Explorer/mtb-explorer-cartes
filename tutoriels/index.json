@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 9,
  "updated": "2026-12-31",
  "tutorials": [
   {
@@ -9,7 +9,10 @@
    "sec": 62,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/premiers-pas-r2-voix-h.mp4",
    "title": "Premiers pas",
-   "desc": "Bienvenue sur MTB Explorer. Une barre à cinq boutons. Explorer : la carte de ton massif."
+   "desc": "Bienvenue sur MTB Explorer. Une barre à cinq boutons. Explorer : la carte de ton massif.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/premiers-pas-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/premiers-pas-r2-en-voix-h.mp4",
+   "posterEn": "premiers-pas-r2-en.jpg"
   },
   {
    "id": "carte",
@@ -30,7 +33,10 @@
    "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-terrain-r2-voix-f.mp4",
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-terrain-r2-voix-h.mp4",
    "poster": "carte-terrain-r2.jpg",
-   "sec": 25
+   "sec": 25,
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-terrain-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-terrain-r2-en-voix-h.mp4",
+   "posterEn": "carte-terrain-r2-en.jpg"
   },
   {
    "id": "sortie",
@@ -39,7 +45,10 @@
    "sec": 96,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/sortie-r2-voix-h.mp4",
    "title": "Rouler : démarrer et suivre une sortie",
-   "desc": "Rouler : la feuille de départ. Chiffres : temps, distance, vitesse, dénivelé. Écran noir : économise la batterie."
+   "desc": "Rouler : la feuille de départ. Chiffres : temps, distance, vitesse, dénivelé. Écran noir : économise la batterie.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/sortie-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/sortie-r2-en-voix-h.mp4",
+   "posterEn": "sortie-r2-en.jpg"
   },
   {
    "id": "securite",
@@ -48,7 +57,10 @@
    "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/securite-r2-voix-f.mp4",
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/securite-r2-voix-h.mp4",
    "poster": "securite-r2.jpg",
-   "sec": 50
+   "sec": 50,
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/securite-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/securite-r2-en-voix-h.mp4",
+   "posterEn": "securite-r2-en.jpg"
   },
   {
    "id": "itineraires",
@@ -57,7 +69,10 @@
    "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/itineraires-r2-voix-f.mp4",
    "poster": "itineraires-r2.jpg",
    "sec": 53,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/itineraires-r2-voix-h.mp4"
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/itineraires-r2-voix-h.mp4",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/itineraires-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/itineraires-r2-en-voix-h.mp4",
+   "posterEn": "itineraires-r2-en.jpg"
   },
   {
    "id": "import",
@@ -66,7 +81,10 @@
    "sec": 16,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/import-r2-voix-h.mp4",
    "title": "Importer ses sorties",
-   "desc": "Connexions et import : Strava, GPX, montres. Synchro de ta montre."
+   "desc": "Connexions et import : Strava, GPX, montres. Synchro de ta montre.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/import-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/import-r2-en-voix-h.mp4",
+   "posterEn": "import-r2-en.jpg"
   },
   {
    "id": "pisteur",
@@ -75,7 +93,10 @@
    "sec": 20,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/pisteur-r2-voix-h.mp4",
    "desc": "Team Manager : membres, rôles, invitations. Créer une team : nom, pratique, club.",
-   "title": "Team : pisteur, pilote et direct"
+   "title": "Team : pisteur, pilote et direct",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/pisteur-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/pisteur-r2-en-voix-h.mp4",
+   "posterEn": "pisteur-r2-en.jpg"
   },
   {
    "id": "garage",
@@ -120,7 +141,10 @@
    "poster": "reglages-r2.jpg",
    "sec": 14,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/reglages-r2-voix-h.mp4",
-   "desc": "Réglages : la base du fabricant. L'assistant affine avec tes mesures."
+   "desc": "Réglages : la base du fabricant. L'assistant affine avec tes mesures.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/reglages-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/reglages-r2-en-voix-h.mp4",
+   "posterEn": "reglages-r2-en.jpg"
   },
   {
    "id": "calendrier",
@@ -141,7 +165,10 @@
    "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/defis-r2-voix-f.mp4",
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/defis-r2-voix-h.mp4",
    "poster": "defis-r2.jpg",
-   "sec": 21
+   "sec": 21,
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/defis-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/defis-r2-en-voix-h.mp4",
+   "posterEn": "defis-r2-en.jpg"
   },
   {
    "id": "param-aide",
@@ -150,7 +177,10 @@
    "sec": 10,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-aide-r2-voix-h.mp4",
    "title": "Paramètres : aide et informations",
-   "desc": "Aide : tutoriels, questions fréquentes, mentions."
+   "desc": "Aide : tutoriels, questions fréquentes, mentions.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-aide-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-aide-r2-en-voix-h.mp4",
+   "posterEn": "param-aide-r2-en.jpg"
   },
   {
    "id": "param-apparence",
@@ -160,7 +190,10 @@
    "hidden": true,
    "title": "Paramètres : apparence",
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-apparence-r2-voix-h.mp4",
-   "desc": "Apparence : affichage, fond, couleur. En clair, toute l'appli passe sur fond blanc. Fond : Graphite, Carte, Bronze, Noir profond…"
+   "desc": "Apparence : affichage, fond, couleur. En clair, toute l'appli passe sur fond blanc. Fond : Graphite, Carte, Bronze, Noir profond…",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-apparence-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-apparence-r2-en-voix-h.mp4",
+   "posterEn": "param-apparence-r2-en.jpg"
   },
   {
    "id": "param-appli",
@@ -182,7 +215,10 @@
    "hidden": true,
    "title": "Paramètres : carte et animations",
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carte-r2-voix-h.mp4",
-   "desc": "Animations : 3D à l'ouverture et d'entrée. Météo des massifs et infos qui défilent. Niveau de zoom, relief détaillé, courbes."
+   "desc": "Animations : 3D à l'ouverture et d'entrée. Météo des massifs et infos qui défilent. Niveau de zoom, relief détaillé, courbes.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carte-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carte-r2-en-voix-h.mp4",
+   "posterEn": "param-carte-r2-en.jpg"
   },
   {
    "id": "param-compte",
@@ -203,7 +239,10 @@
    "sec": 10,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-confidentialite-r2-voix-h.mp4",
    "title": "Paramètres : confidentialité et amis",
-   "desc": "Qui voit tes sorties, départ masqué."
+   "desc": "Qui voit tes sorties, départ masqué.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-confidentialite-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-confidentialite-r2-en-voix-h.mp4",
+   "posterEn": "param-confidentialite-r2-en.jpg"
   },
   {
    "id": "param-donnees",
@@ -212,7 +251,10 @@
    "sec": 9,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-donnees-r2-voix-h.mp4",
    "title": "Paramètres : mes données",
-   "desc": "Mes données : exporter ou effacer."
+   "desc": "Mes données : exporter ou effacer.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-donnees-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-donnees-r2-en-voix-h.mp4",
+   "posterEn": "param-donnees-r2-en.jpg"
   },
   {
    "id": "param-parcours",
@@ -221,7 +263,10 @@
    "sec": 10,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-parcours-r2-voix-h.mp4",
    "title": "Paramètres : mes parcours",
-   "desc": "Mes parcours : ouvrir, partager, supprimer."
+   "desc": "Mes parcours : ouvrir, partager, supprimer.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-parcours-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-parcours-r2-en-voix-h.mp4",
+   "posterEn": "param-parcours-r2-en.jpg"
   },
   {
    "id": "moi",
@@ -230,7 +275,10 @@
    "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/moi-r2-voix-f.mp4",
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/moi-r2-voix-h.mp4",
    "poster": "moi-r2.jpg",
-   "sec": 60
+   "sec": 60,
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/moi-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/moi-r2-en-voix-h.mp4",
+   "posterEn": "moi-r2-en.jpg"
   },
   {
    "id": "param-carrousel",
@@ -251,7 +299,10 @@
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/profil-r2-voix-h.mp4",
    "poster": "profil-r2.jpg",
    "sec": 24,
-   "desc": "Ta photo ouvre Mon profil et Paramètres. Mon profil : identité, chiffres, fiche rider, coupes. Paramètres : tous les réglages de l'appli."
+   "desc": "Ta photo ouvre Mon profil et Paramètres. Mon profil : identité, chiffres, fiche rider, coupes. Paramètres : tous les réglages de l'appli.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/profil-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/profil-r2-en-voix-h.mp4",
+   "posterEn": "profil-r2-en.jpg"
   }
  ],
  "exercises": {
