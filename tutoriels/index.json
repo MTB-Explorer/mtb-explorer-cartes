@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "updated": "2026-12-31",
  "tutorials": [
   {
@@ -139,10 +139,13 @@
   },
   {
    "id": "param-apparence",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-apparence.mp4",
-   "poster": "param-apparence.jpg?v=1",
-   "sec": 47,
-   "hidden": true
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-apparence-r2-voix-f.mp4",
+   "poster": "param-apparence-r2.jpg",
+   "sec": 35,
+   "hidden": true,
+   "title": "Paramètres : apparence",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-apparence-r2-voix-h.mp4",
+   "desc": "Apparence : affichage, fond, couleur. En clair, toute l'appli passe sur fond blanc. Fond : Graphite, Carte, Bronze, Noir profond…"
   },
   {
    "id": "param-appli",
@@ -155,10 +158,13 @@
   },
   {
    "id": "param-carte",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carte.mp4",
-   "poster": "param-carte.jpg?v=1",
-   "sec": 56,
-   "hidden": true
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carte-r2-voix-f.mp4",
+   "poster": "param-carte-r2.jpg",
+   "sec": 49,
+   "hidden": true,
+   "title": "Paramètres : carte et animations",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carte-r2-voix-h.mp4",
+   "desc": "Animations : 3D à l'ouverture et d'entrée. Météo des massifs et infos qui défilent. Niveau de zoom, relief détaillé, courbes."
   },
   {
    "id": "param-compte",
