@@ -1,5 +1,5 @@
 {
- "version": 7,
+ "version": 8,
  "updated": "2026-12-31",
  "tutorials": [
   {
@@ -18,7 +18,10 @@
    "sec": 117,
    "title": "Explorer : la carte, ses fonds et ses filtres",
    "desc": "Explorer : la carte et ses sentiers colorés par difficulté. Le bouton réglages ouvre le menu de la carte. Fond : sombre, clair, topo, satellite, VTT, IGN.",
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-r2-voix-h.mp4"
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-r2-voix-h.mp4",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-r2-en-voix-h.mp4",
+   "posterEn": "carte-r2-en.jpg"
   },
   {
    "id": "carte-terrain",
@@ -81,7 +84,10 @@
    "sec": 65,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/garage-r2-voix-h.mp4",
    "desc": "Garage : ton vélo en 3D. Quatre accès : Réglages, Entretien, Composants, Dépannage. Changer de vélo ou en ajouter un.",
-   "title": "Garage : ton vélo et son entretien"
+   "title": "Garage : ton vélo et son entretien",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/garage-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/garage-r2-en-voix-h.mp4",
+   "posterEn": "garage-r2-en.jpg"
   },
   {
    "id": "coach",
@@ -90,7 +96,10 @@
    "sec": 52,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/coach-r2-voix-h.mp4",
    "title": "Coach : conseils, programme et progression",
-   "desc": "Coach : conseils, programme, progression, cardio. Conseils : ta discipline, tes priorités (Pro). Programme : ton plan sur mesure (Pro)."
+   "desc": "Coach : conseils, programme, progression, cardio. Conseils : ta discipline, tes priorités (Pro). Programme : ton plan sur mesure (Pro).",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/coach-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/coach-r2-en-voix-h.mp4",
+   "posterEn": "coach-r2-en.jpg"
   },
   {
    "id": "amis",
@@ -99,7 +108,10 @@
    "sec": 52,
    "title": "Équipe : team, fil et amis",
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/amis-r2-voix-h.mp4",
-   "desc": "Équipe : Team, Fil et Amis. Compétition et performance (Pro). Fil : les sorties et photos de tes amis."
+   "desc": "Équipe : Team, Fil et Amis. Compétition et performance (Pro). Fil : les sorties et photos de tes amis.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/amis-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/amis-r2-en-voix-h.mp4",
+   "posterEn": "amis-r2-en.jpg"
   },
   {
    "id": "reglages",
@@ -117,7 +129,10 @@
    "poster": "calendrier-r2.jpg",
    "sec": 36,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/calendrier-r2-voix-h.mp4",
-   "desc": "Défis : le calendrier des courses et sorties. Le calendrier du mois. Les pastilles : événements par discipline."
+   "desc": "Défis : le calendrier des courses et sorties. Le calendrier du mois. Les pastilles : événements par discipline.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/calendrier-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/calendrier-r2-en-voix-h.mp4",
+   "posterEn": "calendrier-r2-en.jpg"
   },
   {
    "id": "defis",
@@ -154,7 +169,10 @@
    "sec": 14,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-appli-r2-voix-h.mp4",
    "title": "Paramètres : préférences de l’appli",
-   "desc": "Préférences : langue, notifications, apparence, carte. Voix du coach, mises à jour, modes de test."
+   "desc": "Préférences : langue, notifications, apparence, carte. Voix du coach, mises à jour, modes de test.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-appli-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-appli-r2-en-voix-h.mp4",
+   "posterEn": "param-appli-r2-en.jpg"
   },
   {
    "id": "param-carte",
@@ -173,7 +191,10 @@
    "sec": 9,
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-compte-r2-voix-h.mp4",
    "title": "Paramètres : compte et connexion",
-   "desc": "Compte : mot de passe, empreinte, déconnexion."
+   "desc": "Compte : mot de passe, empreinte, déconnexion.",
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-compte-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-compte-r2-en-voix-h.mp4",
+   "posterEn": "param-compte-r2-en.jpg"
   },
   {
    "id": "param-confidentialite",
@@ -218,7 +239,10 @@
    "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carrousel-r2-voix-f.mp4",
    "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carrousel-r2-voix-h.mp4",
    "poster": "param-carrousel-r2.jpg",
-   "sec": 11
+   "sec": 11,
+   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carrousel-r2-en-voix-f.mp4",
+   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carrousel-r2-en-voix-h.mp4",
+   "posterEn": "param-carrousel-r2-en.jpg"
   },
   {
    "id": "profil",
