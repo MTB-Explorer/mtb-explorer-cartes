@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "updated": "2026-12-31",
  "tutorials": [
   {
@@ -91,39 +91,30 @@
   },
   {
    "id": "garage",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/garage-voix-f.mp4",
-   "poster": "garage.jpg?v=85776",
-   "sec": 62,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/garage-voix-h.mp4",
-   "desc": "Garage : Mon vélo, Entretien, Réglages. Ton vélo en 3D : tourne, détail, vues. Ajouter un vélo : ta discipline d'abord.",
-   "title": "Garage : ton vélo et son entretien",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/garage-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/garage-en-voix-h.mp4",
-   "posterEn": "garage-en.jpg"
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/garage-r2-voix-f.mp4",
+   "poster": "garage-r2.jpg",
+   "sec": 65,
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/garage-r2-voix-h.mp4",
+   "desc": "Garage : ton vélo en 3D. Quatre accès : Réglages, Entretien, Composants, Dépannage. Changer de vélo ou en ajouter un.",
+   "title": "Garage : ton vélo et son entretien"
   },
   {
    "id": "coach",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/coach-voix-f.mp4",
-   "poster": "coach.jpg?v=85776",
-   "sec": 67,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/coach-voix-h.mp4",
-   "title": "Coach et bien-être",
-   "desc": "Coach : choisis ta discipline. L'âge du rider règle les doses et les défis. Ce que disent tes sorties, parcours conseillés.",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/coach-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/coach-en-voix-h.mp4",
-   "posterEn": "coach-en.jpg"
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/coach-r2-voix-f.mp4",
+   "poster": "coach-r2.jpg",
+   "sec": 52,
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/coach-r2-voix-h.mp4",
+   "title": "Coach : conseils, programme et progression",
+   "desc": "Coach : conseils, programme, progression, cardio. Conseils : ta discipline, tes priorités (Pro). Programme : ton plan sur mesure (Pro)."
   },
   {
    "id": "amis",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/amis-voix-f.mp4",
-   "poster": "amis.jpg?v=85776",
-   "sec": 69,
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/amis-r2-voix-f.mp4",
+   "poster": "amis-r2.jpg",
+   "sec": 52,
    "title": "Équipe : team, fil et amis",
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/amis-voix-h.mp4",
-   "desc": "Équipe : Team, Fil et Amis. Rouler entre amis, compétition et performance. Le fil : sorties et photos de tes amis.",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/equipe-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/equipe-en-voix-h.mp4",
-   "posterEn": "equipe-en.jpg"
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/amis-r2-voix-h.mp4",
+   "desc": "Équipe : Team, Fil et Amis. Compétition et performance (Pro). Fil : les sorties et photos de tes amis."
   },
   {
    "id": "reglages",
@@ -139,15 +130,12 @@
   },
   {
    "id": "calendrier",
-   "title": "Le calendrier des courses et des sorties",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/calendrier-voix-f.mp4",
-   "poster": "calendrier.jpg?v=85776",
-   "sec": 42,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/calendrier-voix-h.mp4",
-   "desc": "Calendrier : défis, filtres par discipline et région. Défi de la semaine et défi du mois. Le mois : un point par jour avec événement.",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/calendrier-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/calendrier-en-voix-h.mp4",
-   "posterEn": "calendrier-en.jpg"
+   "title": "Le calendrier des courses et des défis",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/calendrier-r2-voix-f.mp4",
+   "poster": "calendrier-r2.jpg",
+   "sec": 36,
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/calendrier-r2-voix-h.mp4",
+   "desc": "Défis : le calendrier des courses et sorties. Le calendrier du mois. Les pastilles : événements par discipline."
   },
   {
    "id": "defis",
@@ -249,15 +237,12 @@
   },
   {
    "id": "moi",
-   "title": "Moi : tout ce qui te concerne",
-   "desc": "Moi : ton vélo, ta dernière sortie et cinq accès. Sorties : tout ton historique, avec les totaux. Chaque sortie : distance, durée, dénivelé, vitesses.",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/moi-voix-f.mp4",
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/moi-voix-h.mp4",
-   "poster": "moi.jpg?v=85776",
-   "sec": 65,
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/moi-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/moi-en-voix-h.mp4",
-   "posterEn": "moi-en.jpg"
+   "title": "Activités : résumé, historique, coach et défis",
+   "desc": "Activités : Résumé, Historique, Coach, Défis. Dernière sortie : trace, chiffres et profil. Historique : toutes tes sorties passées.",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/moi-r2-voix-f.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/moi-r2-voix-h.mp4",
+   "poster": "moi-r2.jpg",
+   "sec": 60
   },
   {
    "id": "param-carrousel",
