@@ -1,6 +1,6 @@
 {
- "version": 3,
- "updated": "2026-12-20",
+ "version": 4,
+ "updated": "2026-12-31",
  "tutorials": [
   {
    "id": "premiers-pas",
@@ -13,15 +13,12 @@
   },
   {
    "id": "carte",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-voix-f.mp4",
-   "poster": "carte.jpg?v=85776",
-   "sec": 94,
-   "title": "La carte, ses fonds et ses filtres",
-   "desc": "La carte : les sentiers colorés par difficulté. Le bouton en haut à droite ouvre le menu Fond. Fond : sombre, clair, topo, satellite, VTT, IGN.",
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-voix-h.mp4",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-en-voix-h.mp4",
-   "posterEn": "carte-en.jpg"
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-r2-voix-f.mp4",
+   "poster": "carte-r2.jpg",
+   "sec": 117,
+   "title": "Explorer : la carte, ses fonds et ses filtres",
+   "desc": "Explorer : la carte et ses sentiers colorés par difficulté. Le bouton réglages ouvre le menu de la carte. Fond : sombre, clair, topo, satellite, VTT, IGN.",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-r2-voix-h.mp4"
   },
   {
    "id": "carte-terrain",
@@ -37,15 +34,12 @@
   },
   {
    "id": "sortie",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/sortie-voix-f.mp4",
-   "poster": "sortie.jpg?v=85776",
-   "sec": 63,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/sortie-voix-h.mp4",
-   "title": "Rouler : enregistrer une sortie",
-   "desc": "Rouler : la feuille de départ. Chiffres : chrono, km, vitesse, dénivelé en gros. Écran noir : économise la batterie.",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/sortie-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/sortie-en-voix-h.mp4",
-   "posterEn": "sortie-en.jpg"
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/sortie-r2-voix-f.mp4",
+   "poster": "sortie-r2.jpg",
+   "sec": 96,
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/sortie-r2-voix-h.mp4",
+   "title": "Rouler : démarrer et suivre une sortie",
+   "desc": "Rouler : la feuille de départ. Chiffres : temps, distance, vitesse, dénivelé. Écran noir : économise la batterie."
   },
   {
    "id": "securite",
