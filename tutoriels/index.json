@@ -1,15 +1,15 @@
 {
- "version": 5,
+ "version": 6,
  "updated": "2026-12-31",
  "tutorials": [
   {
    "id": "premiers-pas",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/premiers-pas-voix-f.mp4",
-   "poster": "premiers-pas.jpg?v=85776",
-   "sec": 53,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/premiers-pas-voix-h.mp4",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/premiers-pas-r2-voix-f.mp4",
+   "poster": "premiers-pas-r2.jpg",
+   "sec": 62,
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/premiers-pas-r2-voix-h.mp4",
    "title": "Premiers pas",
-   "desc": "Choisir sa pratique, sa voix, découvrir la barre à cinq boutons : Carte, Calendrier, Rouler, Équipe, Moi."
+   "desc": "Bienvenue sur MTB Explorer. Une barre à cinq boutons. Explorer : la carte de ton massif."
   },
   {
    "id": "carte",
@@ -23,14 +23,11 @@
   {
    "id": "carte-terrain",
    "title": "Sur le terrain : eau, refuges, hors ligne",
-   "desc": "Points utiles : eau, refuges, abris, toilettes, parkings. Hors ligne : garde un secteur sur ton téléphone.",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-terrain-voix-f.mp4",
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-terrain-voix-h.mp4",
-   "poster": "carte-terrain.jpg?v=85776",
-   "sec": 25,
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-terrain-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-terrain-en-voix-h.mp4",
-   "posterEn": "carte-terrain-en.jpg"
+   "desc": "Lieux : points utiles au départ des sentiers. Hors ligne : un secteur sans réseau.",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-terrain-r2-voix-f.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/carte-terrain-r2-voix-h.mp4",
+   "poster": "carte-terrain-r2.jpg",
+   "sec": 25
   },
   {
    "id": "sortie",
@@ -44,50 +41,38 @@
   {
    "id": "securite",
    "title": "Sécurité en sortie",
-   "desc": "Alerte d'immobilité : un SMS si tu ne bouges plus. Détection de chute et retour à la voiture. Fiche d'urgence et annonces vocales.",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/securite-voix-f.mp4",
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/securite-voix-h.mp4",
-   "poster": "securite.jpg?v=85776",
-   "sec": 49,
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/securite-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/securite-en-voix-h.mp4",
-   "posterEn": "securite-en.jpg"
+   "desc": "Alerte d'immobilité. Détection de chute et retour voiture. Fiche d'urgence et annonces vocales.",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/securite-r2-voix-f.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/securite-r2-voix-h.mp4",
+   "poster": "securite-r2.jpg",
+   "sec": 50
   },
   {
    "id": "itineraires",
    "title": "Créer et suivre un itinéraire",
-   "desc": "Itinéraire : ouvre le panneau de tracé. Prépare un itinéraire : des boucles toutes prêtes. Place tes points sur la carte : le tracé suit les chemins.",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/itineraires-voix-f.mp4",
-   "poster": "itineraires.jpg?v=85776",
-   "sec": 48,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/itineraires-voix-h.mp4",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/itineraires-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/itineraires-en-voix-h.mp4",
-   "posterEn": "itineraires-en.jpg"
+   "desc": "Préparer ma sortie : ta pratique règle la pente. Prépare un itinéraire : des boucles toutes prêtes. Trace toi-même : touche la carte.",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/itineraires-r2-voix-f.mp4",
+   "poster": "itineraires-r2.jpg",
+   "sec": 53,
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/itineraires-r2-voix-h.mp4"
   },
   {
    "id": "import",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/import-voix-f.mp4",
-   "poster": "import.jpg?v=85776",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/import-r2-voix-f.mp4",
+   "poster": "import-r2.jpg",
    "sec": 16,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/import-voix-h.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/import-r2-voix-h.mp4",
    "title": "Importer ses sorties",
-   "desc": "Connexions et import : Strava, Komoot, GPX. Garmin et montres : synchro automatique.",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/import-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/import-en-voix-h.mp4",
-   "posterEn": "import-en.jpg"
+   "desc": "Connexions et import : Strava, GPX, montres. Synchro de ta montre."
   },
   {
    "id": "pisteur",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/pisteur-voix-f.mp4",
-   "poster": "pisteur.jpg?v=85776",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/pisteur-r2-voix-f.mp4",
+   "poster": "pisteur-r2.jpg",
    "sec": 20,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/pisteur-voix-h.mp4",
-   "desc": "Team Manager : membres et rôles. Créer ta team : nom, pratique, club.",
-   "title": "Team : pisteur, pilote et direct",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/pisteur-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/pisteur-en-voix-h.mp4",
-   "posterEn": "pisteur-en.jpg"
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/pisteur-r2-voix-h.mp4",
+   "desc": "Team Manager : membres, rôles, invitations. Créer une team : nom, pratique, club.",
+   "title": "Team : pisteur, pilote et direct"
   },
   {
    "id": "garage",
@@ -119,14 +104,11 @@
   {
    "id": "reglages",
    "title": "Réglages des suspensions",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/reglages-voix-f.mp4",
-   "poster": "reglages.jpg?v=85776",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/reglages-r2-voix-f.mp4",
+   "poster": "reglages-r2.jpg",
    "sec": 14,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/reglages-voix-h.mp4",
-   "desc": "Réglages : la base du fabricant selon ton poids. L'assistant en étapes pour affiner.",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/reglages-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/reglages-en-voix-h.mp4",
-   "posterEn": "reglages-en.jpg"
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/reglages-r2-voix-h.mp4",
+   "desc": "Réglages : la base du fabricant. L'assistant affine avec tes mesures."
   },
   {
    "id": "calendrier",
@@ -140,26 +122,20 @@
   {
    "id": "defis",
    "title": "Défis, classements et coupes",
-   "desc": "Défi de la semaine et défi du mois. Le classement complet. Les coupes se gagnent aux grands événements.",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/defis-voix-f.mp4",
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/defis-voix-h.mp4",
-   "poster": "defis.jpg?v=85776",
-   "sec": 17,
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/defis-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/defis-en-voix-h.mp4",
-   "posterEn": "defis-en.jpg"
+   "desc": "Défi de la semaine et du mois. Classement complet. Défis par vélo et coupes.",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/defis-r2-voix-f.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/defis-r2-voix-h.mp4",
+   "poster": "defis-r2.jpg",
+   "sec": 21
   },
   {
    "id": "param-aide",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-aide-voix-f.mp4",
-   "poster": "param-aide.jpg?v=85776",
-   "sec": 9,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-aide-voix-h.mp4",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-aide-r2-voix-f.mp4",
+   "poster": "param-aide-r2.jpg",
+   "sec": 10,
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-aide-r2-voix-h.mp4",
    "title": "Paramètres : aide et informations",
-   "desc": "Tutoriels, questions fréquentes, mentions légales.",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-aide-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-aide-en-voix-h.mp4",
-   "posterEn": "param-aide-en.jpg"
+   "desc": "Aide : tutoriels, questions fréquentes, mentions."
   },
   {
    "id": "param-apparence",
@@ -170,15 +146,12 @@
   },
   {
    "id": "param-appli",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-appli-voix-f.mp4",
-   "poster": "param-appli.jpg?v=85776",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-appli-r2-voix-f.mp4",
+   "poster": "param-appli-r2.jpg",
    "sec": 14,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-appli-voix-h.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-appli-r2-voix-h.mp4",
    "title": "Paramètres : préférences de l’appli",
-   "desc": "Préférences : langue, notifications, apparence, carte. Voix du coach, mises à jour et modes de test.",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-appli-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-appli-en-voix-h.mp4",
-   "posterEn": "param-appli-en.jpg"
+   "desc": "Préférences : langue, notifications, apparence, carte. Voix du coach, mises à jour, modes de test."
   },
   {
    "id": "param-carte",
@@ -189,51 +162,39 @@
   },
   {
    "id": "param-compte",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-compte-voix-f.mp4",
-   "poster": "param-compte.jpg?v=85776",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-compte-r2-voix-f.mp4",
+   "poster": "param-compte-r2.jpg",
    "sec": 9,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-compte-voix-h.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-compte-r2-voix-h.mp4",
    "title": "Paramètres : compte et connexion",
-   "desc": "Ton compte, ton mot de passe, l'empreinte.",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-compte-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-compte-en-voix-h.mp4",
-   "posterEn": "param-compte-en.jpg"
+   "desc": "Compte : mot de passe, empreinte, déconnexion."
   },
   {
    "id": "param-confidentialite",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-confidentialite-voix-f.mp4",
-   "poster": "param-confidentialite.jpg?v=85776",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-confidentialite-r2-voix-f.mp4",
+   "poster": "param-confidentialite-r2.jpg",
    "sec": 10,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-confidentialite-voix-h.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-confidentialite-r2-voix-h.mp4",
    "title": "Paramètres : confidentialité et amis",
-   "desc": "Qui voit tes sorties, et ton point de départ.",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-confidentialite-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-confidentialite-en-voix-h.mp4",
-   "posterEn": "param-confidentialite-en.jpg"
+   "desc": "Qui voit tes sorties, départ masqué."
   },
   {
    "id": "param-donnees",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-donnees-voix-f.mp4",
-   "poster": "param-donnees.jpg?v=85776",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-donnees-r2-voix-f.mp4",
+   "poster": "param-donnees-r2.jpg",
    "sec": 9,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-donnees-voix-h.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-donnees-r2-voix-h.mp4",
    "title": "Paramètres : mes données",
-   "desc": "Exporte ou efface tes données.",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-donnees-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-donnees-en-voix-h.mp4",
-   "posterEn": "param-donnees-en.jpg"
+   "desc": "Mes données : exporter ou effacer."
   },
   {
    "id": "param-parcours",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-parcours-voix-f.mp4",
-   "poster": "param-parcours.jpg?v=85776",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-parcours-r2-voix-f.mp4",
+   "poster": "param-parcours-r2.jpg",
    "sec": 10,
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-parcours-voix-h.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-parcours-r2-voix-h.mp4",
    "title": "Paramètres : mes parcours",
-   "desc": "Tes parcours enregistrés.",
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-parcours-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-parcours-en-voix-h.mp4",
-   "posterEn": "param-parcours-en.jpg"
+   "desc": "Mes parcours : ouvrir, partager, supprimer."
   },
   {
    "id": "moi",
@@ -247,14 +208,20 @@
   {
    "id": "param-carrousel",
    "title": "Paramètres : widget d’accueil",
-   "desc": "Le widget d'accueil : tes fenêtres sur la carte.",
-   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carrousel-voix-f.mp4",
-   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carrousel-voix-h.mp4",
-   "poster": "param-carrousel.jpg?v=85776",
-   "sec": 11,
-   "videoEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carrousel-en-voix-f.mp4",
-   "videoHEn": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carrousel-en-voix-h.mp4",
-   "posterEn": "param-carrousel-en.jpg"
+   "desc": "Widget d'accueil : les fenêtres de la carte.",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carrousel-r2-voix-f.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/param-carrousel-r2-voix-h.mp4",
+   "poster": "param-carrousel-r2.jpg",
+   "sec": 11
+  },
+  {
+   "id": "profil",
+   "title": "Avatar : profil et paramètres",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-tutos/profil-r2-voix-f.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-tutos/profil-r2-voix-h.mp4",
+   "poster": "profil-r2.jpg",
+   "sec": 24,
+   "desc": "Ta photo ouvre Mon profil et Paramètres. Mon profil : identité, chiffres, fiche rider, coupes. Paramètres : tous les réglages de l'appli."
   }
  ],
  "exercises": {
