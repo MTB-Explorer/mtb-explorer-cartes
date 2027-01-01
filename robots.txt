@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /app/
+Disallow: /testeur/
+Sitemap: https://mtb-explorer.github.io/mtb-explorer-cartes/sitemap.xml

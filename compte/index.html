@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mon compte · MTB Explorer</title>
+<meta name="description" content="Connecte-toi avec ton compte MTB Explorer : le site reconnaît ton abonnement Pro, comme sur ton téléphone.">
+<meta name="theme-color" content="#111416">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://mtb-explorer.github.io/mtb-explorer-cartes/compte/">
+<link rel="icon" href="../site/img/logo.png"><link rel="apple-touch-icon" href="../app/icone-180.png">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="MTB Explorer">
+<meta property="og:title" content="Mon compte · MTB Explorer"><meta property="og:description" content="Connecte-toi avec ton compte MTB Explorer : le site reconnaît ton abonnement Pro, comme sur ton téléphone.">
+<meta property="og:url" content="https://mtb-explorer.github.io/mtb-explorer-cartes/compte/"><meta property="og:image" content="https://mtb-explorer.github.io/mtb-explorer-cartes/site/img/apercu-partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../site/style.css?v=2">
+</head><body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../" aria-label="MTB Explorer, accueil"><img src="../site/img/logo-titre.png" alt="MTB Explorer" width="84" height="38"></a>
+<nav id="nav" aria-label="Menu principal"><a href="../fonctions/">Fonctions</a><a href="../pro/">Pro et tarifs</a><a href="../telecharger/">Télécharger</a><a href="../faq-site/">Questions</a><a href="../contact/">Contact</a><a href="../compte/" aria-current=page>Mon compte</a></nav>
+<a class="cta" href="../telecharger/">Télécharger</a>
+<button class="burger" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+</div></header>
+<main id="main">
+
+<div class="pagehead"><div class="wrap"><span class="tag">Mon compte</span><h1>Un seul compte, partout</h1><p>Utilise le même compte que dans l'appli. Pendant la bêta, l'accès est réservé aux testeurs inscrits. Ensuite, le site reconnaît ton abonnement : Pro = tout est ouvert, sinon version gratuite, comme sur ton téléphone.</p></div></div>
+<section style="padding-top:40px"><div class="wrap" style="max-width:560px">
+<div id="out" class="card hl"><h3>Se connecter</h3>
+<form id="f" style="display:grid;gap:12px;margin-top:14px">
+<label>Adresse e-mail<input id="em" type="email" autocomplete="username" required style="width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:16px"></label>
+<label>Mot de passe<input id="pw" type="password" autocomplete="current-password" required style="width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:16px"></label>
+<button class="btn primary" type="submit" style="justify-content:center;cursor:pointer">Se connecter</button>
+<button class="btn ghost" type="button" id="reset" style="justify-content:center;cursor:pointer">Mot de passe oublié</button>
+<p id="msg" role="status" class="note" style="margin:0"></p></form>
+<p class="note">Pas encore de compte ? Crée-le dans l'appli (Android ou version web). Ton mot de passe n'est jamais stocké par le site.</p></div>
+<div id="in" class="card hl" hidden><div class="k">Connecté</div><h3 id="who"></h3>
+<p id="st">Vérification de ton abonnement…</p>
+<div class="btns" style="margin-top:18px"><a id="open" class="btn primary" href="app/">Ouvrir l'application</a><a id="join" class="btn primary" href="../testeurs/" hidden>Devenir testeur</a><button class="btn ghost" id="bye" style="cursor:pointer">Se déconnecter</button></div></div>
+</div></section>
+<script>window.MTBE_PRO_API="https://mtbe-pro-status.sdebarberin.workers.dev";</script>
+<script type="module" src="../site/compte.js"></script>
+</main>
+<footer><div class="wrap"><div class="cols">
+<div><img src="../site/img/logo-titre.png" alt="MTB Explorer" width="84" height="38" style="height:44px;width:auto;margin-bottom:12px"><p style="margin:0">Maîtrise ton terrain.</p></div>
+<div><h4>L'appli</h4><a href="../fonctions/">Fonctions</a><a href="../pro/">Pro et tarifs</a><a href="../telecharger/">Télécharger</a><a href="../testeurs/">Devenir testeur</a></div>
+<div><h4>Aide</h4><a href="../faq-site/">Questions</a><a href="tutoriels/">Tutoriels vidéo</a><a href="assistance/">Assistance</a><a href="../contact/">Contact</a><a href="ajout-lieu/">Faire ajouter un lieu</a></div>
+<div><h4>Informations</h4><a href="mentions-legales/">Mentions légales</a><a href="confidentialite/">Confidentialité</a><a href="conditions/">Conditions d'utilisation</a><a href="suppression-compte/">Supprimer mon compte</a></div>
+</div>
+<p class="credits">Données cartographiques © <a href="https://www.openstreetmap.org/copyright">les contributeurs d'OpenStreetMap</a>, licence <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Relief et altitudes : IGN. Aucune garantie d'exactitude ni de praticabilité des chemins : respecte les accès, les autres usagers et la nature.</p>
+</div></footer></body></html>
