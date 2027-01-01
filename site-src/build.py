@@ -347,9 +347,10 @@ pages['compte'] = dict(path='compte/', cur='compte', title='Mon compte · MTB Ex
 <label>Adresse e-mail<input id="em" type="email" autocomplete="username" required style="width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:16px"></label>
 <label>Mot de passe<input id="pw" type="password" autocomplete="current-password" required style="width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:16px"></label>
 <button class="btn primary" type="submit" style="justify-content:center;cursor:pointer">Se connecter</button>
+<button class="btn ghost" type="button" id="signup" style="justify-content:center;cursor:pointer">Créer mon compte</button>
 <button class="btn ghost" type="button" id="reset" style="justify-content:center;cursor:pointer">Mot de passe oublié</button>
 <p id="msg" role="status" class="note" style="margin:0"></p></form>
-<p class="note">Pas encore de compte ? Crée-le dans l'appli (Android ou version web). Ton mot de passe n'est jamais stocké par le site.</p></div>
+<p class="note">Pas encore de compte ? Saisis ton e-mail, choisis un mot de passe et clique sur « Créer mon compte » : tu utiliseras les mêmes identifiants dans l'appli. Ton mot de passe n'est jamais stocké par le site.</p></div>
 <div id="in" class="card hl" hidden><div class="k">Connecté</div><h3 id="who"></h3>
 <p id="st">Vérification de ton abonnement…</p>
 <div class="btns" style="margin-top:18px"><a id="open" class="btn primary" href="{L('app/')}">Ouvrir l'application</a><a id="join" class="btn primary" href="{R}testeurs/" hidden>Devenir testeur</a><button class="btn ghost" id="bye" style="cursor:pointer">Se déconnecter</button></div></div>
