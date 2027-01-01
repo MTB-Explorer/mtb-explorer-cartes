@@ -18,7 +18,7 @@ ap.add_argument('--out', required=True)
 ap.add_argument('--base', default='https://mtb-explorer.github.io/mtb-explorer-cartes')
 ap.add_argument('--cname')
 ap.add_argument('--preview', action='store_true')
-ap.add_argument('--no-price', action='store_true')
+ap.add_argument('--no-price', action='store_true', default=True)  # prix masqués tant que la vente n'est pas ouverte (décision seb 01/01)
 ap.add_argument('--legacy-base', default='', help="préfixe absolu des pages existantes (aperçu hors du dépôt)")
 A = ap.parse_args()
 BASE = A.base.rstrip('/')
@@ -29,7 +29,7 @@ EMAIL = 'MTBExplorer13@gmail.com'  # adresse publique déjà validée (legal/edi
 def L(p):
     return (A.legacy_base.rstrip('/') + '/' + p) if A.legacy_base else '{R}' + p
 
-NAV = [('fonctions', 'Fonctions'), ('pro', 'Pro et tarifs'), ('telecharger', 'Télécharger'), ('faq-site', 'Questions'), ('contact', 'Contact'), ('compte', 'Mon compte')]
+NAV = [('fonctions', 'Fonctions'), ('pro', 'Gratuit et Pro'), ('telecharger', 'Télécharger'), ('faq-site', 'Questions'), ('contact', 'Contact'), ('compte', 'Mon compte')]
 
 CSS = r"""
 :root{--bg:#111416;--bg2:#15191C;--card:#1A1F23;--card2:#22292E;--line:#2B3338;--text:#EEF0F1;--muted:#A3ABB1;--bronze:#D8AD70;--bronze2:#E9C994;--r:18px;--max:1120px}
@@ -157,7 +157,7 @@ def footer(R):
     return f'''</main>
 <footer><div class="wrap"><div class="cols">
 <div><img src="{R}site/img/logo-titre.png" alt="MTB Explorer" width="84" height="38" style="height:44px;width:auto;margin-bottom:12px"><p style="margin:0">Maîtrise ton terrain.</p></div>
-<div><h4>L'appli</h4><a href="{R}fonctions/">Fonctions</a><a href="{R}pro/">Pro et tarifs</a><a href="{R}telecharger/">Télécharger</a><a href="{R}testeurs/">Devenir testeur</a></div>
+<div><h4>L'appli</h4><a href="{R}fonctions/">Fonctions</a><a href="{R}pro/">Gratuit et Pro</a><a href="{R}telecharger/">Télécharger</a><a href="{R}testeurs/">Devenir testeur</a></div>
 <div><h4>Aide</h4><a href="{R}faq-site/">Questions</a><a href="{L('tutoriels/')}">Tutoriels vidéo</a><a href="{L('assistance/')}">Assistance</a><a href="{R}contact/">Contact</a><a href="{L('ajout-lieu/')}">Faire ajouter un lieu</a></div>
 <div><h4>Informations</h4><a href="{L('mentions-legales/')}">Mentions légales</a><a href="{L('confidentialite/')}">Confidentialité</a><a href="{L('conditions/')}">Conditions d'utilisation</a><a href="{L('suppression-compte/')}">Supprimer mon compte</a></div>
 </div>
@@ -247,10 +247,10 @@ def _row(n, f, p):
     c = lambda v: '<span class="yes" aria-label="inclus">✓</span>' if v else '<span class="no" aria-label="non inclus">–</span>'
     return f'<tr><td>{n}</td><td>{c(f)}</td><td>{c(p)}</td></tr>'
 
-pages['pro'] = dict(path='pro/', cur='pro', title='Pro et tarifs · MTB Explorer',
+pages['pro'] = dict(path='pro/', cur='pro', title='Gratuit et Pro · MTB Explorer',
  desc="Ce qui est gratuit dans MTB Explorer et ce que réserve l'abonnement facultatif Pro.",
  body=lambda R: f'''
-<div class="pagehead"><div class="wrap"><span class="tag">Pro et tarifs</span><h1>L'essentiel gratuit, le Pro en plus</h1><p>MTB Explorer a deux formules : gratuit, et Pro, un abonnement facultatif pour les fonctions avancées. Pendant la bêta, tout est ouvert.</p></div></div>
+<div class="pagehead"><div class="wrap"><span class="tag">Gratuit et Pro</span><h1>L'essentiel gratuit, le Pro en plus</h1><p>MTB Explorer a deux formules : gratuit, et Pro, un abonnement facultatif pour les fonctions avancées. Pendant la bêta, tout est ouvert.</p></div></div>
 <section style="padding-top:40px"><div class="wrap">
 <div class="grid2"><div class="card"><div class="k">Gratuit</div><h3>Pour rouler et suivre tes sorties</h3><p>Carte, enregistrement illimité, garage, calendrier, météo, bien-être et amis, sans publicité.</p></div>
 <div class="card hl"><div class="k">Pro</div><h3>Pour progresser et t'organiser</h3><p>Coach complet, Team Pro, cartes hors ligne, réglages de suspension, pistes populaires techniques et sorties mythiques.</p></div></div>
