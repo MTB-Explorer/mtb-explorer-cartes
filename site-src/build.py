@@ -340,7 +340,7 @@ pages['testeurs'] = dict(path='testeurs/', cur='', title='Devenir testeur · MTB
 pages['compte'] = dict(path='compte/', cur='compte', title='Mon compte · MTB Explorer', noindex=True,
  desc="Connecte-toi avec ton compte MTB Explorer : le site reconnaît ton abonnement Pro, comme sur ton téléphone.",
  body=lambda R: f'''
-<div class="pagehead"><div class="wrap"><span class="tag">Mon compte</span><h1>Un seul compte, partout</h1><p>Utilise le même compte que dans l'appli. Le site reconnaît ton abonnement : Pro = tout est ouvert, sinon version gratuite, comme sur ton téléphone.</p></div></div>
+<div class="pagehead"><div class="wrap"><span class="tag">Mon compte</span><h1>Un seul compte, partout</h1><p>Utilise le même compte que dans l'appli. Pendant la bêta, l'accès est réservé aux testeurs inscrits. Ensuite, le site reconnaît ton abonnement : Pro = tout est ouvert, sinon version gratuite, comme sur ton téléphone.</p></div></div>
 <section style="padding-top:40px"><div class="wrap" style="max-width:560px">
 <div id="out" class="card hl"><h3>Se connecter</h3>
 <form id="f" style="display:grid;gap:12px;margin-top:14px">
@@ -352,7 +352,7 @@ pages['compte'] = dict(path='compte/', cur='compte', title='Mon compte · MTB Ex
 <p class="note">Pas encore de compte ? Crée-le dans l'appli (Android ou version web). Ton mot de passe n'est jamais stocké par le site.</p></div>
 <div id="in" class="card hl" hidden><div class="k">Connecté</div><h3 id="who"></h3>
 <p id="st">Vérification de ton abonnement…</p>
-<div class="btns" style="margin-top:18px"><a class="btn primary" href="{L('app/')}">Ouvrir l'application</a><button class="btn ghost" id="bye" style="cursor:pointer">Se déconnecter</button></div></div>
+<div class="btns" style="margin-top:18px"><a id="open" class="btn primary" href="{L('app/')}">Ouvrir l'application</a><a id="join" class="btn primary" href="{R}testeurs/" hidden>Devenir testeur</a><button class="btn ghost" id="bye" style="cursor:pointer">Se déconnecter</button></div></div>
 </div></section>
 <script>window.MTBE_PRO_API="https://mtbe-pro-status.sdebarberin.workers.dev";</script>
 <script type="module" src="{R}site/compte.js"></script>
