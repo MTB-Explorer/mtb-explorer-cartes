@@ -354,7 +354,7 @@ pages['compte'] = dict(path='compte/', cur='compte', title='Mon compte · MTB Ex
 <p id="st">Vérification de ton abonnement…</p>
 <div class="btns" style="margin-top:18px"><a class="btn primary" href="{L('app/')}">Ouvrir l'application</a><button class="btn ghost" id="bye" style="cursor:pointer">Se déconnecter</button></div></div>
 </div></section>
-<script>window.MTBE_PRO_API="";/* adresse du Worker Pro, voir DOMAINE.md */</script>
+<script>window.MTBE_PRO_API="https://mtbe-pro-status.sdebarberin.workers.dev";</script>
 <script type="module" src="{R}site/compte.js"></script>
 ''')
 
