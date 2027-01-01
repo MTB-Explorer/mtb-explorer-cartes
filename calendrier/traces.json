@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28",
+ "maj": "2027-01-01",
  "traces": {
   "vef-nocty-saintry-octobre-2027": [
    {
@@ -100,6 +100,32 @@
     "km": 93,
     "nom": "93 km",
     "origine": "https://valdesairecyclo.fr",
+    "source": "Organisateur (site officiel)"
+   }
+  ],
+  "vef-verte-novembre-2027": [
+   {
+    "annee": 2026,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-verte-novembre-2027-b37a3724.gpx",
+    "km": 37,
+    "nom": "37 km",
+    "origine": "http://andresy-cyclo.fr/",
+    "source": "Organisateur (site officiel)"
+   },
+   {
+    "annee": 2026,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-verte-novembre-2027-2449fb96.gpx",
+    "km": 45,
+    "nom": "45 km",
+    "origine": "http://andresy-cyclo.fr/",
+    "source": "Organisateur (site officiel)"
+   },
+   {
+    "annee": 2026,
+    "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/calendrier/traces/vef-verte-novembre-2027-4fbad3ad.gpx",
+    "km": 59,
+    "nom": "59 km",
+    "origine": "http://andresy-cyclo.fr/",
     "source": "Organisateur (site officiel)"
    }
   ]

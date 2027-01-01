@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28",
+ "maj": "2027-01-01",
  "note": "Compétitions officielles (FFC, UCI, UEC). Régional/France : calendrier FFC relu chaque lundi. Europe/monde : scripts/competitions/internationales.json (sourcé). Généré par scripts/competitions/build_competitions.py, ne pas modifier à la main.",
  "niveaux": [
   {
@@ -376,7 +376,7 @@
   },
   {
    "id": "ffc-C4976352055",
-   "nom": "TRJV - ENDURO LILLEBONNE",
+   "nom": "Lillebonne - TRJV - ENDURO",
    "niveau": "region",
    "type": "course",
    "disciplines": [
@@ -389,8 +389,8 @@
    "pays": "France",
    "region": "Normandie",
    "dep": "76",
-   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4976352055/trjv-enduro-lillebonne/",
-   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4976352055/trjv-enduro-lillebonne/",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4976352055/lillebonne-trjv-enduro/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4976352055/lillebonne-trjv-enduro/",
    "source": "FFC",
    "origine": "ffc",
    "organisateur": "OBJECTIF VTT LILLEBONNE",
@@ -592,6 +592,30 @@
    "grandId": "randuro-des-monts-de-gueret-2027"
   },
   {
+   "id": "ffc-C4437385001",
+   "nom": "CHANCEAUX SUR CHOISILLE - 20P U7 à U13",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "bmx"
+   ],
+   "debut": "2027-03-13",
+   "fin": "2027-03-13",
+   "datesConfirmees": true,
+   "lieu": "Indre-et-Loire",
+   "pays": "France",
+   "region": "Centre-Val de Loire",
+   "dep": "37",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4437385001/chanceaux-sur-choisille-20p-u7-a-u13/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4437385001/chanceaux-sur-choisille-20p-u7-a-u13/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "AS CHANCEAUX BMX",
+   "lat": 47.47812,
+   "lon": 0.7032189,
+   "mois": "2027-03"
+  },
+  {
    "id": "ffc-C4163097016",
    "nom": "Coupe Auvergne Rhône Alpes BMX - COURNON",
    "niveau": "region",
@@ -613,6 +637,30 @@
    "organisateur": "BMX CLUB COURNON D'AUVERGNE",
    "lat": 45.74297,
    "lon": 3.186876,
+   "mois": "2027-03"
+  },
+  {
+   "id": "ffc-C4654129003",
+   "nom": "Coupe VTT XCO GE Villers les Nancy (U15/U17G+F)",
+   "niveau": "region",
+   "type": "coupe",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-03-14",
+   "fin": "2027-03-14",
+   "datesConfirmees": true,
+   "lieu": "Meurthe-et-Moselle",
+   "pays": "France",
+   "region": "Grand Est",
+   "dep": "54",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4654129003/coupe-vtt-xco-ge-villers-les-nancy-u15u17gf/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4654129003/coupe-vtt-xco-ge-villers-les-nancy-u15u17gf/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "VTT FUN CLUB",
+   "lat": 48.66169,
+   "lon": 6.128788,
    "mois": "2027-03"
   },
   {
@@ -3287,6 +3335,30 @@
    "organisateur": "BMX CLUB PIERRELATTE",
    "lat": 44.36069,
    "lon": 4.687151,
+   "mois": "2027-10"
+  },
+  {
+   "id": "ffc-C4445083097",
+   "nom": "CHALETTE SUR LOING - 34ème transgatinaise - Rando VTT",
+   "niveau": "region",
+   "type": "course",
+   "disciplines": [
+    "xc"
+   ],
+   "debut": "2027-10-17",
+   "fin": "2027-10-17",
+   "datesConfirmees": true,
+   "lieu": "Loiret",
+   "pays": "France",
+   "region": "Centre-Val de Loire",
+   "dep": "45",
+   "site": "https://competitions.ffc.fr/calendrier/competition/2027/C4445083097/chalette-sur-loing-34eme-transgatinaise-rando-vtt/",
+   "inscription": "https://competitions.ffc.fr/calendrier/competition/2027/C4445083097/chalette-sur-loing-34eme-transgatinaise-rando-vtt/",
+   "source": "FFC",
+   "origine": "ffc",
+   "organisateur": "GUIDON CHALETTOIS",
+   "lat": 48.01881,
+   "lon": 2.735789,
    "mois": "2027-10"
   },
   {
