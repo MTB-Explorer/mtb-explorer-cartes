@@ -27,7 +27,7 @@ EMAIL = 'MTBExplorer13@gmail.com'  # adresse publique déjà validée (legal/edi
 
 # Pages dont le contenu existe déjà (ancien style) : liens relatifs, ou absolus en aperçu.
 def L(p):
-    return (A.legacy_base.rstrip('/') + '/' + p) if A.legacy_base else p
+    return (A.legacy_base.rstrip('/') + '/' + p) if A.legacy_base else '{R}' + p
 
 NAV = [('fonctions', 'Fonctions'), ('pro', 'Pro et tarifs'), ('telecharger', 'Télécharger'), ('faq-site', 'Questions'), ('contact', 'Contact'), ('compte', 'Mon compte')]
 
@@ -362,7 +362,8 @@ def render(name, pg):
     depth = 0 if pg['path'] == '' else 1
     R = '' if depth == 0 else '../'
     out = head(pg['title'], pg['desc'], pg['path'], noindex=pg.get('noindex', False)).replace('{R}', R)
-    out += header(pg['cur'], R) + pg['body'](R).replace('{R}', R) + footer(R)
+    out += header(pg['cur'], R) + pg['body'](R) + footer(R)
+    out = out.replace('{R}', R)
     d = os.path.join(A.out, pg['path'])
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(out)
