@@ -20,7 +20,18 @@ export async function verifyFirebaseToken(token, fetchJwks = () => fetch(JWKS).t
   const ok = await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, b64(s), new TextEncoder().encode(h + '.' + p));
   const t = Math.floor(now / 1000);
   if (!ok || pay.aud !== PROJECT || pay.iss !== 'https://securetoken.google.com/' + PROJECT || !pay.sub || pay.exp <= t || pay.iat > t + 60) throw new Error('claims');
-  return pay.sub;
+  return pay;
+}
+
+// Testeur de la bêta = ligne testeursIphone/<e-mail> (lisible par son propriétaire seul, règle Firestore existante) ou compte admins/<uid>.
+// Lecture faite AVEC le jeton de la personne : les règles Firestore décident, le Worker n'a aucun droit propre. E-mail vérifié exigé.
+export async function isBetaTester(pay, token, fetcher = fetch) {
+  const base = 'https://firestore.googleapis.com/v1/projects/' + PROJECT + '/databases/(default)/documents/';
+  const get = async (path) => (await fetcher(base + path, { headers: { Authorization: 'Bearer ' + token } })).status === 200;
+  if (await get('admins/' + encodeURIComponent(pay.sub))) return true;
+  const email = String(pay.email || '').toLowerCase();
+  if (!email || pay.email_verified !== true) return false;
+  return get('testeursIphone/' + encodeURIComponent(email));
 }
 
 export async function proFromRevenueCat(uid, secret, fetcher = fetch, now = Date.now()) {
@@ -41,11 +52,16 @@ export default {
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
     if (req.method !== 'GET') return json({ error: 'method' }, 405, cors);
     if (origin && !allowed.includes(origin)) return json({ error: 'origin' }, 403, cors);
-    let uid;
-    try { uid = await verifyFirebaseToken((req.headers.get('authorization') || '').replace(/^Bearer /, '')); }
+    const token = (req.headers.get('authorization') || '').replace(/^Bearer /, '');
+    let pay;
+    try { pay = await verifyFirebaseToken(token); }
     catch { return json({ error: 'auth' }, 401, cors); }
-    if (env.OPEN_BETA === '1') return json({ pro: true, beta: true }, 200, cors);
-    try { return json(await proFromRevenueCat(uid, env.RC_SECRET), 200, cors); }
+    if (env.OPEN_BETA === '1') {
+      // Bêta fermée : seuls les testeurs inscrits ont accès (et alors tout est ouvert).
+      try { return json((await isBetaTester(pay, token)) ? { pro: true, beta: true, tester: true } : { pro: false, beta: true, tester: false, emailVerified: pay.email_verified === true }, 200, cors); }
+      catch { return json({ error: 'unavailable' }, 503, cors); }
+    }
+    try { return json(await proFromRevenueCat(pay.sub, env.RC_SECRET), 200, cors); }
     catch { return json({ error: 'unavailable' }, 503, cors); }
   },
 };

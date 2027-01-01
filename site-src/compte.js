@@ -33,7 +33,7 @@ async function proStatus(user) {
     const r = await fetch(api, { headers: { Authorization: 'Bearer ' + (await user.getIdToken()) } });
     if (!r.ok) return { state: 'unknown' };
     const j = await r.json();
-    return { state: j.pro ? 'pro' : 'free', beta: !!j.beta, expiresAt: j.expiresAt, willRenew: j.willRenew, trial: j.trial };
+    return { state: j.beta && j.tester === false ? 'closed' : j.pro ? 'pro' : 'free', verified: j.emailVerified !== false, beta: !!j.beta, expiresAt: j.expiresAt, willRenew: j.willRenew, trial: j.trial };
   } catch { return { state: 'unknown' }; }
 }
 function label(s) {
@@ -42,6 +42,7 @@ function label(s) {
     const end = s.expiresAt ? new Date(s.expiresAt).toLocaleDateString('fr-FR') : '';
     return (s.trial ? 'Essai Pro' : 'MTB Explorer Pro') + (end ? (s.willRenew ? ' · renouvelé le ' : ' · se termine le ') + end : '') + ' : tout est ouvert.';
   }
+  if (s.state === 'closed') return s.verified ? 'Ton compte n’est pas inscrit à la bêta : l’accès est réservé aux testeurs inscrits.' : 'Vérifie ton adresse e-mail (lien reçu à l’inscription), puis reconnecte-toi. L’accès est réservé aux testeurs inscrits à la bêta.';
   if (s.state === 'free') return 'Version gratuite. Passe à Pro depuis l’appli pour tout ouvrir.';
   return 'Statut de l’abonnement indisponible pour l’instant. Pendant la bêta, tout est ouvert.';
 }
@@ -49,5 +50,8 @@ onAuthStateChanged(auth, async (u) => {
   $('out').hidden = !!u; $('in').hidden = !u;
   if (!u) return;
   $('who').textContent = u.email || 'Mon compte'; $('st').textContent = 'Vérification de ton abonnement…';
-  $('st').textContent = label(await proStatus(u));
+  const s = await proStatus(u);
+  $('st').textContent = label(s);
+  $('open').hidden = s.state === 'closed';
+  $('join').hidden = s.state !== 'closed';
 });
