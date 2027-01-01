@@ -29,7 +29,7 @@ EMAIL = 'MTBExplorer13@gmail.com'  # adresse publique déjà validée (legal/edi
 def L(p):
     return (A.legacy_base.rstrip('/') + '/' + p) if A.legacy_base else p
 
-NAV = [('fonctions', 'Fonctions'), ('pro', 'Pro et tarifs'), ('telecharger', 'Télécharger'), ('faq-site', 'Questions'), ('contact', 'Contact')]
+NAV = [('fonctions', 'Fonctions'), ('pro', 'Pro et tarifs'), ('telecharger', 'Télécharger'), ('faq-site', 'Questions'), ('contact', 'Contact'), ('compte', 'Mon compte')]
 
 CSS = r"""
 :root{--bg:#111416;--bg2:#15191C;--card:#1A1F23;--card2:#22292E;--line:#2B3338;--text:#EEF0F1;--muted:#A3ABB1;--bronze:#D8AD70;--bronze2:#E9C994;--r:18px;--max:1120px}
@@ -100,7 +100,7 @@ h2{font-size:clamp(28px,3.6vw,42px);line-height:1.15;margin:10px 0 14px;letter-s
 .table th{color:var(--muted);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
 .table td:nth-child(n+2),.table th:nth-child(n+2){text-align:center;width:120px}
 .yes{color:var(--bronze);font-weight:800}.no{color:#5c666d}
-.tw{overflow-x:auto}
+.tw{overflow-x:auto}[hidden]{display:none!important}label{display:grid;gap:6px;color:var(--muted);font-size:14px}
 details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 12px}
 details summary{cursor:pointer;font-weight:700;list-style:none}details summary::-webkit-details-marker{display:none}
 details summary::after{content:"+";float:right;color:var(--bronze);font-size:22px;line-height:1}details[open] summary::after{content:"–"}
@@ -121,9 +121,9 @@ footer .credits{margin-top:30px;font-size:13px;line-height:1.6}footer .credits a
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 """
 
-def head(title, desc, path, og_img='apercu-partage.jpg'):
+def head(title, desc, path, og_img='apercu-partage.jpg', noindex=False):
     canon = f'{BASE}/{path}'
-    robots = '<meta name="robots" content="noindex,nofollow">\n' if A.preview else ''
+    robots = '<meta name="robots" content="noindex,nofollow">\n' if (A.preview or noindex) else ''
     return f'''<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -336,10 +336,32 @@ pages['testeurs'] = dict(path='testeurs/', cur='', title='Devenir testeur · MTB
 </div></section>
 ''')
 
+
+pages['compte'] = dict(path='compte/', cur='compte', title='Mon compte · MTB Explorer', noindex=True,
+ desc="Connecte-toi avec ton compte MTB Explorer : le site reconnaît ton abonnement Pro, comme sur ton téléphone.",
+ body=lambda R: f'''
+<div class="pagehead"><div class="wrap"><span class="tag">Mon compte</span><h1>Un seul compte, partout</h1><p>Utilise le même compte que dans l'appli. Le site reconnaît ton abonnement : Pro = tout est ouvert, sinon version gratuite, comme sur ton téléphone.</p></div></div>
+<section style="padding-top:40px"><div class="wrap" style="max-width:560px">
+<div id="out" class="card hl"><h3>Se connecter</h3>
+<form id="f" style="display:grid;gap:12px;margin-top:14px">
+<label>Adresse e-mail<input id="em" type="email" autocomplete="username" required style="width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:16px"></label>
+<label>Mot de passe<input id="pw" type="password" autocomplete="current-password" required style="width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:16px"></label>
+<button class="btn primary" type="submit" style="justify-content:center;cursor:pointer">Se connecter</button>
+<button class="btn ghost" type="button" id="reset" style="justify-content:center;cursor:pointer">Mot de passe oublié</button>
+<p id="msg" role="status" class="note" style="margin:0"></p></form>
+<p class="note">Pas encore de compte ? Crée-le dans l'appli (Android ou version web). Ton mot de passe n'est jamais stocké par le site.</p></div>
+<div id="in" class="card hl" hidden><div class="k">Connecté</div><h3 id="who"></h3>
+<p id="st">Vérification de ton abonnement…</p>
+<div class="btns" style="margin-top:18px"><a class="btn primary" href="{L('app/')}">Ouvrir l'application</a><button class="btn ghost" id="bye" style="cursor:pointer">Se déconnecter</button></div></div>
+</div></section>
+<script>window.MTBE_PRO_API="";/* adresse du Worker Pro, voir DOMAINE.md */</script>
+<script type="module" src="{R}site/compte.js"></script>
+''')
+
 def render(name, pg):
     depth = 0 if pg['path'] == '' else 1
     R = '' if depth == 0 else '../'
-    out = head(pg['title'], pg['desc'], pg['path']).replace('{R}', R)
+    out = head(pg['title'], pg['desc'], pg['path'], noindex=pg.get('noindex', False)).replace('{R}', R)
     out += header(pg['cur'], R) + pg['body'](R).replace('{R}', R) + footer(R)
     d = os.path.join(A.out, pg['path'])
     os.makedirs(d, exist_ok=True)
@@ -351,6 +373,7 @@ for k, pg in pages.items():
 # Ressources
 os.makedirs(os.path.join(A.out, 'site', 'img'), exist_ok=True)
 open(os.path.join(A.out, 'site', 'style.css'), 'w').write(CSS.strip() + '\n')
+shutil.copy(os.path.join(HERE, 'compte.js'), os.path.join(A.out, 'site', 'compte.js'))
 for f in os.listdir(os.path.join(HERE, 'img')):
     shutil.copy(os.path.join(HERE, 'img', f), os.path.join(A.out, 'site', 'img', f))
 # Image de partage : reprise de l'existante si présente (dépôt), sinon aucune
@@ -359,7 +382,7 @@ if os.path.exists(old) and os.path.abspath(os.path.dirname(old)) != os.path.absp
     shutil.copy(old, os.path.join(A.out, 'site', 'img', 'apercu-partage.jpg'))
 
 if not A.preview:
-    urls = [pg['path'] for pg in pages.values() if pg['path'] != 'testeurs/'] + ['']
+    urls = [pg['path'] for pg in pages.values() if pg['path'] not in ('testeurs/','compte/')] + ['']
     extra = ['faq/', 'tutoriels/', 'assistance/', 'confidentialite/', 'conditions/', 'mentions-legales/', 'suppression-compte/']
     allu = sorted(set(urls)) + extra
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{BASE}/{u}</loc></url>\n' for u in allu) + '</urlset>\n'
