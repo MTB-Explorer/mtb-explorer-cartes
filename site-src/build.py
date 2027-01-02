@@ -290,7 +290,7 @@ pages['telecharger'] = dict(path='telecharger/', cur='telecharger', title='Tél�
 ''')
 
 FAQ = [
- ("MTB Explorer existe-t-il sur iPhone ?", "Pas encore sur l'App Store. En attendant, une version web tourne dans Safari, réservée pour l'instant aux testeurs invités. Tu te connectes avec le même compte que sur Android."),
+ ("MTB Explorer existe-t-il sur iPhone ?", "Une appli iPhone est en test sur invitation (TestFlight), avec le même compte que sur Android. La version web est arrêtée."),
  ("Faut-il du réseau pour enregistrer une sortie ?", "Non. Le GPS fonctionne sans réseau et la sortie est enregistrée sur le téléphone. Il faut en revanche Internet pour charger la carte, le relief, les itinéraires et le calendrier."),
  ("Puis-je reprendre mes sorties Strava, Komoot ou Garmin ?", "Oui. L'archive Strava et les fichiers GPX de Komoot s'importent d'un coup, sans doublons. Une montre Garmin se relie une fois, ensuite chaque sortie arrive toute seule."),
  ("D'où viennent les cartes et les sentiers ?", "Des données libres OpenStreetMap, avec le relief et les altitudes de l'IGN. Une correction faite sur OpenStreetMap arrive dans l'appli à la mise à jour suivante des cartes."),
