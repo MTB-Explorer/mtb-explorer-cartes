@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30",
+ "maj": "2027-01-02",
  "note": "Grands événements et événements de stations/clubs, France et Europe. importance 5 = mythique … 1 = local. Dates vides = pas encore annoncées (mois probable, « derniere » = édition précédente). Ajouter : un fichier dans sources/ puis scripts/grands-evenements/fusionner.py ; source = page qui donne les dates.",
  "evenements": [
   {
@@ -4878,6 +4878,9 @@
      "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
      "origine": "https://www.openstreetmap.org/copyright"
     }
+   ],
+   "aussi": [
+    "https://www.azurcupenduro.com/enduro-des-3-caps"
    ]
   },
   {
@@ -4970,7 +4973,10 @@
    "picto": "mountain",
    "rayonKm": 15,
    "credit": "Visuel MTB Explorer · infos : azurcupenduro.com",
-   "origine": "instagram-captures-2027-12-25"
+   "origine": "instagram-captures-2027-12-25",
+   "aussi": [
+    "https://www.azurcupenduro.com/enduro-des-merveilles"
+   ]
   },
   {
    "nom": "24 heures VTT de la Sainte-Victoire",
@@ -5177,6 +5183,9 @@
      "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
      "origine": "https://www.openstreetmap.org/copyright"
     }
+   ],
+   "aussi": [
+    "https://www.azurcupenduro.com/ride-for-yann"
    ]
   },
   {
@@ -5469,6 +5478,9 @@
      "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
      "origine": "https://www.openstreetmap.org/copyright"
     }
+   ],
+   "aussi": [
+    "https://www.azurcupenduro.com/enduro-d-aqui"
    ]
   },
   {
@@ -5566,6 +5578,9 @@
      "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
      "origine": "https://www.openstreetmap.org/copyright"
     }
+   ],
+   "aussi": [
+    "https://www.azurcupenduro.com/about-1-1"
    ]
   },
   {
@@ -6348,6 +6363,9 @@
      "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
      "origine": "https://www.openstreetmap.org/copyright"
     }
+   ],
+   "aussi": [
+    "https://www.azurcupenduro.com/about-1-2"
    ]
   },
   {
@@ -6578,6 +6596,9 @@
      "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
      "origine": "https://www.openstreetmap.org/copyright"
     }
+   ],
+   "aussi": [
+    "https://www.azurcupenduro.com/enduro-des-terres-de-siagne"
    ]
   },
   {
@@ -6669,12 +6690,15 @@
    "traces": [
     {
      "nom": "Parcours 2026 reconstitué d’après la carte de l’organisateur, 30 km, 1360 m D+",
-     "km": 27,
+     "km": 30,
      "propose": true,
      "gpx": "https://mtb-explorer.github.io/mtb-explorer-cartes/grands-evenements/traces/garlaban-proposition-mtbe.gpx",
      "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
      "origine": "https://www.openstreetmap.org/copyright"
     }
+   ],
+   "aussi": [
+    "https://www.azurcupenduro.com/about-1-3"
    ]
   },
   {
@@ -6780,6 +6804,9 @@
      "source": "MTB Explorer, d’après OpenStreetMap (ODbL) et BRouter",
      "origine": "https://www.openstreetmap.org/copyright"
     }
+   ],
+   "aussi": [
+    "https://www.azurcupenduro.com/copie-de-rallye-de-levens"
    ]
   },
   {
