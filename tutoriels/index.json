@@ -438,32 +438,32 @@
   },
   "quadriceps": {
    "title": "Quadriceps",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/d7253243b30bd4d523fda5f6f9c0f6aa91cd1d08/tutoriels/coach/quadriceps-leo-unreal-v3.mp4",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-cartes/tutoriels/coach/quadriceps-leo-unreal-v3.mp4",
    "sec": 12,
    "loop": true,
    "desc": "Léo, ton coach, montre l’étirement des quadriceps : main sur le pied derrière toi, genou vers le sol, respiration calme.",
    "poster": "coach/quadriceps.jpg?v=9",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/d7253243b30bd4d523fda5f6f9c0f6aa91cd1d08/tutoriels/coach/quadriceps-leo-unreal-v3.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-cartes/tutoriels/coach/quadriceps-leo-unreal-v3.mp4",
    "mb": 2.9
   },
   "ischios": {
    "title": "Ischio-jambiers",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/d7253243b30bd4d523fda5f6f9c0f6aa91cd1d08/tutoriels/coach/ischios-leo-unreal-v3.mp4",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-cartes/tutoriels/coach/ischios-leo-unreal-v3.mp4",
    "sec": 12,
    "loop": true,
    "desc": "Léo, ton coach, montre l’étirement des ischio-jambiers : jambe tendue devant, talon au sol, buste qui penche depuis les hanches, dos plat.",
    "poster": "coach/ischios.jpg?v=9",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/d7253243b30bd4d523fda5f6f9c0f6aa91cd1d08/tutoriels/coach/ischios-leo-unreal-v3.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-cartes/tutoriels/coach/ischios-leo-unreal-v3.mp4",
    "mb": 2.9
   },
   "fessiers": {
    "title": "Fessiers",
-   "video": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/8c50a64e6b5464966f704f45ee3949be951d95bb/tutoriels/coach/fessiers-leo-unreal-v4.mp4",
+   "video": "https://mtb-explorer.github.io/mtb-explorer-cartes/tutoriels/coach/fessiers-leo-unreal-v4.mp4",
    "sec": 12,
    "loop": true,
    "desc": "Léo, ton coach, montre l’étirement des fessiers « figure 4 » : cheville posée sur le genou opposé, assis vers l’arrière, dos droit.",
    "poster": "coach/fessiers.jpg?v=10",
-   "videoH": "https://raw.githubusercontent.com/MTB-Explorer/mtb-explorer-cartes/8c50a64e6b5464966f704f45ee3949be951d95bb/tutoriels/coach/fessiers-leo-unreal-v4.mp4",
+   "videoH": "https://mtb-explorer.github.io/mtb-explorer-cartes/tutoriels/coach/fessiers-leo-unreal-v4.mp4",
    "mb": 2.9
   },
   "stretch": {

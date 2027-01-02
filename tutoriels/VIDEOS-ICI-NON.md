@@ -16,3 +16,6 @@ Les affiches .jpg restent sur le site.
 
 ## Mise à jour 22/12/2026 : nouvelles adresses des vidéos
 Les 243 vidéos sont maintenant servies par GitHub Pages depuis 3 dépôts publics : `mtb-explorer-tutos` (tutoriels), `mtb-explorer-coach-1` et `mtb-explorer-coach-2` (exercices du coach), à l'adresse `https://mtb-explorer.github.io/<dépôt>/<fichier>.mp4`. `index.json` pointe vers ces adresses. Les anciennes adresses (commit figé bc1c6d5 et autres) restent valides tant que l'historique de ce dépôt n'est pas réécrit. Ajouter une vidéo : la déposer à la racine du dépôt le moins rempli (Pages = 1 Go maximum par dépôt) et mettre son adresse dans `index.json`.
+
+## Mise à jour 02/01/2027 : plus aucun lien vers un commit figé
+Les 3 vidéos du coach qui n'étaient lisibles que via un commit figé (quadriceps v3, ischios v3, fessiers v4, ~9 Mo) sont maintenant dans `tutoriels/coach/` et servies par Pages. `index.json` et `index.html` ne contiennent plus aucune adresse `raw.githubusercontent.com/<sha>/` : l'historique du dépôt peut donc être réécrit sans casser les vidéos.
