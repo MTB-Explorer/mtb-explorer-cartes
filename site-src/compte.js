@@ -12,7 +12,7 @@ const ERR = {
   'auth/invalid-credential': 'Adresse ou mot de passe incorrect.', 'auth/invalid-email': 'Adresse e-mail invalide.',
   'auth/too-many-requests': 'Trop d’essais. Réessaie dans quelques minutes.', 'auth/network-request-failed': 'Pas de connexion Internet.',
   'auth/user-disabled': 'Ce compte est désactivé.', 'auth/email-already-in-use': 'Un compte existe déjà avec cette adresse : utilise « Se connecter ».',
-  'auth/weak-password': 'Mot de passe trop court (6 caractères minimum).',
+  'auth/weak-password': 'Mot de passe trop court (8 caractères minimum, avec un chiffre).',
 };
 
 $('f').addEventListener('submit', async (e) => {
@@ -28,6 +28,8 @@ $('reset').addEventListener('click', async () => {
 $('signup').addEventListener('click', async () => {
   const em = $('em').value.trim(), pw = $('pw').value;
   if (!em || !pw) return say('Saisis ton adresse e-mail et choisis un mot de passe.');
+  if (!$('age16') || !$('age16').checked) return say('Coche la case : tu as 16 ans ou plus et tu acceptes les Conditions et la politique de confidentialité.');
+  if (pw.length < 8 || !/[0-9]/.test(pw)) return say('Mot de passe : 8 caractères minimum, avec au moins un chiffre.');
   say('Création du compte…');
   try {
     const c = await createUserWithEmailAndPassword(auth, em, pw); $('pw').value = '';
